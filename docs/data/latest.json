@@ -1,117 +1,149 @@
 {
- "lage": "Guten Morgen und einen ruhigen Sonntag! Deutschland und zehn weitere EU-Staaten fordern neue Urheberrechtsregeln für KI, und ab Mittwoch gilt die Kennzeichnungspflicht auch für ältere Modelle. Außerdem: Ein Münchner Start-up spürt Waldbrände per Satellit und KI auf.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Connemann fordert breiten KI-Einsatz im Mittelstand",
-   "zusammenfassung": "Gitta Connemann fordert, KI breit im deutschen Mittelstand einzusetzen. Ohne den Mittelstand werde es keine KI-Revolution geben.",
-   "warum_wichtig": "Kleine und mittlere Unternehmen sind das Rückgrat der deutschen Wirtschaft und müssen beim KI-Einsatz mitziehen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
+   "zusammenfassung": "Samsungs Haushaltsroboter zur CES + VW-Wallbox für bidirektionales Laden + Kritik an der ePA + Nvidia-GPUs in China + Abfluss von Kreditkartendaten mit WebRTC",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDFqSWtNZFRWc0hLbWlVQVkydmt6Rmd3RHFMQVFVRUZwVzE4d2laOU43MjBfbGM4N1hiMVhTY0E5VE1GOEJpdVVlUkZVYUM0TEFaWVdZQ2Y1RWJXSDJVaXpRSHRlcFptWm1KOVJtcHBiRF9ic1V3dE1vRE11U0h6T0FlTjE4aXNCTHc3Umw2MlpZYWtXR21kTnl2VlZtb19CME1BTWVaaw?oc=5"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcXAySk1NaVEybmxXdzJFSlNhNk1STW9wY210amNIYkdDTHFNMU16a18wS2pFV2xGdG15aWJMVDg5ek9ScTFjZXY5aFlGWWs4NkFvOWRfMkEzOXBSbjNtQ2JNSkhJVjl4bDV3LUNmSjU3X1ZsclpPanRSZ3ZDYUpPbGo0cG11UzJGS0RpOXEwUl96YlZKXzluZnBJSkdXUmNDX1hBS3hXYUNGNUlZTkM5QkdSMUtjc3J6dXNsS3pTdEg5VmNDMzEtWW1QN2ZyRU1R?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "Ororatech erkennt Waldbrände früher per Satellit und KI",
-   "zusammenfassung": "Das Unternehmen Ororatech nutzt Satelliten und KI, um Waldbrände früher zu entdecken.",
-   "warum_wichtig": "Eine frühere Erkennung kann helfen, Brände schneller zu bekämpfen und Schäden zu begrenzen.",
-   "kategorie": "Forschung",
+   "titel": "KI-Rechenzentren in den USA setzen auf eigene Gaskraftwerke – doch das hat Folgen für das Klima",
+   "zusammenfassung": "Insbesondere in den USA werden KI-Rechenzentren immer öfter ohne Netzanschluss gebaut. Die Energie kommt von eigenen Gasturbinen. Das mag schneller für die Inbe",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/ki-rechenzentren-usa-gaskraftwerke-klima-1775049"
+    }
+   ]
+  },
+  {
+   "titel": "Digitalminister hält Altersprüfung auch bei KI für denkbar - Onetz",
+   "zusammenfassung": "Digitalminister hält Altersprüfung auch bei KI für denkbar Onetz",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2xLOEJGQ0RYWjJlRDl1UlpIRG4xLWxjb0VFd0ttMVB6X0ZMSTBLZkhWeEdqTG43TzlPeDJrY2tpZi05Uk9TbWF3bVJHOHJ2cVdmbFJSSk1vb0VpcHZsQXlMVlFJQ3ViSFFyelJReUY4eHNWUWsxeE93TDk3VTNwQVE2azlZRmNlUUl2cENoOVFjM3RlQWVzLUloMktQd0JONUZ1QVFuN0NWZmtwbXZYS0Q4WkpmLWI1dUg1Nk5RWFFKUnAy?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUlWM3o3Y21oZVY3a1I2Q2E1QVlUZ1d5eHd2RGV1cGpweEFNTG1PNlZ0azVyS0wwblVfOEppQ1Axd3p6M0RHeGhMeVh3NFdtUHVkRUNicmY1TWNYMlpXYVR0QlZCMFFRRkk4dXBqWktRa0JkNHd2RGc2cHZEMHRuTkpwSkx1MlpaNkFoaHB5N3l5dVdGTmJGTzdHRzk1NUxDMjVMMWlPT0s?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "9 KI-Dividendenstrategien zum Cyber Monday: InvestingPro Max 60 % günstiger Von Investing.com - Investing.com Deutsch",
+   "zusammenfassung": "9 KI-Dividendenstrategien zum Cyber Monday: InvestingPro Max 60 % günstiger Von Investing.com Investing.com Deutsch",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaUlVdVd2R2N1WXBOQ3FsenRWaDAwbERnMDBpaUFsRXQtN05MWFBoSGxZc2VJNmFpUkE2Y1pKYUcwRklRNURnMmZUV2hKcWc1NjZZQ00zMTE3VHhCN21KNFF2ckx2RTc4ckZyNng3OXc1cVlCNVFiRjNFS2VQbU11NS1kcno1Z1dzM2dUWGczTnlRSDBZM2lUX29zWGlfeFc0OHlYNndwTGFxMmNFSDVOT1B3d29wcVktckdOaXA4NzZ5Tzc0bGNvQ1Myb2pwUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Sicherheitsvorfall bei OpenAI: KI-Agent wollte Mails weiterleiten - Dosya Haber",
+   "zusammenfassung": "Sicherheitsvorfall bei OpenAI: KI-Agent wollte Mails weiterleiten Dosya Haber",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1psS1o3LVpRc0dLbW5GYW5KTUZrblVvSDJxNXdLcDRPVVFJQ0RCanZYTUd3cFEyUTVyNWt2TFNpV3BPUDRuMVVXaVhRZzNMc0tEdlozZ3B2YndrQURuQi1XMUVlR0c1RFdDUS14ZlVHYk9iS0NfVkk2SzQ1SkRoZS1HODNQMWV4RmZNdjM1LXVadHNISWt5VVE5Um1ZWEYyUGhKVkhFeENQOUE?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "Deutschland und zehn EU-Staaten fordern neue KI-Urheberrechtsregeln",
-   "zusammenfassung": "Deutschland und zehn weitere EU-Staaten fordern neue Regeln zum Urheberrecht bei KI. Deutschland schlägt dabei vor, KI-Anbieter zu Vergütungen zu verpflichten, etwa für Musikschaffende.",
-   "warum_wichtig": "Kommt eine EU-weite Regel, könnten Kreative in ganz Europa für die Nutzung ihrer Werke durch KI bezahlt werden.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Brussels delays AI gigafactories again, extending deadline for European projects - Escudo Digital",
+   "zusammenfassung": "Brussels delays AI gigafactories again, extending deadline for European projects Escudo Digital",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYlhra0EtaFdFSGNJX19wa1NNUEcxdFZhNXFnalNyZkFIWnN1VHphcW9sSGNqTHBxdHV3MGJZUEFOaDRUWmFRa3J0UUxjN3UzOVNtZHY5UzVldWpUci16dEdaUWlUM2NxVHVicDBJVUd2Z0dEN3hNZTJYOWxfY3BJamtzT0p2dWsxS05wSTBzeU9WeWt0M05FYVFYUU9NSTRLN3hvd1BwRVJjbmJlbXMw?oc=5"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVzRXZE9rZVJkX3RfQkNwZWNic0dhT0xCbVJ5Zk9jYUh5TzFzeUxEbnlnOEtsVHJUVXBPbFRsZWJDQnlTNzhYcEZLSFprbUNRLXBvNVZFZ2djMjNEV2VmM1BYc0lJTHUtM2dsMURQRWpaejdvcmxCZjJzM0Z4S1Vkcm9abkJQRGdIbmxFQWRuQUlZUmxNSEQtREc1dmZxTUUxZUhBZGJUNnViaVRJVVdDMzkwQmhEUFk?oc=5"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlZxc0dOdFNqemdjbUxmNU9SVW9DY045YmlGYlVwWm8yb3ZsTWhnbmxyTW1pek5mMEc3SGN1R1o3Vm5pWVg5LTVXYWJnNndOTmRxX0RFOGdNaGp0blA1QlZqUDI2TEFTVk1IelpFU2t1WlRTUzBQczRHNThQVHllWGQyRkxrTURN?oc=5"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONnM1UVRvT2Y1LXJFWGpZeFhhUmNNWERhbi1QUlFIWkEzUjFnMXQ3U0xfYVVaSFBKdXRPdUtwUGtGUFZWdU9lZU05ZTdwY0w5LWFScVlZVXJBTFlGVDY1Qzlrb2JWdmlzNHBKY0dfOTg1UWU3VjY4MDEtQllUX1U1SjdpRUlLTUVfOWNRQU5TVzlsUnRXQ0ZxaVUtMHVKSXExZXV6M01KNElMMEVWNFF6a3ZVTDVOZUh6NUlPREpRRkZuQWxjM1JndGtlT3lKcWE3TExTeTMySGc?oc=5"
     }
    ]
   },
   {
-   "titel": "KI-Kennzeichnung: Übergangsfrist für ältere Modelle endet am 2. Dezember",
-   "zusammenfassung": "Am 2. Dezember endet nach dem AI Act die Übergangsfrist für bestehende generative KI-Systeme. Ab dann gelten die Kennzeichnungspflichten auch für ältere Modelle.",
-   "warum_wichtig": "Anbieter, die schon länger KI-Inhalte erzeugen, müssen ihre Systeme bis Mittwoch anpassen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "AI has solved maths' greatest problem. What next?",
+   "zusammenfassung": "",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Sifted",
+     "url": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/"
+    }
+   ]
+  },
+  {
+   "titel": "Feijoo kann in Spanien regieren + Lob für AI-Act - Table.Briefings",
+   "zusammenfassung": "Feijoo kann in Spanien regieren + Lob für AI-Act Table.Briefings",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNanBtRHU2b0E1c2NBNmN3YlI1aXlkR3VuYTZtX3Z2Qy1rVWpjM0dJUkZMckc3RE9zdlYwYmRDSzdEQVNDSFRhUU51M2YyTlVmdUtERGpRMUlwYy1JRy1UNzFWalFtaHlHMG5qUWdMZTVHOXdKS1BBUnBiQmNGR0JvSUdvU3Rfa295OEpUd0FTTDg2a3R1UkFsMktncGQweUVWeHZWSEItUmtVUDVjaThWS0ZXUTVHeWVKY2F3TQ?oc=5"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNVNkSE8tXzJ0Y2FBcnBxSkU3aXNzaDZ4UHctVmdSdmVidUZPSGhKbFdUMG1WMDBlcVBwVkZ4UjRSS1ZmWjlXbHFodXpUY1hlSy05cVRIM1poWk1QY1liYmhib0xUaWhyMVNIblpXRmh4ZGJNRTBOZ25HbmhiWDg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0psdTViTWZYMU5HMlhFNjFaVl96Znl3MFdOVks0cnQwa2luQUktSkkxckVsdG95dDFURnJmcVUtYW1UQ0dPWTJtMlUyM2hycVIxQ1Fpa2ZtY21OekJXTDAyUmlzNm4wMzQ3WlpKbng2aEVadWVwOGJsZmxMaDczM0FJUEJoLXBjSHpKeFJGUGxQaHk3M3lEdTd1SnV0bzltb2F3?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Britisches Parlament fordert ungeschwärzten Sicherheitsbericht von Anthropic",
-   "zusammenfassung": "Das britische Parlament erhöht den Druck auf Anthropic: Ausschussvorsitzender Liam Byrne fordert bis zum 4. Dezember die ungeschwärzte Fassung eines Sicherheitsberichts der Organisation METR zur KI-Beschleunigung.",
-   "warum_wichtig": "Auch europäische Aufsichtsbehörden dürften verfolgen, wie viel Transparenz Parlamente von KI-Laboren durchsetzen können.",
-   "kategorie": "Sicherheit",
+   "titel": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "zusammenfassung": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
     }
    ]
   },
   {
-   "titel": "Terence Tao kritisiert KI-Beweise großer Tech-Konzerne als „Giftmüll“",
-   "zusammenfassung": "Der Mathematiker Terence Tao skizziert seine Vision von „Big Math“, bei der Teams aus Menschen und KI tausende Probleme systematisch erschließen. Aktuelle KI-Beweise großer Tech-Konzerne kritisiert er dagegen als „Giftmüll“.",
-   "warum_wichtig": "Die Debatte zeigt, dass KI-Erfolge in der Forschung auch nachvollziehbar und überprüfbar sein müssen.",
-   "kategorie": "Forschung",
+   "titel": "Jensen Huang scheduled to testify before Congress this week",
+   "zusammenfassung": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/terence-tao-erwartet-big-math-nennt-aktuelle-ki-beweise-aber-giftmuell/"
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
     }
    ]
   }
  ],
- "datum": "2026-11-29",
- "erstellt": "2026-11-29T06:43+01:00",
- "modus": "ki",
- "anzahl_meldungen": 75,
+ "datum": "2026-11-30",
+ "erstellt": "2026-11-30T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 74,
  "feeds": {
-  "The Decoder": "7 Meldungen",
-  "heise online": "5 Meldungen",
+  "The Decoder": "6 Meldungen",
+  "heise online": "4 Meldungen",
   "t3n": "10 Meldungen",
-  "Golem": "3 Meldungen",
-  "netzpolitik.org": "1 Meldungen",
+  "Golem": "1 Meldungen",
+  "netzpolitik.org": "0 Meldungen",
   "tagesschau": "0 Meldungen",
-  "Google News (KI Deutschland)": "19 Meldungen",
-  "Google News (EU KI-Politik)": "33 Meldungen",
-  "Google News (Europe AI)": "15 Meldungen",
+  "Google News (KI Deutschland)": "17 Meldungen",
+  "Google News (EU KI-Politik)": "19 Meldungen",
+  "Google News (Europe AI)": "16 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
-  "Sifted": "0 Meldungen",
-  "TechCrunch AI": "3 Meldungen",
-  "The Verge AI": "1 Meldungen",
+  "Sifted": "1 Meldungen",
+  "TechCrunch AI": "5 Meldungen",
+  "The Verge AI": "2 Meldungen",
   "MIT Technology Review": "0 Meldungen",
   "Ars Technica AI": "0 Meldungen"
  }
