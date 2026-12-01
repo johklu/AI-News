@@ -1,134 +1,150 @@
 {
- "lage": "Guten Morgen und einen guten Start in die Woche! Der Digitalminister hält Altersprüfungen auch bei KI für denkbar, und die Bundeswehr erhält Kampf-KI aus der Ukraine. Brüssel verschiebt die Frist für KI-Gigafabriken erneut, und Anbietern von Deepnude-Apps drohen hohe Strafen.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Digitalminister hält Altersprüfung auch bei KI für denkbar",
-   "zusammenfassung": "Der Digitalminister kann sich eine Altersprüfung auch für KI-Anwendungen vorstellen.",
-   "warum_wichtig": "Kinder und Jugendliche in Deutschland könnten künftig nur noch eingeschränkt Zugang zu KI-Chatbots bekommen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Netflix zwingt deutsche Synchronsprecher zum KI-Training: Widerstand wächst - FAZ",
+   "zusammenfassung": "Netflix zwingt deutsche Synchronsprecher zum KI-Training: Widerstand wächst FAZ",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUlWM3o3Y21oZVY3a1I2Q2E1QVlUZ1d5eHd2RGV1cGpweEFNTG1PNlZ0azVyS0wwblVfOEppQ1Axd3p6M0RHeGhMeVh3NFdtUHVkRUNicmY1TWNYMlpXYVR0QlZCMFFRRkk4dXBqWktRa0JkNHd2RGc2cHZEMHRuTkpwSkx1MlpaNkFoaHB5N3l5dVdGTmJGTzdHRzk1NUxDMjVMMWlPT0s?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdktOSXVrYkRpUUl4bm81VVpwOHVxYWxyYlRTOVEzNE1hdjlOcHNaT3JCOW9Rdm9kbjNUMmJBUEtxMlQ5TnppX2pqZjlMWFlCN0VXbTVrX2E1dHc2Yy1QUEVJZmplT0tKZ3RDNzFwOUhsaU83eUNSXzdqN1hwLUR5eWtSZVVGUF85dFFNQVhaemJOWFRXRXEzVlNxNmlTbV8yYU5oVGhoM2Q4SDFweFRrSC1oR3hmVjhxRkVGSnhUU1M0S056YVFwN3hBZ21zT1BpVHBLbVVxUzdZallLODlIYkVEZEp1WTRiT3VtM3FDaVlocFRzX0Z3?oc=5"
     }
    ]
   },
   {
-   "titel": "Bundeswehr erhält Kampf-KI „Delta“ aus der Ukraine",
-   "zusammenfassung": "Die Bundeswehr erhält laut n-tv mit „Delta“ eine hochmoderne Kampf-KI aus der Ukraine.",
-   "warum_wichtig": "Deutschland übernimmt damit im Krieg erprobte KI-Technik für die eigene Verteidigung.",
-   "kategorie": "Sicherheit",
+   "titel": "Dienstag:Fahrkarten-Apps offline, Rolle rückwärts bei KI-Training",
+   "zusammenfassung": "Probleme bei Fahrkarten-Apps + Google rudert bei KI-Training zurück + Plan für europäische Herstellung + EU gegen US-Zwangsmaßnahmen + KI und Kryptografie",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdGtZX2NCbjRWUVRMbWNab0VGOXIwS0hnNUsyMENNNFBTU2NCeGFkSXdXekFmQ0Q5U0lDcHhWUjlDV0J0aTRucllyWmJWMFhZcUFfSWxwZDFJVDlaQkQ1VjIzVENsSUEwdGRkc2x2ZFNHR2tlaFp4NjJKM2lScFdLYS1oNDRhUC1PdXJKSkZWVmk4VUQ0aTFQZWNDS3Vqb3Jo?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Dienstag-Fahrkarten-Apps-offline-Rolle-rueckwaerts-bei-KI-Training-11543690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "Palantir-Chef Karp nennt Deutschland ein Tech-Desaster",
-   "zusammenfassung": "Palantir-Chef Karp bezeichnet Deutschland als Tech-Desaster und verkauft seine KI stattdessen an Polen.",
-   "warum_wichtig": "Die Kritik trifft eine Debatte über Deutschlands digitale Rückstände, aber auch über die Abhängigkeit von US-Anbietern.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "Chunghwa Telecom meldet KI-gestützten Cyberangriff - 46.000 Datensätze gefährdet - MarketScreener Deutschland",
+   "zusammenfassung": "Chunghwa Telecom meldet KI-gestützten Cyberangriff - 46.000 Datensätze gefährdet MarketScreener Deutschland",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmRDRFgtSVJJU1N5Y3hQSEVUZTU4S2ZFQU9VM2kzeTVVOFBrSS1zMDEzc0lleGF0SHlOVndVQjRFZmNTcjNLOHFGOC04R1dsRHczT2pUUWtXdHk0M1RseHRPaHMtWGtoYTVJcUJVRndnOGdyWGg3UmNxalJRQ1M1OGxVejJhZHRRYUZ2LVhKVW1UX1NKdXN3SWV2bnhXQzVjLUZOOU1FSVIzYnM5RlpWeXR1SkJhclo0Vl9WR25ZVU5yclI1?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaXI0dkFFdm5Oc09saTNrOHQ2NVBhRlZHcklJRjdwWUJKczI3MGtKODNIZXVWaUFtQVlRYjdXTnU4TGZ3TE5EN0VSZ1JPdmNTV2QzVnU3MElLNWpidzF0R2JLaEJnd1c3ZG4wbndISjNEWWV2bEZtQUN5aTJWc2N3cHFQeDIta0hRQ0doTU1ueG5VejVuZ2tqREl0cTVBWFpQZ0cxRnY1U2lLWHBUSXdCWV9PUEZiZjNNYjVrY2NYdWFQRVByQkNTTkNBUVZfNWw0VzVENURRSnNZZlZaUTR5Qw?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Digitalminister im Interview: Wildberger erwartet kräftigen Wachstumsschub durch KI - WirtschaftsWoche",
+   "zusammenfassung": "Digitalminister im Interview: Wildberger erwartet kräftigen Wachstumsschub durch KI WirtschaftsWoche",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnlmY2Q1dU5VM1diUzVBX29jR0kxTW03c3djMUhWa1VmaWtKTDVramVIU3I1OHp3RlpxcU5aUFNjQ3Fnd3FOak9PbnlwMUlWaWJhWDllSEVrUlVxS3dyZktheWJyTWlXMGhNWW1SWUlmcDZJeUFGUTdqdHljR19lOXRhZDZTUnBvTEZDX0g0YWNoVGZWUWM3djZSSkdKLTF6a2E2Y0RDMzVwdEprVFk5WllxemhsVXhLV1EyQlpoMkc0SWtITHdUOHJUd01BSzNpWXltQTdLU1NCSGJk?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Ein Deutschland, das möglich gewesen wäre - WELT",
+   "zusammenfassung": "Ein Deutschland, das möglich gewesen wäre WELT",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVV4R1V4SWs5ai03NGx3MTZvUlZ5REhqcG5FUUQwb2ktTEExVVNPaXdpQjk4dWhoZzdvRm1yX0xlSjJKNk0zb1VMRU5raU1wRHk0RXQydlphTng5RnhmM1ZrLUNpY19ldFEzdl9kd3JfZ2ZxQUNLWEFLbFFMRThWaVI1TDNqZS1zR1JnQ2JZOTVSWExmWlFTelBXZ2J3SnkwVVB1bXNjVzU1Vy1Qc2c?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "Brüssel verschiebt Frist für KI-Gigafabriken erneut",
-   "zusammenfassung": "Die EU-Kommission hat die Frist für europäische Projekte zu KI-Gigafabriken erneut verlängert.",
-   "warum_wichtig": "Interessierte Standorte und Konsortien, auch aus Deutschland, bekommen mehr Zeit, aber der Ausbau verzögert sich.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "AI Agents Can Move Money, but Who Pays When They Get It Wrong? - Finance Magnates",
+   "zusammenfassung": "AI Agents Can Move Money, but Who Pays When They Get It Wrong? Finance Magnates",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONnM1UVRvT2Y1LXJFWGpZeFhhUmNNWERhbi1QUlFIWkEzUjFnMXQ3U0xfYVVaSFBKdXRPdUtwUGtGUFZWdU9lZU05ZTdwY0w5LWFScVlZVXJBTFlGVDY1Qzlrb2JWdmlzNHBKY0dfOTg1UWU3VjY4MDEtQllUX1U1SjdpRUlLTUVfOWNRQU5TVzlsUnRXQ0ZxaVUtMHVKSXExZXV6M01KNElMMEVWNFF6a3ZVTDVOZUh6NUlPREpRRkZuQWxjM1JndGtlT3lKcWE3TExTeTMySGc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOTJmM2tYczdkUnloS3V2cF9keHhhajhmVEd0MWNZd25yc2lhZ2N4OTc5SjZRbE5MNlJaVzZXaU8wLWF0ZUVBX1czOGxYTFpRWmZqMkNHLVIzSnU4ZnpwRmJfMGJaTk5CWXg1d2szam83WjNKWG4zc3dlY3JlR2xRNVRNRkRRcXlBY0xIOGVMX3pUaF9nMGZOdU5wVnVUVzVsNlBN?oc=5"
     }
    ]
   },
   {
-   "titel": "Deepnude-Verbot: Unternehmen drohen bis zu 35 Millionen Euro Strafe",
-   "zusammenfassung": "Mit dem Verbot von Deepnude-Anwendungen in der EU drohen Unternehmen bei Verstößen Strafen von bis zu 35 Millionen Euro.",
-   "warum_wichtig": "Anbieter von Bildgeneratoren müssen ihre Schutzmechanismen in der EU sofort ernst nehmen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
+   "zusammenfassung": "",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDBpclJ6LU1mc0plTXNtZjRhc1VWOGVsWmlYeWxNMUFUYnVkc3VELWFvRWlUZzhFeFg5cFd0bGhqdlhHQ0YyNVEwM1J6UFJpMjZQeWJudVh6SDhES3ZEN0xmbFV4RmhyWlhWSlFPeTllcmJaUUU2UnNJVTFUVmtBazZjUi01dkNCSHBKWlRXMHBXbnpQdF8xV0FNTXlqalZQQUVzNTE0QlN6R0t1OGw1bERDVGpQTEE?oc=5"
+     "name": "Sifted",
+     "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/"
     }
    ]
   },
   {
-   "titel": "Dänische Datenschützer prüfen KI der Steuerbehörde",
-   "zusammenfassung": "Die dänische Datenschutzaufsicht untersucht ein KI-System der Steuerbehörde, das Beschäftigte für persönliche Steuerprüfungen auswählt. Es markiert bis zu zwei Prozent der Mitarbeiter.",
-   "warum_wichtig": "Der Fall zeigt, wie genau europäische Aufseher KI-Einsatz in Behörden inzwischen kontrollieren.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "From analytics to autonomy: How enterprises can let AI act without losing control - YourStory.com",
+   "zusammenfassung": "From analytics to autonomy: How enterprises can let AI act without losing control YourStory.com",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDFCYzNvVWszejlyalBEdHZmcFpmMUN5ZWRyQzdLVVluYnJyblY0dUh2T1JrS1JwZlVXUTFfd3Zzbjl4cnQxTHBrM2ZabjVRV2xWTjVwcFZ3OFYyTW93bHJjbm5LQ1djM3BfZ3Bmd1o4cDAxUThCUG9EZTZIYUhnd2ZjNGh2dUlEeEEwbXMySnl3TG0yek90V1V0Sm4?oc=5"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkhDWTNYb094RXBtRE9takdmdnRzM2JpOGFPYzY1UDlqQTZwR2JVb2NHUk10MEJkcHYyMk4zZnN5Wkk1TFAzc0JYUDNHb2dieTFqbEVBTFppV09nVHE5UFNYRlBoaDZWbVJmMVBGUXoyazYxLVNwUlhYOFg4dGdpb3g4VGpreXRKb0NqeE91cUg2U2ZId1Q2RVZRWVktN3lieXFZYUF6dmJYVUpYczl6YWl3d0drRzg?oc=5"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdThQY2tyVDNrYk5MMERETEdHOFpEMnZBZzdfX3ZxYWJFbTdZSHpQaU5mR1JnLTFScXJhcm1rSUg2bGxSaFdvSTktLTRxZ1hMRGZmc09pZFN6QVphRGtuQ2I3aWhaa2V3SU5YcGdRSlNsajBBUUlNakozb3UxLWhaNkt4ZGFHTm5rTVZGdFIxeTNZNHZa?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGx3ZGU2ZU5iUnFiU0ZwSE41emJwUHBwRk54T0x3dXp2S1kzUmVKdDhqYU52NHlGTkM1Njg4eGRpQXRLdFFocUx4NFpOQXZMN2l2cVVxMEZ4aVpYUktROV9fVkZmbWpGQ0xhbDV2bGpRVDRyUDZ5cndxSFF3TFRjN1NlYjBTVGlPMmdUYVpmcFdpQmZmNVlGQ1p0Ql9yUWdESVlEQWlDQ2VTZEE?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Jensen Huang soll diese Woche vor dem US-Kongress aussagen",
-   "zusammenfassung": "Nvidia-Chef Jensen Huang soll diese Woche vor beiden Kammern des US-Kongresses aussagen. Auch Nvidias Chefjurist Tim Teter wird in einer nichtöffentlichen Sitzung befragt.",
-   "warum_wichtig": "Die Anhörungen könnten zu strengeren Regeln für den Chipexport führen, die auch Europa betreffen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Anthropic says its AI hasn’t broken current encryption standards",
+   "zusammenfassung": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
     }
    ]
   },
   {
-   "titel": "Black Friday bringt Rekord für KI-Shopping-Agenten",
-   "zusammenfassung": "Laut Daten des Zahlungsdienstleisters Stripe war der Black Friday der bisher geschäftigste Tag für KI-Shopping-Agenten. Das Transaktionsvolumen stieg um 36 Prozent gegenüber dem bisherigen Rekordtag.",
-   "warum_wichtig": "Auch Händler in Europa müssen sich darauf einstellen, dass zunehmend KI-Agenten für Kunden einkaufen.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+   "zusammenfassung": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/"
+     "name": "Ars Technica AI",
+     "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
     }
    ]
   }
  ],
- "datum": "2026-11-30",
- "erstellt": "2026-11-30T06:42+01:00",
- "modus": "ki",
- "anzahl_meldungen": 74,
+ "datum": "2026-12-01",
+ "erstellt": "2026-12-01T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 100,
  "feeds": {
-  "The Decoder": "6 Meldungen",
-  "heise online": "4 Meldungen",
+  "The Decoder": "8 Meldungen",
+  "heise online": "17 Meldungen",
   "t3n": "10 Meldungen",
-  "Golem": "1 Meldungen",
+  "Golem": "8 Meldungen",
   "netzpolitik.org": "0 Meldungen",
-  "tagesschau": "0 Meldungen",
-  "Google News (KI Deutschland)": "17 Meldungen",
-  "Google News (EU KI-Politik)": "19 Meldungen",
-  "Google News (Europe AI)": "16 Meldungen",
+  "tagesschau": "2 Meldungen",
+  "Google News (KI Deutschland)": "35 Meldungen",
+  "Google News (EU KI-Politik)": "23 Meldungen",
+  "Google News (Europe AI)": "29 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
-  "Sifted": "1 Meldungen",
-  "TechCrunch AI": "5 Meldungen",
-  "The Verge AI": "2 Meldungen",
-  "MIT Technology Review": "0 Meldungen",
-  "Ars Technica AI": "0 Meldungen"
+  "Sifted": "3 Meldungen",
+  "TechCrunch AI": "13 Meldungen",
+  "The Verge AI": "8 Meldungen",
+  "MIT Technology Review": "4 Meldungen",
+  "Ars Technica AI": "5 Meldungen"
  }
 }
