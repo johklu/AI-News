@@ -1,134 +1,138 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen! Ab heute gelten in der EU das Verbot sexualisierter Deepfakes und die Kennzeichnungspflicht für KI-Inhalte. In Deutschland wird gefordert, die Rechenzentrumskapazität zu vervierfachen, und in Washington räumt Nvidia-Chef Huang vor dem Kongress schwere Fehler ein.",
  "deutschland": [
   {
-   "titel": "Mittwoch: Börsenlegende Warren Buffett ist tot, Nvidia-Chef vor US-Ausschüssen",
-   "zusammenfassung": "Abschied von Investor-Ikone + Jensen Huang mit US-Nationalstolz + Exportkontrolle chinesischer Roboter + Verunsicherung bei ePA-Einträgen + Bit-Rauschen",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Mittwoch-Boersenlegende-Warren-Buffett-ist-tot-Nvidia-Chef-vor-US-Ausschuessen-11545245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "titel": "NEC entwickelt KI-Technologie für Katastropheneinsätze - MarketScreener Deutschland",
-   "zusammenfassung": "NEC entwickelt KI-Technologie für Katastropheneinsätze MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KI-Souveränität: Deutschland soll Rechenzentrumskapazität vervierfachen",
+   "zusammenfassung": "Um bei KI unabhängiger zu werden, soll Deutschland seine Kapazität an Rechenzentren vervierfachen.",
+   "warum_wichtig": "Ohne deutlich mehr Rechenzentren bleiben deutsche Unternehmen bei KI auf ausländische Anbieter angewiesen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXo3cmtacmZlZDhWOFl0ZThQMXJLSk4xRkFicU5IU1JEXzJJczhOSU5FOU0tZVFqeGQtb0Y2MlBFNjczMklWdTVrZ1dlQjYxNTJMeXlfSWN5RzNQTlY5UG1FTHJOek1JdEJuQ1Vwem9keHE3MC1IZG16cGh3TDFVVzRUYTlTSjdzSXU0M0c0WGxwbjVzTW1BTzkzYnBZVDdPQU4zN04zUkpRdEFCZnBqQlhiU083dl85MEdlalR5UQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONDUyQ3RjSWp3UTdDbHZTZmpCanBZTk5TOTdMRE5SVUVLRG9KeXoySkdrNlRBLXpsWTBGUDRmTElIQW1iM1VDS2JIUGdsdS1RUlh2Z1JPbDgwY0VGNjduRVJfWE5CSFBzZUhXX1N6TnpqUVZtcngzd2FqNm01QnVDbkNLSWxSXzNUS1ZJMEVXTjBreVkyeFVleF9QUkNweDdmMU5EMEFEQ243TVNzTFJmejhyNWljWTFsTDFUOTAtZw?oc=5"
     }
    ]
   },
   {
-   "titel": "Hoffnung gegen Resistenzen? Wie diese Viren Bakterien den Garaus machen können",
-   "zusammenfassung": "Phagen sind Viren, die Bakterien töten. Sie gelten als mögliche Rettung in der Antibiotika-Krise. Wie weit sind Therapiekonzepte in Deutschland?Viren, die Bakte",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "t3n",
-     "url": "https://t3n.de/news/hoffnung-resistenzen-viren-bakterien-1774328"
-    }
-   ]
-  },
-  {
-   "titel": "Klassenkampf und KI: Die Thesen der SPD klingen, als hätte KI sie verfasst - NZZ",
-   "zusammenfassung": "Klassenkampf und KI: Die Thesen der SPD klingen, als hätte KI sie verfasst NZZ",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Sana Kliniken testen KI gegen Lungenkrebs",
+   "zusammenfassung": "Die Sana Kliniken testen eine KI von Siemens Healthineers zur Erkennung von Lungenkrebs.",
+   "warum_wichtig": "KI könnte helfen, Lungenkrebs in deutschen Krankenhäusern früher zu erkennen.",
+   "kategorie": "Forschung",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNlZYLVFXTWZ6ZFNGYkwtNHpMNmUyYlBfQjNfSlUteTJfZXFCY1NWaUZFRU51TjlNa3VoZ3lvQlJLQ1drWWV6c0Rsa25mWkw1MjBjT3VmbUEzem0taUtqOTNxYkRraWdna29KRWtwbXEyMHpiWERDOHJpMER4enZERTM3Y3BwSTExOTFtME5Qc3lwck82eXdQc0g0THd2d3IyMkVPdzVrY2hVTVRvRXBLWE5NRHp2Vjc5TjhHNUFubkxRMHJhQW5jb2FleDBLXzQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnI5Wmw2V0pMcE1ld0pfbTQ1X1JKWlc5MWZEOFRzb0Z0U0ctd2JBZXNHMS04c1JFVHFOUU5SZWY5U2Y3cFBaVjE4a04wMzg3dWROeDdmeTZzZlczTi0wU2xSbkkxemwzcGY0bGlTNjFoVTVCUll0TmIxX2JvMjNIX1A1UXI2RFVGdmpldUZ1QlNVOEkyRi1zWUZRcU5RbTZxbFVoYk5TV1dNaUxMOVRwVEZydDlndlM5YlY3aA?oc=5"
     }
    ]
   },
   {
-   "titel": "KI-Waffen: Wer hat die Kontrolle? - www.tele.at",
-   "zusammenfassung": "KI-Waffen: Wer hat die Kontrolle? www.tele.at",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Flughafen Düsseldorf testet KI-Assistenten SAM",
+   "zusammenfassung": "Am Flughafen Düsseldorf startet der KI-Assistent SAM einen dreimonatigen Testbetrieb.",
+   "warum_wichtig": "Fluggäste in Deutschland begegnen KI zunehmend auch im Reisealltag.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWTdUZjJpbHdIZGlZVGV3eExHQmJLa251bFF2YmZhNl9sWGpocFlNYzdHbzI4N3hrM0N1THV5akktazdDbEEtaDRoTmI0aTdYbDVsS2JpeFhWaW1lcUpyVUZySEltRW83VUIxcjF3a3AtYWs5c1pJQjFXWkR2Z1pmemF4XzZXTVk?oc=5"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQXFpdHpHZk83WWpPSlJlTlBuenFSVG44dWIwOFZFSTRoUURVVTVLVUxGa0Y0M0lXQTF2VExscnFIVGZhWHVOSkhiSm9GdWhaN0haZU4zalNBVUpJRnRnOVN1dmRjNFhBLXZkMkptOXJQVFZELTBpNjdLemNWYkt2cUJWazFXRGV6X015TE92TllhVkJGT1UzWU1LWUl6RXhYX3pYZ29uUHhQdy1Yb1BWZWw2YnF0cDBLQnNlVE13?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "Ex-DeepMind and Meta scientists join Turing Institute veteran's new AI lab",
-   "zusammenfassung": "",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Ab heute: EU verbietet sexualisierte Deepfakes und verlangt KI-Kennzeichnung",
+   "zusammenfassung": "Ab dem 2. Dezember 2026 gilt in der EU das Verbot sexualisierter Deepfakes nach dem AI Act. Gleichzeitig endet die Frist für die Kennzeichnung KI-generierter Inhalte, auch für ältere Systeme.",
+   "warum_wichtig": "Anbieter von KI-Diensten in Europa müssen die neuen Pflichten ab sofort einhalten.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Sifted",
-     "url": "https://sifted.eu/articles/devotion-labs-founding-team/"
-    }
-   ]
-  },
-  {
-   "titel": "UK's AI ambitions collide with mounting safety fears",
-   "zusammenfassung": "",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNalhxclJpNDJNTjNkNkoza1BibDBzenM4WXB1QzVVUl9KVk82dTQ5LW9KZjZ0cDZMN2FQNXZRQ3RqUnJvd0kySHB4dExiNVBkR1BabEU5MENETFdnM242V2JXNXppalppeXVzOC1SVUhzZHAzRWk5cmFpMUY5eUUza2ZvZWE4MDB4enZkbUh0cXhiaWRV?oc=5"
+    },
     {
-     "name": "Sifted",
-     "url": "https://sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears/"
-    }
-   ]
-  },
-  {
-   "titel": "EU AI Act: what applies from 2 December 2026 - CASRAI",
-   "zusammenfassung": "EU AI Act: what applies from 2 December 2026 CASRAI",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON1hOSHFSR1NlYkdPZlN0V3Q0aTJiQmczbzJvTlpHb01sSDk4Zmh5VjdvQ0k1cFlTNVEwbkNRcHZyQXZJVlpwNG9HQWNpbFZNMTl0REJuamFUUlZfVGdaT0ZsQmlzYnliTUtENnhrdmxnYVBJZHp6TlRJNnY2eWVLUHdoMGFidzZUblZsaGY2bw?oc=5"
+    },
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Pd0dnSmFiUlUyU1BCdERyUWxfVG5wZy1DbVdkeElMamFMR2xrSVNnWDREbkg4WkVwNGpwQWF3QmRldlBNMmdoZU40ZWV3U240Z1dPSHlCQlFTelpWdDVua3gwekl4c3YxOC15eEpXSGxIb2lsQm53ZTZmdGdybFE?oc=5"
+    },
     {
      "name": "Google News (Europe AI)",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSVdSVS1RWlJUdUw3WWhwaklSODFYVWltNExhSVgxeFhoUkJNbTB6eEVlcFN1ckg0ZFlXbXRQS3NBVHFGZmhlNjRaM0xzUEFBZHpFU0FVTmt4NWZNd3BpblNuZEhfOTcyeGxwbG82ZWtfc2huT0RPV2l2Nmc?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Mistral veröffentlicht offenes Modell für Bild- und Videosuche",
+   "zusammenfassung": "Das französische KI-Unternehmen Mistral hat mit Mistral Multimodal Embed ein offenes Embedding-Modell vorgestellt, das Bilder, Videos und Texte in denselben Vektorraum übersetzt.",
+   "warum_wichtig": "Europäische Firmen bekommen damit ein frei nutzbares Werkzeug für die Suche in Bild- und Videoarchiven.",
+   "kategorie": "Produkte & Modelle",
+   "quellen": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/mistral-veroeffentlicht-offenes-embedding-modell-fuer-bild-und-videosuche/"
+    }
+   ]
+  },
+  {
+   "titel": "EU-Rat: Europa soll KI-Sicherheit unabhängig prüfen können",
+   "zusammenfassung": "Bei einem Treffen des EU-Rats forderte ein KI-Minister, Europa müsse die Sicherheit von KI mit eigenen, unabhängigen Mitteln prüfen können.",
+   "warum_wichtig": "Eigene Prüfkapazitäten würden Europa unabhängiger von Sicherheitsangaben der US-Anbieter machen.",
+   "kategorie": "Sicherheit",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRkttX09PSmFRYmtxQzNpQlNuc1hHT2l4UEdaREZDdlctbWlVZ2cwM2pkS3ByaGJUUlBDal90X3plTXdOYW5EXzVpTkRrNm5Vc2I1MkFqMlB0WEVWbzNCWmRlNkdoWWhWWGtfM3ZpNzVIT3dUZ0VkZk5ZVUNiREFfX0g1Z1htaURRRG1xNE1sb3ZLTEFiRDZEZGJSS0I5NkI1R2NmMndpZHRncVdfb3NHclc2SVNkZDFuLWQ3S0UtX1kyaHlJdnRUQ2tXUTFGdE41LXJxOUVnNA?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Anthropic seemed poised to end privacy — then its research dropped",
-   "zusammenfassung": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Huang räumt vor US-Kongress schwere Fehler ein",
+   "zusammenfassung": "Nvidia-Chef Jensen Huang hat vor dem US-Kongress „schwere Fehler“ eingeräumt, bestreitet aber, Alice Huang für eine Spionin gehalten oder Geheimnisse verraten zu haben. Er verteidigte Nvidias China-Strategie und erklärte, Nvidia müsse den Entscheidungen der US-Regierung folgen.",
+   "warum_wichtig": "Die Anhörung kann zu strengeren US-Exportregeln führen, die auch die Chipversorgung in Europa betreffen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+    },
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Jensen-Huang-Egal-was-die-US-Regierung-entscheidet-Nvidia-muss-gehorchen-11545201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/kongress-anhoerung-huang-will-geliebter-keine-geheimnisse-verraten-haben-2612-215873.html"
+    }
+   ]
+  },
+  {
+   "titel": "Anthropics Verschlüsselungs-Studie: Kein Ende des Datenschutzes",
+   "zusammenfassung": "Nach tagelangen Gerüchten über ein Ende der Internetverschlüsselung hat Anthropic seine Forschung veröffentlicht. Der neue Algorithmus gilt als völlig unpraktikabel, ist laut Fachleuten aber trotzdem bedeutsam.",
+   "warum_wichtig": "Die Entwarnung betrifft auch Banken und Behörden in Europa, die auf heutige Verschlüsselung angewiesen sind.",
+   "kategorie": "Sicherheit",
+   "quellen": [
+    {
+     "name": "Ars Technica AI",
+     "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+    },
     {
      "name": "The Verge AI",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
     }
    ]
-  },
-  {
-   "titel": "The unfolding Jensen Huang scandal: a timeline",
-   "zusammenfassung": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-    }
-   ]
   }
  ],
  "datum": "2026-12-02",
- "erstellt": "2026-12-02T06:42+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-02T06:43+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
