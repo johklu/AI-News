@@ -1,0 +1,42 @@
+{
+  "stand": "2026-12-02T05:42:23+00:00",
+  "lage": "Guten Morgen! Ab heute gelten in der EU das Verbot sexualisierter Deepfakes und die Kennzeichnungspflicht für KI-Inhalte. In Deutschland wird gefordert, die Rechenzentrumskapazität zu vervierfachen, und in Washington räumt Nvidia-Chef Huang vor dem Kongress schwere Fehler ein.",
+  "deutschland": [
+    {"titel": "KI-Souveränität: Deutschland soll Rechenzentrumskapazität vervierfachen",
+     "zusammenfassung": "Um bei KI unabhängiger zu werden, soll Deutschland seine Kapazität an Rechenzentren vervierfachen.",
+     "warum_wichtig": "Ohne deutlich mehr Rechenzentren bleiben deutsche Unternehmen bei KI auf ausländische Anbieter angewiesen.",
+     "kategorie": "Politik & Regulierung", "quellen": [10]},
+    {"titel": "Sana Kliniken testen KI gegen Lungenkrebs",
+     "zusammenfassung": "Die Sana Kliniken testen eine KI von Siemens Healthineers zur Erkennung von Lungenkrebs.",
+     "warum_wichtig": "KI könnte helfen, Lungenkrebs in deutschen Krankenhäusern früher zu erkennen.",
+     "kategorie": "Forschung", "quellen": [31]},
+    {"titel": "Flughafen Düsseldorf testet KI-Assistenten SAM",
+     "zusammenfassung": "Am Flughafen Düsseldorf startet der KI-Assistent SAM einen dreimonatigen Testbetrieb.",
+     "warum_wichtig": "Fluggäste in Deutschland begegnen KI zunehmend auch im Reisealltag.",
+     "kategorie": "Produkte & Modelle", "quellen": [44]}
+  ],
+  "eu": [
+    {"titel": "Ab heute: EU verbietet sexualisierte Deepfakes und verlangt KI-Kennzeichnung",
+     "zusammenfassung": "Ab dem 2. Dezember 2026 gilt in der EU das Verbot sexualisierter Deepfakes nach dem AI Act. Gleichzeitig endet die Frist für die Kennzeichnung KI-generierter Inhalte, auch für ältere Systeme.",
+     "warum_wichtig": "Anbieter von KI-Diensten in Europa müssen die neuen Pflichten ab sofort einhalten.",
+     "kategorie": "Politik & Regulierung", "quellen": [52, 24, 58, 8]},
+    {"titel": "Mistral veröffentlicht offenes Modell für Bild- und Videosuche",
+     "zusammenfassung": "Das französische KI-Unternehmen Mistral hat mit Mistral Multimodal Embed ein offenes Embedding-Modell vorgestellt, das Bilder, Videos und Texte in denselben Vektorraum übersetzt.",
+     "warum_wichtig": "Europäische Firmen bekommen damit ein frei nutzbares Werkzeug für die Suche in Bild- und Videoarchiven.",
+     "kategorie": "Produkte & Modelle", "quellen": [30]},
+    {"titel": "EU-Rat: Europa soll KI-Sicherheit unabhängig prüfen können",
+     "zusammenfassung": "Bei einem Treffen des EU-Rats forderte ein KI-Minister, Europa müsse die Sicherheit von KI mit eigenen, unabhängigen Mitteln prüfen können.",
+     "warum_wichtig": "Eigene Prüfkapazitäten würden Europa unabhängiger von Sicherheitsangaben der US-Anbieter machen.",
+     "kategorie": "Sicherheit", "quellen": [72]}
+  ],
+  "welt": [
+    {"titel": "Huang räumt vor US-Kongress schwere Fehler ein",
+     "zusammenfassung": "Nvidia-Chef Jensen Huang hat vor dem US-Kongress „schwere Fehler“ eingeräumt, bestreitet aber, Alice Huang für eine Spionin gehalten oder Geheimnisse verraten zu haben. Er verteidigte Nvidias China-Strategie und erklärte, Nvidia müsse den Entscheidungen der US-Regierung folgen.",
+     "warum_wichtig": "Die Anhörung kann zu strengeren US-Exportregeln führen, die auch die Chipversorgung in Europa betreffen.",
+     "kategorie": "Politik & Regulierung", "quellen": [65, 73, 16, 68]},
+    {"titel": "Anthropics Verschlüsselungs-Studie: Kein Ende des Datenschutzes",
+     "zusammenfassung": "Nach tagelangen Gerüchten über ein Ende der Internetverschlüsselung hat Anthropic seine Forschung veröffentlicht. Der neue Algorithmus gilt als völlig unpraktikabel, ist laut Fachleuten aber trotzdem bedeutsam.",
+     "warum_wichtig": "Die Entwarnung betrifft auch Banken und Behörden in Europa, die auf heutige Verschlüsselung angewiesen sind.",
+     "kategorie": "Sicherheit", "quellen": [46, 4]}
+  ]
+}
