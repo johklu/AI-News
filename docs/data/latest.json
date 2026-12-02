@@ -1,166 +1,150 @@
 {
- "lage": "Guten Morgen! Digitalminister Wildberger hält eine europäische KI-Aufholjagd für möglich, und die EU will bis 2030 massiv Rechenkapazität aufbauen. Ab morgen sind Nudify-Apps in der EU verboten, und Anthropic bremst das Training seines nächsten Modells.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Wildberger hält europäische KI-Aufholjagd für möglich",
-   "zusammenfassung": "Digitalminister Wildberger hält es für möglich, dass Europa bei KI aufholt. Im Interview erwartet er zudem einen kräftigen Wachstumsschub durch KI.",
-   "warum_wichtig": "Die Bundesregierung setzt auf KI als Wachstumsmotor für die deutsche Wirtschaft.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Mittwoch: Börsenlegende Warren Buffett ist tot, Nvidia-Chef vor US-Ausschüssen",
+   "zusammenfassung": "Abschied von Investor-Ikone + Jensen Huang mit US-Nationalstolz + Exportkontrolle chinesischer Roboter + Verunsicherung bei ePA-Einträgen + Bit-Rauschen",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkx1MU51RDJ3Qzd3M3V0ckkxbmtvTXJXTWpBaDB4OGxuNUUzbmxVWWRzT0xfUFIwdUFZRkdMendFd3dKVWptRXhOWmpTM2JXSWhWeTM0R2pSaDdtaEtTc0NOUDVCZW1Jd0tBRUQ5YkY3NnJZa2NjS2RIemZXR2pjQkJNTl9JYVY0Vm9HcTIxVHQxNEtUMVZJQndXTHlwc2FY?oc=5"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZTQ3RHBMNWJjVm4yd09aYnlTLXZEdkQwcHJMXzhRa0Q5UEd5RmdyWDJiaTlpMDBpaG5yLS1VRnl5cWJiV19mTm1SQUdzdlZFSkl2WFpKYmhPZDhpUTV1alhCcl9SbWpMcDZVcVVicHhiSDc0c3k5VFFWMDlvajIxN285cVRBVVp6S1M4OXJROVZYUUstODF6QWZBaVN1dG1ZbFRvUjdxZG4zTFdhdFc4V1RrS2hzVURwZHhjQ3k4UlE?oc=5"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdnlmY2Q1dU5VM1diUzVBX29jR0kxTW03c3djMUhWa1VmaWtKTDVramVIU3I1OHp3RlpxcU5aUFNjQ3Fnd3FOak9PbnlwMUlWaWJhWDllSEVrUlVxS3dyZktheWJyTWlXMGhNWW1SWUlmcDZJeUFGUTdqdHljR19lOXRhZDZTUnBvTEZDX0g0YWNoVGZWUWM3djZSSkdKLTF6a2E2Y0RDMzVwdEprVFk5WllxemhsVXhLV1EyQlpoMkc0SWtITHdUOHJUd01BSzNpWXltQTdLU1NCSGJk?oc=5"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWTg2cU9oYldoVGV2YUtxV05QMjFTcFhSS2tjeXR0ektRTDNSZVRQalk5RE9PcFFtTVhXNlY1WmxzWHRxM3RtTUI1REZLcm5XbVhiVTMzRmhza1JCTGdfUzlveEFkYS04NVJ5NThFNllsS2tZeUR2R2JOLWRweWI5aV9RdUJRMEp1Rll6OHo4OGZRRF9DN1ZwUG5LTWhfWE1HMWNn?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Mittwoch-Boersenlegende-Warren-Buffett-ist-tot-Nvidia-Chef-vor-US-Ausschuessen-11545245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "Deutscher Licht-KI-Chip von Q.ant muss sich bei Ionos beweisen",
-   "zusammenfassung": "Der deutsche KI-Chip von Q.ant rechnet mit Laserlicht statt Strom und soll so Energie und Kühlung in Rechenzentren sparen. Nun muss er sich beim Cloud-Anbieter Ionos im Einsatz bewähren.",
-   "warum_wichtig": "Gelingt der Praxistest, könnte eine deutsche Technik helfen, den Stromhunger von KI-Rechenzentren zu senken.",
-   "kategorie": "Forschung",
+   "titel": "NEC entwickelt KI-Technologie für Katastropheneinsätze - MarketScreener Deutschland",
+   "zusammenfassung": "NEC entwickelt KI-Technologie für Katastropheneinsätze MarketScreener Deutschland",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xS1JiQXp6cFpRTGlTNXdsSkc3RWVnU0Jhd2k4MWptZUpIdVVScklCQmFkS0RRMFJVSThrV2dkSnlseXFzdFJVeGVvOWg3V2czd2c0RnZpd1M5Ti1xdjR3b01tR0VLeDBwZUJSV01NSWg?oc=5"
-    },
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXo3cmtacmZlZDhWOFl0ZThQMXJLSk4xRkFicU5IU1JEXzJJczhOSU5FOU0tZVFqeGQtb0Y2MlBFNjczMklWdTVrZ1dlQjYxNTJMeXlfSWN5RzNQTlY5UG1FTHJOek1JdEJuQ1Vwem9keHE3MC1IZG16cGh3TDFVVzRUYTlTSjdzSXU0M0c0WGxwbjVzTW1BTzkzYnBZVDdPQU4zN04zUkpRdEFCZnBqQlhiU083dl85MEdlalR5UQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Hoffnung gegen Resistenzen? Wie diese Viren Bakterien den Garaus machen können",
+   "zusammenfassung": "Phagen sind Viren, die Bakterien töten. Sie gelten als mögliche Rettung in der Antibiotika-Krise. Wie weit sind Therapiekonzepte in Deutschland?Viren, die Bakte",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
     {
      "name": "t3n",
-     "url": "https://t3n.de/news/qant-lichtchip-ki-praxistest-ionos-1776123"
+     "url": "https://t3n.de/news/hoffnung-resistenzen-viren-bakterien-1774328"
     }
    ]
   },
   {
-   "titel": "Widerstand deutscher Synchronsprecher gegen Netflix-KI-Training wächst",
-   "zusammenfassung": "Netflix verlangt von deutschen Synchronsprechern, dass ihre Stimmen für KI-Training genutzt werden dürfen. Laut FAZ wächst der Widerstand dagegen.",
-   "warum_wichtig": "Der Streit entscheidet mit darüber, ob Sprecherinnen und Sprecher in Deutschland Kontrolle über ihre Stimme behalten.",
-   "kategorie": "Gesellschaft",
+   "titel": "Klassenkampf und KI: Die Thesen der SPD klingen, als hätte KI sie verfasst - NZZ",
+   "zusammenfassung": "Klassenkampf und KI: Die Thesen der SPD klingen, als hätte KI sie verfasst NZZ",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdktOSXVrYkRpUUl4bm81VVpwOHVxYWxyYlRTOVEzNE1hdjlOcHNaT3JCOW9Rdm9kbjNUMmJBUEtxMlQ5TnppX2pqZjlMWFlCN0VXbTVrX2E1dHc2Yy1QUEVJZmplT0tKZ3RDNzFwOUhsaU83eUNSXzdqN1hwLUR5eWtSZVVGUF85dFFNQVhaemJOWFRXRXEzVlNxNmlTbV8yYU5oVGhoM2Q4SDFweFRrSC1oR3hmVjhxRkVGSnhUU1M0S056YVFwN3hBZ21zT1BpVHBLbVVxUzdZallLODlIYkVEZEp1WTRiT3VtM3FDaVlocFRzX0Z3?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNlZYLVFXTWZ6ZFNGYkwtNHpMNmUyYlBfQjNfSlUteTJfZXFCY1NWaUZFRU51TjlNa3VoZ3lvQlJLQ1drWWV6c0Rsa25mWkw1MjBjT3VmbUEzem0taUtqOTNxYkRraWdna29KRWtwbXEyMHpiWERDOHJpMER4enZERTM3Y3BwSTExOTFtME5Qc3lwck82eXdQc0g0THd2d3IyMkVPdzVrY2hVTVRvRXBLWE5NRHp2Vjc5TjhHNUFubkxRMHJhQW5jb2FleDBLXzQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Waffen: Wer hat die Kontrolle? - www.tele.at",
+   "zusammenfassung": "KI-Waffen: Wer hat die Kontrolle? www.tele.at",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWTdUZjJpbHdIZGlZVGV3eExHQmJLa251bFF2YmZhNl9sWGpocFlNYzdHbzI4N3hrM0N1THV5akktazdDbEEtaDRoTmI0aTdYbDVsS2JpeFhWaW1lcUpyVUZySEltRW83VUIxcjF3a3AtYWs5c1pJQjFXWkR2Z1pmemF4XzZXTVk?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "EU-Blaupause: 36 Gigawatt KI-Rechenkapazität bis 2030",
-   "zusammenfassung": "Eine Blaupause der EU sieht vor, bis 2030 rund 36 Gigawatt Rechenkapazität für KI aufzubauen. Die EU-Kommission prüft die ehrgeizigen Ziele, auch Rufe nach eigener Chipfertigung werden lauter.",
-   "warum_wichtig": "Der Plan entscheidet mit, ob europäische Unternehmen genug eigene Rechenleistung für KI bekommen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Ex-DeepMind and Meta scientists join Turing Institute veteran's new AI lab",
+   "zusammenfassung": "",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0dvSzc0cHZwaW4wcG4wNXAxNjlFOFlFbmlpX1dGQWVhMEY1bWxYUFZZWUJ1WnBHcWpDUFA4Y1hkWnh2LW9ONjhpd1R6U1MtMXc5NHJ0c0xwZllRNGpsRXltdDhuSkcxQm5nS29pMXRKZUduUnZUZ2lMU213VldpWjRoV1pwRFd5UUU2S216RTE3VG5TdmdFeVAtcTJFamZvNlo5cg?oc=5"
+     "name": "Sifted",
+     "url": "https://sifted.eu/articles/devotion-labs-founding-team/"
     }
    ]
   },
   {
-   "titel": "EU-KI-Gesandter: Europa bleiben 12 bis 18 Monate zum Aufholen",
-   "zusammenfassung": "Der KI-Gesandte der EU sieht für Europa ein Zeitfenster von 12 bis 18 Monaten, um bei KI zu den USA und China aufzuschließen.",
-   "warum_wichtig": "Die Warnung erhöht den Zeitdruck für Investitionen und Entscheidungen in der EU und in Deutschland.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "UK's AI ambitions collide with mounting safety fears",
+   "zusammenfassung": "",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWF4UWJHbjE1d1ZtLWNJVzBHcUdmeVAwZFo1RmFEODJzcVBKc1N2bnlqb1FtTUtuUjEzNWEtQzBleVpFLVhUd0FHNGNPaGtVZDdyak1JUENJb3l2RGQ0Nk81dS01QVZNNlhFNEd5dUFCUThya3FEa0wxZ0NPR0t3b2FNcVM4VWFRV0tJdVBISnRlMnZiVTZHc3ZVellBS045SFVRMjVzamhMdzVOLXR4cTJDQVVyM0E?oc=5"
+     "name": "Sifted",
+     "url": "https://sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears/"
     }
    ]
   },
   {
-   "titel": "EU-Verbot von Nudify-KI tritt am 2. Dezember in Kraft",
-   "zusammenfassung": "Ab dem 2. Dezember 2026 sind KI-Systeme, die Nacktbilder von Personen erzeugen, nach dem AI Act in der EU verboten. Das Verbot betrifft auch die Erzeugung von Missbrauchsdarstellungen.",
-   "warum_wichtig": "Menschen in Europa sind damit besser vor gefälschten Nacktbildern geschützt.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "EU AI Act: what applies from 2 December 2026 - CASRAI",
+   "zusammenfassung": "EU AI Act: what applies from 2 December 2026 CASRAI",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOckZFWVJRR0xhVWFMOG5tWUVWNU83ZmJSZk1BQzN0NXZtMFRMZ2VVcWxmd1I4dERSTUVZV01zYVBjdUZiX0tOUDdlc29HMUQxT3U4SFFTaEFXTnpxb1ZuQTRoWF9vTm1WWnpvSnpkbEtGQUFTR3lTMEQ3bEhhSG50Mw?oc=5"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVZ1bU9VZzQ1NDJhLVV2RDRyWXFMekpPaGlCV3VUMk00RmNIek1mQy1JX1hzMDltdi1vWktNZTdFSEJkMHpuM1ZmUG84WWxJUnF5VlgzVmMzZ05BQk5iYW5mUzl4Z241cEZGWUU4MUk3b2JtTDh1QzFrVjJlaHc3YlloNk52VnhfVmY4?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSVdSVS1RWlJUdUw3WWhwaklSODFYVWltNExhSVgxeFhoUkJNbTB6eEVlcFN1ckg0ZFlXbXRQS3NBVHFGZmhlNjRaM0xzUEFBZHpFU0FVTmt4NWZNd3BpblNuZEhfOTcyeGxwbG82ZWtfc2huT0RPV2l2Nmc?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Anthropic verschiebt Training seines nächsten Modells und fordert KI-Tempolimit",
-   "zusammenfassung": "Anthropic verschiebt das Vortraining seiner nächsten Modellgeneration um mindestens sechs Wochen und verlagert über 100 Mitarbeitende in Sicherheitsteams. Firmenchef Dario Amodei fordert zugleich ein Gesetz, das die KI-Entwicklung bremst; OpenAI schloss sich der Forderung nach Grenzen an, nannte aber kaum Details.",
-   "warum_wichtig": "Die Debatte über verbindliche Grenzen für Spitzen-KI dürfte auch die Umsetzung des AI Act in Europa prägen.",
-   "kategorie": "Sicherheit",
+   "titel": "Anthropic seemed poised to end privacy — then its research dropped",
+   "zusammenfassung": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
-    },
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-    },
-    {
-     "name": "Ars Technica AI",
-     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
-    },
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
     }
    ]
   },
   {
-   "titel": "Claude soll Schwachstelle in Post-Quanten-Verschlüsselung gefunden haben",
-   "zusammenfassung": "Laut dem Kryptografie-Forscher Nadim Kobeissi hat Claude eigenständig eine Schwachstelle in gitterbasierten Post-Quanten-Verfahren wie ML-KEM, Falcon und ML-DSA entdeckt. Anthropic betont, seine KI habe aktuelle Verschlüsselungsstandards nicht gebrochen.",
-   "warum_wichtig": "Banken, Behörden und Unternehmen in Europa müssen die Sicherheit ihrer künftigen Verschlüsselung genau beobachten.",
-   "kategorie": "Sicherheit",
+   "titel": "The unfolding Jensen Huang scandal: a timeline",
+   "zusammenfassung": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
     }
    ]
   }
  ],
- "datum": "2026-12-01",
- "erstellt": "2026-12-01T06:42+01:00",
- "modus": "ki",
+ "datum": "2026-12-02",
+ "erstellt": "2026-12-02T06:42+01:00",
+ "modus": "einfach",
  "anzahl_meldungen": 100,
  "feeds": {
-  "The Decoder": "8 Meldungen",
-  "heise online": "17 Meldungen",
+  "The Decoder": "10 Meldungen",
+  "heise online": "19 Meldungen",
   "t3n": "10 Meldungen",
-  "Golem": "8 Meldungen",
+  "Golem": "9 Meldungen",
   "netzpolitik.org": "0 Meldungen",
-  "tagesschau": "2 Meldungen",
-  "Google News (KI Deutschland)": "35 Meldungen",
-  "Google News (EU KI-Politik)": "23 Meldungen",
-  "Google News (Europe AI)": "29 Meldungen",
+  "tagesschau": "0 Meldungen",
+  "Google News (KI Deutschland)": "62 Meldungen",
+  "Google News (EU KI-Politik)": "19 Meldungen",
+  "Google News (Europe AI)": "28 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
   "Sifted": "3 Meldungen",
-  "TechCrunch AI": "13 Meldungen",
-  "The Verge AI": "8 Meldungen",
-  "MIT Technology Review": "4 Meldungen",
-  "Ars Technica AI": "5 Meldungen"
+  "TechCrunch AI": "17 Meldungen",
+  "The Verge AI": "10 Meldungen",
+  "MIT Technology Review": "5 Meldungen",
+  "Ars Technica AI": "4 Meldungen"
  }
 }
