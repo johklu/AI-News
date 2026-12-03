@@ -1,0 +1,50 @@
+{
+  "stand": "2026-12-03T05:42:36+00:00",
+  "lage": "Guten Morgen! Die deutsche Polizei verabschiedet sich von Palantir, und OpenAI bringt seine KI-Agenten Dots nach Deutschland. In der EU ist das Verbot von Nacktbild-Generatoren in Kraft, während Nvidia-Chef Huang bei seiner Anhörung im US-Kongress keine gute Figur macht.",
+  "deutschland": [
+    {"titel": "Palantir-Aus bei der Polizei: Deutschland setzt auf heimische KI",
+     "zusammenfassung": "Die Polizei in Deutschland verabschiedet sich von der Software des US-Anbieters Palantir und setzt stattdessen auf eine heimische KI-Lösung.",
+     "warum_wichtig": "Sicherheitsbehörden machen sich damit unabhängiger von einem umstrittenen US-Anbieter.",
+     "kategorie": "Politik & Regulierung", "quellen": [0]},
+    {"titel": "OpenAI bringt KI-Agenten Dots nach Deutschland",
+     "zusammenfassung": "OpenAI macht seine proaktiven KI-Agenten Dots für Nutzerinnen und Nutzer in Deutschland und dem Europäischen Wirtschaftsraum verfügbar, zunächst ab 18 Jahren mit ChatGPT-Plus- oder Pro-Abo. Die Agenten überwachen verbundene Dienste und melden sich eigenständig.",
+     "warum_wichtig": "Millionen ChatGPT-Nutzer in Deutschland können damit erstmals KI-Agenten nutzen, die selbstständig Aufgaben verfolgen.",
+     "kategorie": "Produkte & Modelle", "quellen": [18, 59, 55, 37]},
+    {"titel": "KI findet 5.000 mögliche Schwachstellen in der Fritzbox",
+     "zusammenfassung": "Der Hersteller Fritz hat KI auf die Firmware der Fritzbox angesetzt und dabei rund 5.000 potenzielle Schwachstellen entdeckt. Die Bearbeitung der Ergebnisse dauert Monate.",
+     "warum_wichtig": "Millionen Haushalte in Deutschland nutzen eine Fritzbox und profitieren von gefundenen und geschlossenen Lücken.",
+     "kategorie": "Sicherheit", "quellen": [93]},
+    {"titel": "Widerstand gegen KI-Rechenzentren vor Ort wächst",
+     "zusammenfassung": "Deutschlandweit sind KI-Rechenzentren geplant, etwa in Wenzenbach bei Regensburg, doch ihre Umweltauswirkungen bleiben oft geheim, was Widerstand auslöst. Der Bund will Gemeinden stärker von neuen Anlagen profitieren lassen.",
+     "warum_wichtig": "Ohne Akzeptanz vor Ort kommt der Ausbau der KI-Infrastruktur in Deutschland nur langsam voran.",
+     "kategorie": "Gesellschaft", "quellen": [70, 85]},
+    {"titel": "Bundeswehr warnt intern vor KI-Risiken durch externe Dienstleister",
+     "zusammenfassung": "Laut ZDF warnt die Bundeswehr intern vor Risiken durch KI bei der Zusammenarbeit mit externen Dienstleistern.",
+     "warum_wichtig": "Die Warnung zeigt, wie sensibel der Umgang mit KI in sicherheitsrelevanten Bereichen ist.",
+     "kategorie": "Sicherheit", "quellen": [24]}
+  ],
+  "eu": [
+    {"titel": "EU-Verbot von Nacktbild-Generatoren in Kraft, erste Anfrage an vier Dienste",
+     "zusammenfassung": "Seit dem 2. Dezember sind Nudify-Apps in der EU verboten, Verstöße können mit bis zu 35 Millionen Euro bestraft werden. Eine erste EU-Anfrage betrifft vier Dienste; Kritiker bemängeln, dass Kontrollen bislang fehlen.",
+     "warum_wichtig": "Ob das Verbot wirkt, hängt davon ab, wie konsequent es in der EU durchgesetzt wird.",
+     "kategorie": "Politik & Regulierung", "quellen": [98, 19, 53, 2]},
+    {"titel": "Frankreich wirbt für ein europäisches KI-Team",
+     "zusammenfassung": "Frankreich wirbt für ein „europäisches KI-Team“, um der Dominanz der USA und Chinas etwas entgegenzusetzen.",
+     "warum_wichtig": "Eine engere europäische Zusammenarbeit könnte auch deutschen KI-Firmen mehr Gewicht verschaffen.",
+     "kategorie": "Politik & Regulierung", "quellen": [5]},
+    {"titel": "Grünen-Abgeordnete warnt vor Milliardenlast durch EU-Rechenzentrumsgesetz",
+     "zusammenfassung": "Die geplanten EU-Regeln zum schnellen Ausbau von KI- und Cloud-Rechenzentren könnten Stromkunden laut einer Grünen-Abgeordneten mit bis zu 73,45 Milliarden Euro belasten und vor allem US-Cloudkonzernen nutzen.",
+     "warum_wichtig": "Die Kosten des KI-Ausbaus könnten am Ende auch auf den Stromrechnungen deutscher Haushalte landen.",
+     "kategorie": "Politik & Regulierung", "quellen": [50]}
+  ],
+  "welt": [
+    {"titel": "Huang räumt im Kongress Chip-Abfluss nach China ein",
+     "zusammenfassung": "In seiner zwölfstündigen nichtöffentlichen Befragung räumte Nvidia-Chef Jensen Huang ein, dass Chips nach China gelangt sind, und sagte aus, JD Vance habe Nvidias Verwaltungsrat zu seiner Wiedereinsetzung gedrängt. Abgeordnete berichten zudem von zahlreichen Erinnerungslücken.",
+     "warum_wichtig": "Die Erkenntnisse dürften die US-Exportregeln für KI-Chips weiter verschärfen, mit Folgen auch für Europa.",
+     "kategorie": "Politik & Regulierung", "quellen": [44, 16, 99]},
+    {"titel": "Google stellt schnellere Sprachmodelle Gemini 4 Live vor",
+     "zusammenfassung": "Google hat die Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate vorgestellt. Gemini 4 Live soll mit 0,39 Sekunden Reaktionszeit dreimal schneller antworten als der Vorgänger und sich auch proaktiv melden.",
+     "warum_wichtig": "Schnellere Sprach-KI und Echtzeitübersetzung erleichtern auch Nutzern in Europa die Verständigung über Sprachgrenzen.",
+     "kategorie": "Produkte & Modelle", "quellen": [26, 6, 27, 23]}
+  ]
+}
