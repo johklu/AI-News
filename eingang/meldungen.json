@@ -1,21 +1,21 @@
 {
- "stand": "2026-12-03T02:30:37+00:00",
+ "stand": "2026-12-03T05:42:36+00:00",
  "heute": "Donnerstag, 03.12.2026",
  "feeds": {
   "The Decoder": "10 Meldungen",
-  "heise online": "19 Meldungen",
+  "heise online": "20 Meldungen",
   "t3n": "10 Meldungen",
   "Golem": "11 Meldungen",
   "netzpolitik.org": "1 Meldungen",
   "tagesschau": "5 Meldungen",
-  "Google News (KI Deutschland)": "51 Meldungen",
-  "Google News (EU KI-Politik)": "16 Meldungen",
-  "Google News (Europe AI)": "31 Meldungen",
+  "Google News (KI Deutschland)": "64 Meldungen",
+  "Google News (EU KI-Politik)": "26 Meldungen",
+  "Google News (Europe AI)": "32 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
   "Sifted": "2 Meldungen",
   "TechCrunch AI": "20 Meldungen",
   "The Verge AI": "10 Meldungen",
-  "MIT Technology Review": "1 Meldungen",
+  "MIT Technology Review": "0 Meldungen",
   "Ars Technica AI": "2 Meldungen"
  },
  "meldungen": [
@@ -29,22 +29,70 @@
   },
   {
    "id": 1,
-   "titel": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "quelle": "TechCrunch AI",
-   "region": "welt",
-   "text": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+   "titel": "SpaceX-Starmind: FCC genehmigt bis zu eine Million KI-Satelliten - BornCity",
+   "quelle": "Google News (EU KI-Politik)",
+   "region": "eu",
+   "text": "SpaceX-Starmind: FCC genehmigt bis zu eine Million KI-Satelliten BornCity",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQlZfUTE0MFBob0cwTjI4cXpHQzh1Z3FmOUl5SV9BWm9nQ2dGbUtSNV9ESjFWb2NFRTM1VDhGcTd1d0tkQ29KelJxa2ZDTWRIbUNKUzhwaEtDQXpqQTV4X3dHREpkZXIyZDEwR2RJc0dDSlpXdVZfd3ZSZ3VreUpSTlhTTnhNQlVKWHRrYlBJczR5VklN?oc=5"
   },
   {
    "id": 2,
-   "titel": "Australische Aufsichtsbehörde führt weltweit ersten Stresstest für KI-Cyberangriff durch - MarketScreener Deutschland",
-   "quelle": "Google News (KI Deutschland)",
+   "titel": "Donnerstag: Nvidia-Blamage im US-Parlament, Googles neue Echtzeit-Audiomodelle",
+   "quelle": "heise online",
    "region": "de",
-   "text": "Australische Aufsichtsbehörde führt weltweit ersten Stresstest für KI-Cyberangriff durch MarketScreener Deutschland",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc3lLR29kNGpRV0NReW80OVBobUFOVnYxRnZ0VXRJcGVKZDd0MlNDbi1TbHhQdmlOWGxscVctYVFVNWlMUUZqWmVKdTdOc3FnNklQQTYwTWJ1TzlOOVFfMDQwYlRFRmtWa3lKNXN2ZHU3OFhobmhzOEdQZGI0WUdFTXRyX252ajE3eC1OMkZfVGxwYm9wWTE3MG9qQkVtZmFjTkltZWZBNFgzY3ZRVEcxWkRpSWVhbVBCOUcxeE5jNXZGZEFfRFR6d0s3U21qR3lGdlFBQW1tLWw2eE5BRmtZRThEWlBsMVJjT1hDNEZR?oc=5"
+   "text": "Jensen Huang ohne Antworten + Gemini 4 Live antwortet schneller + Deezer ändert Musikstreaming-Tantiemensystem + Nudifier-Verbot ohne Kontrolle + #heiseshow",
+   "link": "https://www.heise.de/news/Donnerstag-Nvidia-Blamage-im-US-Parlament-Googles-neue-Echtzeit-Audiomodelle-11547057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
    "id": 3,
+   "titel": "#heiseshow: KI knackt Verschlüsselung, ePA-Kritik, Agenten im Betriebssystem",
+   "quelle": "heise online",
+   "region": "de",
+   "text": "In der #heiseshow: KI knackt Post-Quantenverschlüsselung auf dem Papier, der Ex-Datenschutzbeauftragte kritisiert die ePA und Signal schützt vor KI-Screenshots.",
+   "link": "https://www.heise.de/news/heiseshow-KI-knackt-Verschluesselung-ePA-Kritik-Agenten-im-Betriebssystem-11546719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "id": 4,
+   "titel": "What the AI Act actually adds to clinical AI - healthcare-in-europe.com",
+   "quelle": "Google News (Europe AI)",
+   "region": "eu",
+   "text": "What the AI Act actually adds to clinical AI healthcare-in-europe.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwVVBIRWZ6NkI4SVRudjRicVNmQkNkZHRkOU8tb3BadjJWWEJtQXR1SnF0MjVueXIwSTRkN1pDVU8xRHRfSmlpVzJNek1fb3hUNk41MDl0dERxWWdZMzZqaWhxZHFlYmg3WlRqdnFrcVFLSGtDWDk1LWVyVmZ0VFhoN1BhMHYwLXJOZTVEY196cVQ2?oc=5"
+  },
+  {
+   "id": 5,
+   "titel": "France promotes a 'European AI team' to counter US and Chinese dominance - Le Monde.fr",
+   "quelle": "Google News (Europe AI)",
+   "region": "eu",
+   "text": "France promotes a 'European AI team' to counter US and Chinese dominance Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQzd0WUtkS2Y2dEtwd2l0TGhvSnRBNWZ2YVhuM3ozWTFzcjRSWUppc3kxelJKNW9DejM4YU9JV2RJX0R5Yy1CSnR3OVl5WGQxSVF3dFN4M25rWTFXakY1blo2eTBLWm1uTjN2ZzI4dzhCeGktYk8xRW16Y3VmMlNIM1h5eUNPTk55WThQbEJOVTdqQ2ZRbGVOMlg1Q0ZmTmR1VU5uck1uZ1c3aFNwcUYxdzFoZkExbGlNS2JpbTVSRjRHQ1hJWDdUQzVUbldNd3pOX0ZmVXlR?oc=5"
+  },
+  {
+   "id": 6,
+   "titel": "Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live",
+   "quelle": "heise online",
+   "region": "de",
+   "text": "Die neuen Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate sollen nicht nur schneller antworten, sondern auch natürlichere Sprachausgabe bieten.",
+   "link": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "id": 7,
+   "titel": "Fubon Financial rechnet 2027 dank KI-Wachstum mit günstigen Bedingungen - MarketScreener Deutschland",
+   "quelle": "Google News (KI Deutschland)",
+   "region": "de",
+   "text": "Fubon Financial rechnet 2027 dank KI-Wachstum mit günstigen Bedingungen MarketScreener Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDJkR1ZfcTU0Wnl3VllBa3FaUjZ3VTZHQzBQNXBaZkd3a3FMeGt2bUk3OXBlMlJicng1UGhpNGNsWGVKNTlKNFJMVHVRY2p6UFBBY29aVzNxV1pPLURQMzZ1SFptSV9QRFEzejk2UUE2Q195dGJiMDZhZ2x3X0JxbDVfVG5jWjk5OS14UElMYWNheHVXaUxyNVhkMEJvOGZiQzU4Wm1IWkZWYUVJSmtUaEhfRVlXZlRzZ3FrcEJSTTFMSzJJc2RCb2VNUmZxcG9wT3ZFcw?oc=5"
+  },
+  {
+   "id": 8,
+   "titel": "Microsoft Teams: Reality Defender und Resemble AI erkennen Deepfakes - BornCity",
+   "quelle": "Google News (EU KI-Politik)",
+   "region": "eu",
+   "text": "Microsoft Teams: Reality Defender und Resemble AI erkennen Deepfakes BornCity",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc0l4Z1lQSGJvZ3lqejlwUUh2NF9kUEF1eWFveU5HaVZTUDV4UDBFMVl6MkZJNWZsSWFtT0tJSGNiRVdOdHZETEhRZEVKMkI3bjN3bUNNWnp5S1VMTkRMVjluRGZRM2l5YXNRYTFuR1BZdHBLOFFIY2pMT1NvOEpfWnBycWhvc0E5N0dGN1JIclI0Qjc4eVdZQ0NB?oc=5"
+  },
+  {
+   "id": 9,
    "titel": "EU AI Act: what applies from 2 December 2026 - CASRAI",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -52,15 +100,47 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSVdSVS1RWlJUdUw3WWhwaklSODFYVWltNExhSVgxeFhoUkJNbTB6eEVlcFN1ckg0ZFlXbXRQS3NBVHFGZmhlNjRaM0xzUEFBZHpFU0FVTmt4NWZNd3BpblNuZEhfOTcyeGxwbG82ZWtfc2huT0RPV2l2Nmc?oc=5"
   },
   {
-   "id": 4,
-   "titel": "Lawmakers unveil draft of safety bill to regulate AI development - Deseret News",
+   "id": 10,
+   "titel": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "quelle": "TechCrunch AI",
+   "region": "welt",
+   "text": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+  },
+  {
+   "id": 11,
+   "titel": "Australische Aufsichtsbehörde führt weltweit ersten Stresstest für KI-Cyberangriff durch - MarketScreener Deutschland",
+   "quelle": "Google News (KI Deutschland)",
+   "region": "de",
+   "text": "Australische Aufsichtsbehörde führt weltweit ersten Stresstest für KI-Cyberangriff durch MarketScreener Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc3lLR29kNGpRV0NReW80OVBobUFOVnYxRnZ0VXRJcGVKZDd0MlNDbi1TbHhQdmlOWGxscVctYVFVNWlMUUZqWmVKdTdOc3FnNklQQTYwTWJ1TzlOOVFfMDQwYlRFRmtWa3lKNXN2ZHU3OFhobmhzOEdQZGI0WUdFTXRyX252ajE3eC1OMkZfVGxwYm9wWTE3MG9qQkVtZmFjTkltZWZBNFgzY3ZRVEcxWkRpSWVhbVBCOUcxeE5jNXZGZEFfRFR6d0s3U21qR3lGdlFBQW1tLWw2eE5BRmtZRThEWlBsMVJjT1hDNEZR?oc=5"
+  },
+  {
+   "id": 12,
+   "titel": "How can we make AI safer? - Deseret News",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
-   "text": "Lawmakers unveil draft of safety bill to regulate AI development Deseret News",
+   "text": "How can we make AI safer? Deseret News",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmUtZEtOX21saEYxYU1LUmgxVURYeHZwV1FJbEdCNTdiWjJnSE1ZcVFac1hJM1BvQnNWQ3ZQNkZNcENMNjN1RWdUdk9XbEp4dkllcXVQOWxWdHg2Y1VPWjhIbUI5VmZCdVZPZzlTOS04cjBnclY3X0VvRDV1c3BDQzYtWThpOVFGdDVNYU1hWUR6SHNoX3RnTg?oc=5"
   },
   {
-   "id": 5,
+   "id": 13,
+   "titel": "AWS AI Factories: Claude-Modelle laufen erstmals direkt im Kundenzentrum - BornCity",
+   "quelle": "Google News (EU KI-Politik)",
+   "region": "eu",
+   "text": "AWS AI Factories: Claude-Modelle laufen erstmals direkt im Kundenzentrum BornCity",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1hnRHpuY01PZ2lKalVaaFo0MlM0c0k3NU9ScU56YmF0T1F3aHkwY0IzeUdfbG9USXRYNW83cW1nZjFKQnk5WkxHdWlQQkhYMGJ1RDNwd3JYdVdwTXZoaU9Rd2wyWmE3RkFRcFZDbk9hZXoyaW9XVE5fUFF5V2FEVG93cGF3RERvT01YOTFya2xmQllDM19tdy1fTUY1UTQ?oc=5"
+  },
+  {
+   "id": 14,
+   "titel": "KI-Waffen: Wer hat die Kontrolle? - www.tele.at",
+   "quelle": "Google News (KI Deutschland)",
+   "region": "de",
+   "text": "KI-Waffen: Wer hat die Kontrolle? www.tele.at",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWTdUZjJpbHdIZGlZVGV3eExHQmJLa251bFF2YmZhNl9sWGpocFlNYzdHbzI4N3hrM0N1THV5akktazdDbEEtaDRoTmI0aTdYbDVsS2JpeFhWaW1lcUpyVUZySEltRW83VUIxcjF3a3AtYWs5c1pJQjFXWkR2Z1pmemF4XzZXTVk?oc=5"
+  },
+  {
+   "id": 15,
    "titel": "EU Bans AI Nudification Apps From 2 December - CASRAI",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -68,7 +148,7 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzaDdsQ3FRR2pQRWtfTHAtMDZPNDA5UG02UU0tbEdVNUU5VUZEckphWVQ5Q3JiczJuRG9mZmFkZlkzbnFGZFFHZ2NBcGdtNk5PTUxFQWFTY19VZzM3SW1tSzdPUTVUUFFqTmZ6SnBRbnA?oc=5"
   },
   {
-   "id": 6,
+   "id": 16,
    "titel": "Nvidia-Chef Huang blamiert sich im US-Kongress",
    "quelle": "heise online",
    "region": "de",
@@ -76,7 +156,7 @@
    "link": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 7,
+   "id": 17,
    "titel": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -84,7 +164,7 @@
    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
   },
   {
-   "id": 8,
+   "id": 18,
    "titel": "Proaktive und persönliche KI-Agenten: OpenAI bringt Dots nach Deutschland",
    "quelle": "t3n",
    "region": "de",
@@ -92,7 +172,7 @@
    "link": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630"
   },
   {
-   "id": 9,
+   "id": 19,
    "titel": "EU-Anfrage zu Nudify-Apps betrifft vier Dienste - NeoTeo",
    "quelle": "Google News (EU KI-Politik)",
    "region": "eu",
@@ -100,7 +180,7 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkVzR3VnNjU3S1phMVJpSXREb202UXVYbW44a3otemRSel8zNkYtMzdBQ3J2cW9ma2x1TEM4elpqS2d2dnVZNURKQlhvRDlHdFRrX2J6RGc1TURZajJnWm1pb1h5V3V4eWNoY0ljMEtIVTFWRU91djk2bUNSN3F0Z3Flc1pkcUU0OV9IQl91Zw?oc=5"
   },
   {
-   "id": 10,
+   "id": 20,
    "titel": "EU inquiry into nudification apps reaches four services - NeoTeo",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -108,7 +188,7 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDdSV3daS3h6a0RHazlaME1Gb09RWVR4ZTVBRGZZVUVhNU4tZFNmSjctYVcxbURVUVBWUGVvaEJGUHFGX0tPSzdxT1ctS0FUc1RsWkpSWTRrZ0ZPMzY4dnI4bDFMLUZ3TnpzOHNEcDUzZUFBYTV4TDd4c1Z3UG40enQ4MFByOERtMEE?oc=5"
   },
   {
-   "id": 11,
+   "id": 21,
    "titel": "Nvidias KI-Dominanz hält trotz Turbulenzen an: Franklin Templeton - MarketScreener Deutschland",
    "quelle": "Google News (KI Deutschland)",
    "region": "de",
@@ -116,7 +196,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQal9SVXJ4ZEtMMEIyYk9xckY0c1Buc05tUm1kME9ZVXBsV1gzLVd1ODBRQnUwT1hPSU9tWlo0cjRhaC1rTFc5b1paNV9NUHVFUFJ2RGxCXzQtUkpBYlBYeEFpUlRzbDNVUjZTREN0ak5yVlB5Q0h1T2JNQXRVUDdqeHJpNDN3OWQ0V25rdW51ZVBCb2FDakhLREJTb2pWQ3VHSmVITTJRV0o2ZC1XUzVualZiWFhsbjNkTmdqWW1IdDZXT2c3V3BVUy15TQ?oc=5"
   },
   {
-   "id": 12,
+   "id": 22,
    "titel": "Perplexity caught an autonomous AI hacker trying to steal tokens",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -124,7 +204,7 @@
    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
   },
   {
-   "id": 13,
+   "id": 23,
    "titel": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
    "quelle": "Ars Technica AI",
    "region": "welt",
@@ -132,7 +212,7 @@
    "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
   },
   {
-   "id": 14,
+   "id": 24,
    "titel": "Bundeswehr sieht KI-Risiko - interne Warnung vor Zusammenarbeit mit externen Dienstleistern - ZDFheute",
    "quelle": "Google News (KI Deutschland)",
    "region": "de",
@@ -140,7 +220,15 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHdjX2t3UExTcVZMOE4ySkRlMFB1NEZPMUtJVEYzOGpRdHMxZGdFM3o1cjBlcDhiX0RodHhNVGdNeGtDQjRNY2VWSDhUa2NxNUZOeEY0RUNvak1XUnR6cVJSdXFRVmZ2YXZkUVBsYXRCRzhpYko2VWd1UnpFRGxOMWRPM2Y1QUpycVlPQm5iU3FLcTVhWXFRRVVKcnlMSTBiakY0Q0s5aWdSdTBfOXcySmZGSDNuQUYzSlE?oc=5"
   },
   {
-   "id": 15,
+   "id": 25,
+   "titel": "Nvidia-Chef Huang drängt nach Rückkehr auf höheres KI-Tempo - Dosya Haber",
+   "quelle": "Google News (KI Deutschland)",
+   "region": "de",
+   "text": "Nvidia-Chef Huang drängt nach Rückkehr auf höheres KI-Tempo Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQTdEVUZmSi0zLXQ4bXB5OS1tUW5FRTRPQnZ4UWVld25rRzF6emx3UHExZE1JWGNOX2hjM2FyQ3k3VEdIYVFGVGtYbmlHZEhBM2tsc2xTRlhxQ0hvTVZtV3prb29oREJmVFhGZVZ1V0JkVUhwVDNQVHF5YWNyUTZ5cU1yUGg2VldfdVY5OGhuWXNTRzZYUlo1cmhZLW5tZHE2ZEV4Zmpwcno?oc=5"
+  },
+  {
+   "id": 26,
    "titel": "Google bringt mit Gemini 4 Live und Gemini 4 Live Translate neue Echtzeit-Audio-Modelle",
    "quelle": "The Decoder",
    "region": "de",
@@ -148,7 +236,7 @@
    "link": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/"
   },
   {
-   "id": 16,
+   "id": 27,
    "titel": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
    "quelle": "The Verge AI",
    "region": "welt",
@@ -156,7 +244,15 @@
    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
   },
   {
-   "id": 17,
+   "id": 28,
+   "titel": "OpenAI bringt ChatGPT Dots nach Deutschland, auch für Plus-Abos - Pasquale Pillitteri",
+   "quelle": "Google News (KI Deutschland)",
+   "region": "de",
+   "text": "OpenAI bringt ChatGPT Dots nach Deutschland, auch für Plus-Abos Pasquale Pillitteri",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajE4Vm16UHY2UFFpX0xhTkp6LVM0aTRVNzFrZk9WTmd5STYxY25UcGRMNEkwNjBIWUlqNjJGMFVqa1ltcVF4NDd0VFpVRF8zSkFYR2pKNGM4VW1ram16RGdRQXZqRHQ3SV9rcUhYWkFjVHloNC1jbFZ2MUx6dlVBM0dzZw?oc=5"
+  },
+  {
+   "id": 29,
    "titel": "Anthropic seemed poised to end privacy — then its research dropped",
    "quelle": "The Verge AI",
    "region": "welt",
@@ -164,7 +260,7 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
   },
   {
-   "id": 18,
+   "id": 30,
    "titel": "ChatGPT Dots: OpenAI startet proaktive KI-Agenten in Deutschland - WinFuture",
    "quelle": "Google News (KI Deutschland)",
    "region": "de",
@@ -172,7 +268,7 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iSEtPemhUV0VMS3JTb2FBRmh0VkdVQ2lrbHhHcHVneEFzNXk2YXphTnczUFlRSU5VU1duUGRLTVAwRTFQdGdFSmUtZGpoZw?oc=5"
   },
   {
-   "id": 19,
+   "id": 31,
    "titel": "EU AI Act Transparency Rules Hit Fashion Brands - Wisevoter",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -180,7 +276,7 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb1ZvRVhxblNLTWFMR2EzaDI3UlItYlBNb0V6LUFsdEZvUVZVcmlWUm9KTmVURE5YeUFwajN2eGlINHVQUGRMWnBkN2Z2YTBIUElZa1NJNU5fNUVSM1FwYVk1YlFnMnpZQk9xVTBCTzB6TkpqdlhGM0cwaVpMNjZpVzQtcGxrOTI4QXc?oc=5"
   },
   {
-   "id": 20,
+   "id": 32,
    "titel": "Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen",
    "quelle": "Golem",
    "region": "de",
@@ -188,7 +284,7 @@
    "link": "https://www.golem.de/news/anzeige-ein-eigenes-ki-labor-fuer-it-und-cybersecurity-aufbauen-2612-215883.html"
   },
   {
-   "id": 21,
+   "id": 33,
    "titel": "ChatGPT Dots: OpenAI bringt proaktive KI-Agenten nach Deutschland - Dosya Haber",
    "quelle": "Google News (KI Deutschland)",
    "region": "de",
@@ -196,7 +292,7 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3RSYTFET3FzcW4wZDg1RGJzVTBTSFhUMkpZOFZOTFo5eUhLMG1fVjlDcnVLUzZEYXlVWjhWV0tCOTJvUFJXV1daR0NYRy04eVktOGlyZ3lwOG1qcE1wS0JlTHl6bFp0MUpyUHlxMDJVYmVKY1VNXzRMUkxqVzVQSndraWJDaHpjZFphNnpDaXNYYk9oOXlDUUNQWmRDUlNxektzUjEwemVFaGM?oc=5"
   },
   {
-   "id": 22,
+   "id": 34,
    "titel": "Riemann-Beweis: KI löst wohl eines der größten Rätsel der Mathematik – doch wer bekommt die Million?",
    "quelle": "The Decoder",
    "region": "de",
@@ -204,7 +300,15 @@
    "link": "https://the-decoder.de/riemann-beweis-ki-loest-wohl-eines-der-groessten-raetsel-der-mathematik-doch-wer-bekommt-die-million/"
   },
   {
-   "id": 23,
+   "id": 35,
+   "titel": "KI als Systemrisiko: Zentralbanker warnen vor Finanzmarktschocks - Dosya Haber",
+   "quelle": "Google News (KI Deutschland)",
+   "region": "de",
+   "text": "KI als Systemrisiko: Zentralbanker warnen vor Finanzmarktschocks Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXdPTmpvOUJ2V3gwTlRTaVpHX3lIb1pMdmQyenE3Z2p0SlNzTDFsVjZfRzV2SGZHdVo3ZHhvclVITzFqZUI5N1U0UGstVm16UHAwNWE1OElZcWJ6VnBYaFJrSFFXQVl3cjM3eUZRV2pCUnVMLW9qSXUxcGlQWjFlNkozWHVEUHREbnMwaS03SURfSEJVRTZtYjctU2F0Ql90Z29pODd1REhkQQ?oc=5"
+  },
+  {
+   "id": 36,
    "titel": "Marktbericht: DAX schließt erneut im Plus",
    "quelle": "tagesschau",
    "region": "de",
@@ -212,7 +316,7 @@
    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html"
   },
   {
-   "id": 24,
+   "id": 37,
    "titel": "ChatGPT Dots: OpenAI weitet proaktive KI-Agenten auf Europa aus",
    "quelle": "Golem",
    "region": "de",
@@ -220,7 +324,7 @@
    "link": "https://www.golem.de/news/chatgpt-dots-openai-weitet-proaktive-ki-agenten-auf-europa-aus-2612-215937.html"
   },
   {
-   "id": 25,
+   "id": 38,
    "titel": "New AI Labeling Rules Take Effect for Fashion: What Fashion Companies Need to Know - WWD",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -228,7 +332,7 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVVFPNG1oWXhaVXBwMHFGUEVPMThTTkRyZ2t2cmVOdHF3Z1dzNmt0ZnNNZUZKTXZpbUhzUFFNNUI1RVhDaXMwR2haOTVOa0s3bTF4V3JzeWNxQ3N1elFfZklaMTRDbjBsUl9XS3lKaUZaRjNDLTAzU0dhN0JFSjRjQWNSMWVfYVJ0RXM4UzNZUTczV2ZMa041UzJDSXExaUdyeDBnN3JuX1lBdmc?oc=5"
   },
   {
-   "id": 26,
+   "id": 39,
    "titel": "Lars Klingbeil fordert KI-Steuerreform in Deutschland 2026 - Berlin Morgen Zeitschrift",
    "quelle": "Google News (KI Deutschland)",
    "region": "de",
@@ -236,7 +340,7 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGVXOTUxSVZHNWcyb1VFc0tFYi04V0ZNZFFUU3pvWDBzWVY3dVptUnhGNDM1bDFkRnV3OW9KUGlyMHV6Q1RsRy03czFtTmhTNnBkZ0lSS1F3ME1LczVRalp1Z2pieEF6T3RIb3gxMkoxNVp6Q01zMjl1MUVMVm9pVDY2RHpGUEdIN1pQTUhiUGl3UUVaYXJDenktU2ZMamhTNlZoZ2k1LTBqM0dReWVFQmhB?oc=5"
   },
   {
-   "id": 27,
+   "id": 40,
    "titel": "OpenAI D KI-Agenten starten für ChatGPT Plus und Pro in Deutschland - ad-hoc-news.de",
    "quelle": "Google News (KI Deutschland)",
    "region": "de",
@@ -244,7 +348,15 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXBHclBEQzR2dWt5NDNNTzlyV1ZYRTVIcnhwSlNaVWRrREU0OV9kWkRRTW1mQjdYVFdEekNzYmNuLUZkZWZDcndkeFpLNFZNcUZDOFBoSUJwbmRsYWtwc3Y3a29hQ1dxSVIzQjUtSXBwUDRQMll3RDVpQXVfVklhVXBuVExLaDVJZjBYbVdlUXFJVXhudnFOYklWWF9pa0ZCQXFCd1lQZlRIbUV3R1BzdER1ZUtOQ0hT?oc=5"
   },
   {
-   "id": 28,
+   "id": 41,
+   "titel": "Microsoft 365 Copilot: Sieben Rechtshilfe-Organisationen testen die KI - BornCity",
+   "quelle": "Google News (EU KI-Politik)",
+   "region": "eu",
+   "text": "Microsoft 365 Copilot: Sieben Rechtshilfe-Organisationen testen die KI BornCity",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmRnZXZPRFNGMWNQdzBlWmRORkNvTlNpSE05WmpBcUd2Qjl2UFl1cWVGRHZGWHlLYk9Wa1JiYkd1ZThMX0c5TE9qRTYwY1R5SUpMTmpONXp6UkpLVjFEcHdCSkFsb25zUDk3VWczc2FvRml3LTdzT2NyNnJzemJHZHdhMzlqT3VFWkZEZDMxRS1FSE45cjkzQmJoTkE?oc=5"
+  },
+  {
+   "id": 42,
    "titel": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -252,7 +364,7 @@
    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
   },
   {
-   "id": 29,
+   "id": 43,
    "titel": "(g+) Wirtschaft: Wie KI zur größten Bedrohung für das globale Finanzsystem wurde",
    "quelle": "Golem",
    "region": "de",
@@ -260,7 +372,7 @@
    "link": "https://www.golem.de/news/wirtschaft-wie-ki-zur-groessten-bedrohung-fuer-das-globale-finanzsystem-wurde-2612-215934.html"
   },
   {
-   "id": 30,
+   "id": 44,
    "titel": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -268,7 +380,15 @@
    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
   },
   {
-   "id": 31,
+   "id": 45,
+   "titel": "Self-incrimination trap in the FRIA draft: Why Section 5.1 may lead deployers to document an AI Act breach - Taylor Wessing",
+   "quelle": "Google News (Europe AI)",
+   "region": "eu",
+   "text": "Self-incrimination trap in the FRIA draft: Why Section 5.1 may lead deployers to document an AI Act breach Taylor Wessing",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHdmRktBR1RSNFA1WEV2cm94bVh6OUpGc3ZZcHJLZUhhY2d0RXNCaFNkWjI4bjRWcGRZMEM5S1ByQlFMNDlyNi1xU0ZlTTdwd0FJVGRPM0VvMjlVOXphS2JvajdRM3hmdnhTRzNsTWZfZzlRYmQ3MWMwd2RCTGxoWTJCYXpzRVJSejFKcUNXZ1ltOGZqVENIbmFob0ViWW1vaFhVZHZacG1QSmx6RTFkLQ?oc=5"
+  },
+  {
+   "id": 46,
    "titel": "Gaming: Indiepublisher kritisieren Valve nach Absage des Steam Next Fest",
    "quelle": "Golem",
    "region": "de",
@@ -276,7 +396,7 @@
    "link": "https://www.golem.de/news/gaming-indiepublisher-kritisieren-valve-nach-absage-des-steam-next-fest-2612-215933.html"
   },
   {
-   "id": 32,
+   "id": 47,
    "titel": "Biometric features in smart glasses could trigger AI Act rules, EU commissioner warns - Biometric Update",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -284,7 +404,7 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekZrYzJSX0kyN2o2aTE4VnlCYTdnQ0ktNXpITjVQeUE5YVk4TGtNT1l1dW5LX0NpeF9WN28zUlF5aUJEdWQ2VDVjQVhyREp1OGN0VXlRbHViSkhLQmJmWnpHcDFDbjdFUjg2ZXRaVmVfZWExemFyZkJ3b3pNaWpNQWdVWVJ0M1BOdjB3eVFfdnFod2VHV1VILVlVaGZkc25IVWREMW8zS080RHo2MThsM1lKSThVdWpXQXhEWVhCM3Y?oc=5"
   },
   {
-   "id": 33,
+   "id": 48,
    "titel": "Großes Upgrade für ChatGPT: Diese neue Funktion bekommen jetzt auch deutsche Nutzer - CHIP",
    "quelle": "Google News (KI Deutschland)",
    "region": "de",
@@ -292,7 +412,7 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTUlhM29vSkdpeUpkcmRqcHNreGxqc1FfWXMzTnlGZ2lpYnV2MmRqdlMzQ3JqUFFJMHlZSVo2RkZDZmtDTXdtelRFNHNJcTZ6MWNpdjlHMVdYeUFJT3N1b0lFYlVRQ0t4VUZYR2prVGNZR003VDZnbHZkS1o1NzNNTjB2Z3NuTHNlTmJxVVJoalM2bkh2X2M1Qkc0X295eF9HNmk3bzA2Zk5fYlFrMnRSQzBvbGpHQ2JnTVNYUGxXX09NWFZybWR1TWNsRWcwT01Pa0lzYXh1bTJkUHdLNGtGemZHMVdBSDB5TnVkcWpRVjhuQQ?oc=5"
   },
   {
-   "id": 34,
+   "id": 49,
    "titel": "Accenture and Volkswagen agree to transform IAV into a European AI engineering hub - la Repubblica",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -300,7 +420,7 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUC1zMUE5U2pZNndta2o5ZVdKVXp4d0w0Z2d0QXA3ZnhEZjlGRGdTYWxIdlh2ZC1mNlgtSkxSb19UaXlQMjZDMDBHbEpDMURZWGF0aFpKZkZLZTRQcndXalhYM29ET0habjAwVTZGMUNjRVZncDEwcm1HTU5ObGVqMDJuLXMtcEpMeWxsdVJwb2hQdGlXbjJKajZVWU9BRk1DMlNNTXBEbXdaRWFWMDdCOWJoRkFKbFdBWnZueFN1ZkJoemt4dUd2UjFDLUtXTmd3dkxfMnFGY2ZlV1k4S2hIVQ?oc=5"
   },
   {
-   "id": 35,
+   "id": 50,
    "titel": "Cloud and AI Development Act: Grünen-Abgeordnete warnt vor 73-Milliarden-Belastung durch ...",
    "quelle": "Golem",
    "region": "de",
@@ -308,15 +428,7 @@
    "link": "https://www.golem.de/news/cloud-and-ai-development-act-gruenen-abgeordnete-warnt-vor-73-milliarden-belastung-durch-eu-rechenzentren-2612-215932.html"
   },
   {
-   "id": 36,
-   "titel": "Self-incrimination trap in the FRIA draft: Why Section 5.1 may lead deployers to document an AI Act breach - Taylor Wessing",
-   "quelle": "Google News (Europe AI)",
-   "region": "eu",
-   "text": "Self-incrimination trap in the FRIA draft: Why Section 5.1 may lead deployers to document an AI Act breach Taylor Wessing",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa1NjbVVzcm9iSDN3YjBjcDlKdnNaeXlTWVZySkc0MWxiQkpaRmpsUk03cjc4V1Rjd0NqV2ZKczVvMGd6RkljaVB6UFVZeWpFX2tFTktLR1c0SFpza3FiRElrX0Mwb25QYzliQ2dqSTMyVnVNaEhPakZnNGs1LVNSak1tWlZrQkJpTWJEbmEwQURCQWVTUlNaZUVGYzkyTHRIVFlhamdDbDFFVWV5bWhBbw?oc=5"
-  },
-  {
-   "id": 37,
+   "id": 51,
    "titel": "Instagram cracks down on undisclosed realistic AI-generated content",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -324,7 +436,7 @@
    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
   },
   {
-   "id": 38,
+   "id": 52,
    "titel": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
    "quelle": "The Verge AI",
    "region": "welt",
@@ -332,23 +444,7 @@
    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
   },
   {
-   "id": 39,
-   "titel": "Persönlichkeitsschutz - EU-Verbot von KI-Systemen für sexualisierte Deepfakes in Kraft - Deutschlandfunk",
-   "quelle": "Google News (KI Deutschland)",
-   "region": "de",
-   "text": "Persönlichkeitsschutz - EU-Verbot von KI-Systemen für sexualisierte Deepfakes in Kraft Deutschlandfunk",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORk9uUGtLcWt6RTdNN2xrXzRobk9XdU1Nb3ZNZ211eUxWc0sxOHVDYnBoX0x2U3hpZjM4TWw4TEFvTFdFenVWU0NtRFFsRmdfOFJQdkNsTDkwOGFNNlNnNlI0b1hfdHB3dHlIQTdITTdBb0twSFU2MjdmTmtZb0dKTGVDa0JwRjlRaTFoOG5JOFdSWE1DTFRNQVAyQU85dW9xVkZhVlBn?oc=5"
-  },
-  {
-   "id": 40,
-   "titel": "Generative KI in Deutschland: Nutzung steigt auf 42 Prozent der Bevölkerung - ad-hoc-news.de",
-   "quelle": "Google News (KI Deutschland)",
-   "region": "de",
-   "text": "Generative KI in Deutschland: Nutzung steigt auf 42 Prozent der Bevölkerung ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOHhpR3drU0ItM2UxbTRGZzdIbzJycmN2SktDMkhCeVoxUGpoMGhLSFVhN3NxN2VXc0xqUWNXbGlVY0VMYlE4YWlPR3ZxMGcwaEx3S08tZHlfUFNNeXpGMnRfQXpPb2JNcVRxeVFLVEpZenJEbkpJc2RKRlhZdzkzQS0tRU9Ta3JQYnMyRnZtSk5jbnE5X2tmUFU3SkRvZTFiUXFOTVoxSkVYeUZVRC11WUJwZzdSTndlVFVDRW9NWGhSUQ?oc=5"
-  },
-  {
-   "id": 41,
+   "id": 53,
    "titel": "EU ban on ‘nudification’ apps: fines of up to 35 million euros - Il Sole 24 ORE",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -356,15 +452,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdUEtaVVoa2tia2tFRHNhU252dW5TdGtUOUFWd1F5SlV4Y0NNR0VjZFBEQ2JMeUVaR0syU1JBRC1DR3Y0SDFxSmlNUVhaMFFTZEtpbUQ4XzJOZkQ3a1V5X0NLd0ZleU9vaF80ZXdfQzVTa3lMLVgxRTF6VVNJMHR2WXZoelhpUTFLWmwxa0ZDVWc3T2lBcjVPbHlLQXA?oc=5"
   },
   {
-   "id": 42,
-   "titel": "MINT-Report: Warum Schüler im KI-Zeitalter mehr Mathe brauchen (und nicht weniger) - News4teachers",
-   "quelle": "Google News (KI Deutschland)",
-   "region": "de",
-   "text": "MINT-Report: Warum Schüler im KI-Zeitalter mehr Mathe brauchen (und nicht weniger) News4teachers",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObTk5N0Z5QjR1S09LaVNwMmd2aUNfcnlxZ0wwTi0yLVRIcXlkYm1VY3Vlc2tVTk9Lb3had1o5X0pRMXRpdTd3OGpFQVR2SmVCRDl6T2ZzQjZPWmgwaWdOZXFteW4wZVEyZG01YVRDel93M2pxMkd5MnJOd3NuTWhxajI4MGhEUFcwa2NWWmlGb0lheDk5X21ObEtRYmdTeHJ5aXVuVEY1ONIBrwFBVV95cUxPQS01WkV1Vkd6QlZXSm5lV1QwTXhIZjlhOGZQa0QyRC0tUnd6T2tWR20zaTAwa3lUSlJTOHdFVEplQ25zZVVPNzVONTJwU21vODBoY19iNWFPSlRyOGE0Q1RxZWlVQXVCWHJxT0JMRzA4SmtCdnRaUk5kUzROdllLY2NFb2J5NXFXQXhGa3NIc2hxTFpBQXRvVXM3d2U1cmoxT25fUmU1andUSTdyUmUw?oc=5"
-  },
-  {
-   "id": 43,
+   "id": 54,
    "titel": "Will Congress hunt Jensen Huang for sport?",
    "quelle": "The Verge AI",
    "region": "welt",
@@ -372,7 +460,7 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics"
   },
   {
-   "id": 44,
+   "id": 55,
    "titel": "ChatGPT: Persönliche KI-Agenten starten in Deutschland",
    "quelle": "heise online",
    "region": "de",
@@ -380,7 +468,7 @@
    "link": "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 45,
+   "id": 56,
    "titel": "Orbitale Rechenzentren: Cisco und Thales Alenia Space planen KI-Infrastruktur im All",
    "quelle": "Golem",
    "region": "de",
@@ -388,15 +476,7 @@
    "link": "https://www.golem.de/news/orbitale-rechenzentren-cisco-und-thales-alenia-space-planen-ki-infrastruktur-im-all-2612-215927.html"
   },
   {
-   "id": 46,
-   "titel": "Deutsche-Bank-Studie: Für KI-Aktien könnte der Höhepunkt nach fünf Jahren bald erreicht sein - upday News",
-   "quelle": "Google News (KI Deutschland)",
-   "region": "de",
-   "text": "Deutsche-Bank-Studie: Für KI-Aktien könnte der Höhepunkt nach fünf Jahren bald erreicht sein upday News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1RJUmlZRUZGT0MwazNZMG9TSU5nTVRkbTF5RDZqa2FEVUtpajMzTl9JX19paFFQQzZBOGE0VzlrU1Bmdm5xY3RiTFhVRURHZzlpYjJZcG11SmJBR25XR3pWd3Rlcm9rMFhTM2d5Tm8zZUdYTnZuWG9maS1YdTMxbkpDSF9LdkxvbVQ0SVh0Rm5JVVJRVDFKdUY3MjNNSkw2WHhYcG5kbDhlMkk1WDFn?oc=5"
-  },
-  {
-   "id": 47,
+   "id": 57,
    "titel": "EU AI Act & FRIA: Warum Unternehmen einen digitalen Zwilling ihrer KI-Governance benötigen - PresseBox",
    "quelle": "Google News (EU KI-Politik)",
    "region": "eu",
@@ -404,7 +484,7 @@
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNXy00ZFdxZHNDaEhhNDBOeXcxSFJXTVZlUEJfaTF3YU5BeU5OSjFMVFAzcUowQW9PNDA3TnJjM2V5WkV3UXJmMUpvYnpWMXFEVkVxanVMQXFqOXF1SEZsNDdyNGEzSUpWby1QTmRwS3VyN21MZ25kZ1pGMXFJcFRXOUhXcXo0UlNvRlEtUnJ5VXVGQ2ZnUTBKalJQMzliMmk3WnhaT01VT2ZyU0RYWmF3NXhQaktQeDdiMmh3RkdqcTBfUExDbHdkTGhkcTBBU2NFWkZZOWQ4U0diWFlfaW92X2FJbHQ4cG8zanlCdGhWa0E?oc=5"
   },
   {
-   "id": 48,
+   "id": 58,
    "titel": "OpenAI rolls out Dots agent to ChatGPT Plus",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -412,7 +492,7 @@
    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
   },
   {
-   "id": 49,
+   "id": 59,
    "titel": "OpenAI öffnet KI-Agenten \"Dots\" für ChatGPT Plus und Pro in Deutschland und EU",
    "quelle": "The Decoder",
    "region": "de",
@@ -420,7 +500,7 @@
    "link": "https://the-decoder.de/openai-oeffnet-ki-agenten-dots-fuer-chatgpt-plus-und-pro-in-deutschland-und-eu/"
   },
   {
-   "id": 50,
+   "id": 60,
    "titel": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
    "quelle": "The Verge AI",
    "region": "welt",
@@ -428,7 +508,7 @@
    "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
   },
   {
-   "id": 51,
+   "id": 61,
    "titel": "Italy’s New AI Framework: Liability, Litigation and Enforcement - Watson Farley & Williams",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -436,7 +516,7 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2J0TzFJcFlfcFI1UENKeTlMUWZRcUZHNFFrbndLd09NcUQ4amFQZHBBalRKV2VSbVVBa1FhbFJ4LURnbnVHR21zUGNzYzlrYmxycERjejZPRFlEVGthemFxTklORE55SkhGcW02WHJSRWpndVNaTXFWcDA4cHMwSWszcFdqVE1aX0M5cTROSU0zZHFL?oc=5"
   },
   {
-   "id": 52,
+   "id": 62,
    "titel": "OpenAI just dropped the cost of Dots by $80 a month",
    "quelle": "The Verge AI",
    "region": "welt",
@@ -444,7 +524,7 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
   },
   {
-   "id": 53,
+   "id": 63,
    "titel": "Erst belächelt, jetzt überholt: US-Hacker George Hotz sagt, \"KI ist jetzt klüger als ich\"",
    "quelle": "The Decoder",
    "region": "de",
@@ -452,7 +532,15 @@
    "link": "https://the-decoder.de/erst-belaechelt-jetzt-ueberholt-us-hacker-george-hotz-sagt-ki-ist-jetzt-klueger-als-ich/"
   },
   {
-   "id": 54,
+   "id": 64,
+   "titel": "Medizintechnik: Verbände fordern Ende doppelter KI-Prüfungen in der EU - ad-hoc-news.de",
+   "quelle": "Google News (EU KI-Politik)",
+   "region": "eu",
+   "text": "Medizintechnik: Verbände fordern Ende doppelter KI-Prüfungen in der EU ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVEJXMk9xUmNfY0lxeGZIZXVtdUIzNGp6LUw0SU1DVkJLR1hqU0VNRWtBRWNpUW9CZWZIcExBUXdtTGFxVEEwMXJiVEdXWlRBV2ZNTGhpNkM1Zmg4VmdDV3ZTM3BVQTVrcUZTNDE0RzJ3amZjeDRmWlVLUjVfTmtCUDBqV1FIeGlZNE9zSmRUWkNaekFXaTB0TmtqRmk0c3daNDkzS1FRSHY3MUpPamJZZTI3RHZWanl4SFY2aw?oc=5"
+  },
+  {
+   "id": 65,
    "titel": "Call of Duty: Modern Warfare 4 bietet DMZ nur gegen KI",
    "quelle": "Golem",
    "region": "de",
@@ -460,7 +548,7 @@
    "link": "https://www.golem.de/news/call-of-duty-modern-warfare-4-bietet-dmz-nur-gegen-ki-2612-215920.html"
   },
   {
-   "id": 55,
+   "id": 66,
    "titel": "Warum Bild-KI an Mode bisher scheiterte – und was dieses Modell aus Deutschland besser machen soll",
    "quelle": "t3n",
    "region": "de",
@@ -468,7 +556,7 @@
    "link": "https://t3n.de/news/black-forest-labs-textur-1-ki-modefotos-1776565"
   },
   {
-   "id": 56,
+   "id": 67,
    "titel": "heise+ | Ubuntu-Entwicklungschef im Interview: Jon Seager über den KI-Desktop",
    "quelle": "heise online",
    "region": "de",
@@ -476,7 +564,7 @@
    "link": "https://www.heise.de/hintergrund/Ubuntu-Entwicklungschef-im-Interview-Jon-Seager-ueber-den-KI-Desktop-11538110.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
   },
   {
-   "id": 57,
+   "id": 68,
    "titel": "KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips",
    "quelle": "heise online",
    "region": "de",
@@ -484,7 +572,7 @@
    "link": "https://www.heise.de/news/KI-Update-kompakt-Kryptografie-Kanada-Siri-AI-europaeische-KI-Chips-11544608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 58,
+   "id": 69,
    "titel": "AWS is making Anthropic Claude available on-premises for the first time",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -492,7 +580,7 @@
    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
   },
   {
-   "id": 59,
+   "id": 70,
    "titel": "Widerstand gegen intransparentes KI-Rechenzentrum regt sich",
    "quelle": "tagesschau",
    "region": "de",
@@ -500,7 +588,15 @@
    "link": "https://www.tagesschau.de/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.html"
   },
   {
-   "id": 60,
+   "id": 71,
+   "titel": "10-Punkte-Plan für sichere KI: TÜV-Verband begrüßt Industrial AI Blueprint der EU - datensicherheit.de",
+   "quelle": "Google News (EU KI-Politik)",
+   "region": "eu",
+   "text": "10-Punkte-Plan für sichere KI: TÜV-Verband begrüßt Industrial AI Blueprint der EU datensicherheit.de",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVNHBiRDlwRmx1U0ZvWXNzTHJ6dFFUaUs4TzJVR3FzdnJQeUFoclItSk0tSkRBblZnaTFjQ3pGcTBma2R5THF3Wl9hTXV6TzFvMlgwUnYxams3ZXpWUVhNOEZzcU5mVjFHNm9laWdtSlpjVGRMd3UwdlI0QmxwQQ?oc=5"
+  },
+  {
+   "id": 72,
    "titel": "Schrumpfende Teams am Bohrturm: Wie KI in der US-Ölindustrie harte Knochenjobs verdrängt",
    "quelle": "t3n",
    "region": "de",
@@ -508,7 +604,7 @@
    "link": "https://t3n.de/news/ki-us-oelindustrie-bohrturm-knochenjobs-1775916"
   },
   {
-   "id": 61,
+   "id": 73,
    "titel": "Kestra 2.1: Erst das Okay, dann das automatische Deployment",
    "quelle": "heise online",
    "region": "de",
@@ -516,7 +612,7 @@
    "link": "https://www.heise.de/news/Kestra-2-1-Datenpipelines-automatisieren-und-per-KI-Agent-steuern-11546073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 62,
+   "id": 74,
    "titel": "Microsoft 365 Copilot: Standalone-Lizenzen seit 1. Dezember ohne Basisabo - ad-hoc-news.de",
    "quelle": "Google News (EU KI-Politik)",
    "region": "eu",
@@ -524,7 +620,7 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMkdIaTd6QWZ3ODVTUDdrNndzQ2xLakN4MDZYTms5MlRlTHM4cEU3aDZWOEF3VkVRWVpDUzRsR0xvVTlRMUhuNEt2YVpxSlJOZ1N2YVdRRFU5SXNaNl9ZWHAteFRWbjQ4Q1pvZkdaOEhoU3cyOWFmLWphaEl0ZHhQLUROYkF4ckVXaU40QlJ0N2RBRTZaa1ZsN0VBZ3I3bkRnSDJOMkNoX0EtZW1LNXZ3OGZ6Uk8yV3lZVUNjdA?oc=5"
   },
   {
-   "id": 63,
+   "id": 75,
    "titel": "Banana Pi BPI-M2C: Einplatinenrechner mit integriertem 5G-Modem",
    "quelle": "heise online",
    "region": "de",
@@ -532,7 +628,15 @@
    "link": "https://www.heise.de/news/Banana-Pi-BPI-M2C-Einplatinenrechner-mit-integriertem-5G-Modem-11546318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 64,
+   "id": 76,
+   "titel": "AWS auf der re:Invent: Zwei Millionen Nvidia-GPUs bis 2028 geplant - BornCity",
+   "quelle": "Google News (EU KI-Politik)",
+   "region": "eu",
+   "text": "AWS auf der re:Invent: Zwei Millionen Nvidia-GPUs bis 2028 geplant BornCity",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSVJNdVgzX09fek5GenMwUE1zWFppbWRqLU5CQnM5THQzOEQyeU40VzdHdjNDMEp4R05TQmhOUnVGOXFLTkxPV0ZDZDQ5bjVONDRCbkFqTmhlR0FZYXJKWVJGMVotVk8tOWpHa2tyOU03Ul9rYl9YcWFDWGtqckdtZXVrbFEyY3dJckFQbnBVeXIzUFhoekE?oc=5"
+  },
+  {
+   "id": 77,
    "titel": "Zu wenig Platz, zu viel Strom: Dieses schwimmende Rechenzentrum soll die Lösung sein",
    "quelle": "t3n",
    "region": "de",
@@ -540,7 +644,7 @@
    "link": "https://t3n.de/news/zu-wenig-platz-zu-viel-strom-dieses-schwimmende-rechenzentrum-soll-die-loesung-sein-1776487"
   },
   {
-   "id": 65,
+   "id": 78,
    "titel": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -548,7 +652,7 @@
    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
   },
   {
-   "id": 66,
+   "id": 79,
    "titel": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
    "quelle": "heise online",
    "region": "de",
@@ -556,7 +660,7 @@
    "link": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11533404.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 67,
+   "id": 80,
    "titel": "Motional goes driverless in Las Vegas",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -564,7 +668,7 @@
    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
   },
   {
-   "id": 68,
+   "id": 81,
    "titel": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
    "quelle": "TechCrunch AI",
    "region": "welt",
@@ -572,7 +676,7 @@
    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
   },
   {
-   "id": 69,
+   "id": 82,
    "titel": "OpenAI vs. Apple: Gegenklage eingereicht, Vorwürfe gegen Apple-Mitarbeiter",
    "quelle": "heise online",
    "region": "de",
@@ -580,7 +684,7 @@
    "link": "https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 70,
+   "id": 83,
    "titel": "Further EU AI Act provisions come into force - Research Live",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -588,7 +692,7 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWQxdkduaFA2N0JqS3QwQXF6ejZpWmdub211cl95cDZvamZJaWNyTTRHN0NjZ1ZJUlRwZk03Y3I3ZHFpMjN0X1dxekxOVDg5Sy02TGtLb3RwUVZ4Q0V5Y2JiLVBoazJIeE5nN2d2TkRGajN4WlZlMVNkazFEbzJYYXJyRmc4M2xBYmZSRzkwNXEzdmMyR2pfTEFZMUZLMkU?oc=5"
   },
   {
-   "id": 71,
+   "id": 84,
    "titel": "Neues KI-Modell von Deepmind simuliert Wirkung Tausender Medikamente auf menschliche Zellen",
    "quelle": "The Decoder",
    "region": "de",
@@ -596,7 +700,7 @@
    "link": "https://the-decoder.de/neues-ki-modell-von-deepmind-simuliert-wirkung-tausender-medikamente-auf-menschliche-zellen/"
   },
   {
-   "id": 72,
+   "id": 85,
    "titel": "Gegen den Widerstand vor Ort: Wie der Bund den Gemeinden Rechenzentren schmackhaft machen will",
    "quelle": "t3n",
    "region": "de",
@@ -604,7 +708,7 @@
    "link": "https://t3n.de/news/gegen-den-widerstand-vor-ort-wie-der-bund-den-gemeinden-rechenzentren-schmackhaft-machen-will-1776540"
   },
   {
-   "id": 73,
+   "id": 86,
    "titel": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
    "quelle": "The Verge AI",
    "region": "welt",
@@ -612,7 +716,7 @@
    "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
   },
   {
-   "id": 74,
+   "id": 87,
    "titel": "Mayo Clinic retreats from London bricks-and-mortar to bet on European AI - Distilled Post",
    "quelle": "Google News (Europe AI)",
    "region": "eu",
@@ -620,7 +724,7 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEhHcmVOU3N3ZmRqdFhhTFdScHB2enhRRDQ0YTBxWHR1U05kT1lONEp5VWRuTGhMSGFQZ1NIRmNNTzg1YXBjdWxwZi1IZGFUS3JuQl9maFo5cGVVUEZwRHFXandrZTJ5VEdVZTJEWjFjdnQxSG5iOEEzbVRjMExBRldYLTdmdFFxdmVlUF9fS0JPUmN3Vlk3ajlRaFE5M0tNYXFabDEtN1lHWkk?oc=5"
   },
   {
-   "id": 75,
+   "id": 88,
    "titel": "Neue VR-Spiele und Mods im Dezember 2026: Mit ChatGPT dem VR-Henker entkommen",
    "quelle": "heise online",
    "region": "de",
@@ -628,7 +732,7 @@
    "link": "https://www.heise.de/news/Neue-VR-Spiele-und-Mods-im-Dezember-2026-KI-als-Spielleiter-und-Uncharted-VR-11546103.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 76,
+   "id": 89,
    "titel": "Claude-Nutzer droht im Chat, Anthropic-Zentrale zu sprengen – Polizei rückt mit Spezialeinheit an",
    "quelle": "The Decoder",
    "region": "de",
@@ -636,7 +740,15 @@
    "link": "https://the-decoder.de/claude-nutzer-droht-im-chat-anthropic-zentrale-zu-sprengen-polizei-rueckt-mit-spezialeinheit-an/"
   },
   {
-   "id": 77,
+   "id": 90,
+   "titel": "Gratis-KI in kleinen Firmen: IW warnt vor Datenschutzrisiken und Rückstand - ad-hoc-news.de",
+   "quelle": "Google News (EU KI-Politik)",
+   "region": "eu",
+   "text": "Gratis-KI in kleinen Firmen: IW warnt vor Datenschutzrisiken und Rückstand ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ0lSZ1BBaEswaDZWOG1tY3FjS1haTWRaNlVDZ2xCbm91OVJZdThtblFkSVh2UzZPS0p0X25GeDhzSGxzYkNoQzNnbnhyTEhpZFNTaHNmUFpkajdoekUxaUNCWElGQ1dGY25NZDB1SFFTMlo0bTE3MHNFTU51T0RLVThVOWVQNDNETkhjRzVxdWtHeEV0MmxkNWp1TVpHSjhXa2VjSzdZUmc0bmw5SndndjNlR2FZY0NwTzBvNkYyRXE?oc=5"
+  },
+  {
+   "id": 91,
    "titel": "Erst Riemannsche Vermutung knacken, dann Krankheiten heilen? Das große Problem der KI-Firmen",
    "quelle": "t3n",
    "region": "de",
@@ -644,7 +756,7 @@
    "link": "https://t3n.de/news/erst-riemannsche-vermutung-knacken-dann-krankheiten-heilen-das-grosse-problem-der-ki-firmen-1776395"
   },
   {
-   "id": 78,
+   "id": 92,
    "titel": "Siri AI kommt auf HomePod mini 2 – Betatest läuft",
    "quelle": "heise online",
    "region": "de",
@@ -652,23 +764,7 @@
    "link": "https://www.heise.de/news/Siri-AI-kommt-auf-HomePod-mini-2-Betatest-laeuft-11544530.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 79,
-   "titel": "EU AI Act’s 2 new bans on sexual deepfakes take effect - Digital Watch Observatory",
-   "quelle": "Google News (Europe AI)",
-   "region": "eu",
-   "text": "EU AI Act’s 2 new bans on sexual deepfakes take effect Digital Watch Observatory",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rOHBIUGRNUWdoRTlLSDBkRWZta0NfX0ZTNVMxVTFmVjdwNlVraVFGeDE1cXRkd2UyMUNsNnRITW1TYkc0OVN2UERKeWFXbkc5aGFGMWN1cjltWmFtWUtnYkprSFB3aUppOG9uN1prQm9UUjJ0?oc=5"
-  },
-  {
-   "id": 80,
-   "titel": "EU AI Act Dec 2 Deadline: Art 50 Marking & Bans - CASRAI",
-   "quelle": "Google News (Europe AI)",
-   "region": "eu",
-   "text": "EU AI Act Dec 2 Deadline: Art 50 Marking & Bans CASRAI",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWUhUUlBqYTdJNnZWUTRxS2NfYklrU0ZNa3dnS29GRUZ5bGZBanp2eTNUVnc4em1JZWVRaC15aTV6RjZKRnBjY09TWjZNb0k5eDFXbEs1S1FqeE1UeEZlX3loakJwaDNad0JsVWhLdV9VTFBqWHdCTmFNenRSd210bUs5Vmtvc3dZajg1VXY0S1NLRmkzUEpwM2FDbw?oc=5"
-  },
-  {
-   "id": 81,
+   "id": 93,
    "titel": "Mittels KI-Analyse: 5.000 potenzielle Schwachstellen in der Fritzbox entdeckt",
    "quelle": "Golem",
    "region": "de",
@@ -676,7 +772,7 @@
    "link": "https://www.golem.de/news/mittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html"
   },
   {
-   "id": 82,
+   "id": 94,
    "titel": "Bauen, programmieren, steuern: Diese Robotik-Baukästen für Kinder lohnen sich als Weihnachtsgeschenk",
    "quelle": "t3n",
    "region": "de",
@@ -684,7 +780,7 @@
    "link": "https://t3n.de/news/bauen-programmieren-steuern-diese-robotik-baukaesten-fuer-kinder-lohnen-sich-als-weihnachtsgeschenk-1776509"
   },
   {
-   "id": 83,
+   "id": 95,
    "titel": "Schadsoftware: Fake-2FA-Apps im Microsoft Store schleusen Backdoors ein",
    "quelle": "Golem",
    "region": "de",
@@ -692,7 +788,7 @@
    "link": "https://www.golem.de/news/schadsoftware-fake-2fa-apps-im-microsoft-store-schleusen-backdoors-ein-2612-215914.html"
   },
   {
-   "id": 84,
+   "id": 96,
    "titel": "Meta startet KI-Gadget Muse Charm in den USA",
    "quelle": "The Decoder",
    "region": "de",
@@ -700,7 +796,7 @@
    "link": "https://the-decoder.de/meta-startet-ki-gadget-muse-charm-in-den-usa/"
   },
   {
-   "id": 85,
+   "id": 97,
    "titel": "Gemini-App steuert Mac, Claude kommt auf die Apple Watch",
    "quelle": "heise online",
    "region": "de",
@@ -708,7 +804,7 @@
    "link": "https://www.heise.de/news/Gemini-bekommt-Computer-Use-auf-dem-Mac-Claude-eine-Apple-Watch-App-11539875.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   },
   {
-   "id": 86,
+   "id": 98,
    "titel": "Deepfakes: Verbot von Nacktbildgeneratoren in Kraft getreten",
    "quelle": "Golem",
    "region": "de",
@@ -716,108 +812,12 @@
    "link": "https://www.golem.de/news/deepfakes-verbot-von-nacktbildgeneratoren-in-kraft-getreten-2612-215905.html"
   },
   {
-   "id": 87,
+   "id": 99,
    "titel": "Jensen Huang: Nvidia-Chef mit Gedächtnislücken in Kongress-Befragung",
    "quelle": "Golem",
    "region": "de",
    "text": "Nvidia-Chef Jensen Huang ist nach seiner Rückkehr von US-Abgeordneten befragt worden. Laut ihnen konnte er sich an sehr vieles nicht erinnern. ( Jensen Huang , Nvidia )",
    "link": "https://www.golem.de/news/jensen-huang-nvidia-chef-mit-gedaechtnisluecken-in-kongress-befragung-2612-215907.html"
-  },
-  {
-   "id": 88,
-   "titel": "KI bei Personalentscheidungen: UODO fordert Schutz - CEO Magazyn",
-   "quelle": "Google News (EU KI-Politik)",
-   "region": "eu",
-   "text": "KI bei Personalentscheidungen: UODO fordert Schutz CEO Magazyn",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRmNkNlBwd3hqZGUwNkotM295eFoxeEFYTEVxd0F2VktURjBnRWlMNDlLTjlyclVvb0xwQlAzVUs2NU91LUxjd1k2U2RIaDBkRGxGbGwzYVFqS0FNcG1GUXVmbVQ0QzRpbjFMbVI5UXZrSm5haDQxdlF5cWdFcnhFc1VxMG4?oc=5"
-  },
-  {
-   "id": 89,
-   "titel": "AI Act, ab 2. Dezember 2026 verboten – Nudify-Apps und nicht einvernehmliche intime Deepfakes - Meteora Web",
-   "quelle": "Google News (EU KI-Politik)",
-   "region": "eu",
-   "text": "AI Act, ab 2. Dezember 2026 verboten – Nudify-Apps und nicht einvernehmliche intime Deepfakes Meteora Web",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeE9fMkF5WDZhU1RDSU0yTTVDLVUwaVFtZTB0cXNaYWRpWkJranJBa25QQTctNFg1cHlkaEZ2aDJKeS1ObW1PNVJ4R3VNeHZPa0sxc3g2ZVJOYnZWRXVGdUhPbXFUQTRlcmhnNVpWNDI5WVU4b3lia3d5eDhuZlc3X2h3MWFYVnlsZGZxN1hON1l4bWhwNnc?oc=5"
-  },
-  {
-   "id": 90,
-   "titel": "Rechenzentren im All: Warum SpaceX jedes Jahr Chips für 19 Milliarden Dollar in die Umlaufbahn bringen müsste",
-   "quelle": "t3n",
-   "region": "de",
-   "text": "SpaceX und Nvidia haben ein Computersystem für die geplanten KI-Rechenzentren im Weltall vorgestellt. Was das System kann und was die Pläne kosten könnten.",
-   "link": "https://t3n.de/news/spacex-rechenzentrum-weltall-chips-1776465"
-  },
-  {
-   "id": 91,
-   "titel": "Muse Charm: Metas KI-Anhänger startet in den USA ab 299 US-Dollar",
-   "quelle": "heise online",
-   "region": "de",
-   "text": "Metas KI-Gadget Muse Charm ist in den USA gestartet. Das Gerät im Tamagotchi-Stil erledigt Alltagsaufgaben und lässt sich auch ohne Smartphone nutzen.",
-   "link": "https://www.heise.de/news/KI-Agent-fuer-die-Hosentasche-Metas-KI-Gadget-Muse-Charm-startet-in-den-USA-11545725.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-  },
-  {
-   "id": 92,
-   "titel": "AWS stellt neuen Beschleuniger-Chip vor und plant zwei Millionen zusätzliche Nvidia-GPUs",
-   "quelle": "The Decoder",
-   "region": "de",
-   "text": "AWS stellt auf der re:Invent 2026 den neuen Inferenz-Verbund Trainium3SR vor und kündigt zugleich zwei Millionen zusätzliche Nvidia-GPUs bis Ende 2028 an. Durch einen zusätzlichen SRAM-Chip soll das eigene Modell Amazon Ergo bis zu 2.200 Tokens pro Sekunde erreichen. Amazon verzahnt damit eigene Chips und Modelle, ohne sich von Nvidia abzuwenden. Der Artikel AWS stellt neuen Beschleuniger-Chip vor und plant zwei Millionen zusätzliche Nvidia-GPUs erschien zuerst auf The Decoder .",
-   "link": "https://the-decoder.de/aws-stellt-neuen-beschleuniger-chip-vor-und-plant-zwei-millionen-zusaetzliche-nvidia-gpus/"
-  },
-  {
-   "id": 93,
-   "titel": "EU-Gesetz: Verbot von KI für Nacktbilder tritt in Kraft",
-   "quelle": "tagesschau",
-   "region": "de",
-   "text": "Ab heute gilt das EU-Verbot für sogenannte Nudifier-Apps - also KI-Anwendungen, die Deepfake-Nacktbilder oder sexualisierte Inhalte von Personen ohne deren Zustimmung erzeugen. Von Kathrin Schmid.",
-   "link": "https://www.tagesschau.de/ausland/europa/ki-apps-verbot-100.html"
-  },
-  {
-   "id": 94,
-   "titel": "Altersnachweise im Netz: Welche technischen Lösungen gibt es – und wo scheitern sie?",
-   "quelle": "t3n",
-   "region": "de",
-   "text": "Erst Pornoseiten, jetzt Social Media: Immer mehr Onlineplattformen müssen prüfen, wie alt ihre Nutzer:innen sind. Aber wie funktioniert das eigentlich, wie zuverlässig sind die Technologien und warum sollten wir dafür unsere Identität preisgeben?",
-   "link": "https://t3n.de/news/altersnachweise-im-netz-welche-technischen-loesungen-gibt-es-und-wo-scheitern-sie-1776259"
-  },
-  {
-   "id": 95,
-   "titel": "SAP Japan: 40 KI-Assistenten und 300 Agenten gehen schrittweise an den Start - ad-hoc-news.de",
-   "quelle": "Google News (EU KI-Politik)",
-   "region": "eu",
-   "text": "SAP Japan: 40 KI-Assistenten und 300 Agenten gehen schrittweise an den Start ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlVYS3A4V0dpQVM3OTg0NFNVUTRBRzNNRHJoUXhpMklXR0FYdzFVVmdtaXQ5cGpOVDQ0QnFlM3ktZzRERUFtcnlzMXRuallrZXFEUkJCWUxzOFFOb1F5T1JSVWdXZjJNV0VpTWJSd3pEdVhyRndPSVBVb2x1SU1JeGs3SWJuZE9NQjB0M0Jzc1MtQ0UyR2JsZ3BzUFIyQ0FFYXFUbWMzMDYzejY5ajNzZWp5a3F4Y2N5QXhqaDl0bTVwZw?oc=5"
-  },
-  {
-   "id": 96,
-   "titel": "CrowdGPT: 17-Jähriger entwickelt KI-Modell – und braucht dafür deine GPU",
-   "quelle": "t3n",
-   "region": "de",
-   "text": "Ein 17-jähriger Franzose arbeitet an einem KI-Modell, das komplett ohne Rechenzentren auskommen soll. Stattdessen sollen Freiwillige für das Training von CrowdGPT freie GPU-Kapazitäten bereitstellen. Eine erste Version ist schon verfügbar.",
-   "link": "https://t3n.de/news/crowdgpt-ki-modell-heimcomputer-1776439"
-  },
-  {
-   "id": 97,
-   "titel": "Mercedes-Benz unterstützt ab 2027 Metas KI-Brillen",
-   "quelle": "heise online",
-   "region": "de",
-   "text": "Mercedes-Benz kooperiert mit Meta und vernetzt dessen KI-Brillen mit seinen Fahrzeugen. Die Integration beschränkt sich vorerst auf Audiofunktionen.",
-   "link": "https://www.heise.de/news/Mercedes-Benz-unterstuetzt-ab-2027-Metas-KI-Brillen-11545391.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-  },
-  {
-   "id": 98,
-   "titel": "Data Workers United: Datenarbeiter:innen hinter KI vereinen ihre Kräfte",
-   "quelle": "netzpolitik.org",
-   "region": "de",
-   "text": "Eine neue Initiative will Datenarbeiter:innen vernetzen und bei Arbeitskämpfen unterstützen – Alle Rechte vorbehalten: Data workers United Noch immer werden Arbeitskräfte hinter Künstlicher Intelligenz ausgebeutet und bleiben unsichtbar. Doch in vielen Ländern organisieren die Datenarbeiter:innen Widerstand. Eine neue Initiative will sie global vernetzen und ihre Kräfte bündeln.",
-   "link": "https://netzpolitik.org/2026/data-workers-united-datenarbeiterinnen-hinter-ki-vereinen-ihre-kraefte/"
-  },
-  {
-   "id": 99,
-   "titel": "LLM-Architektur im Trend: Inkling 2 Mini nutzt Looped Transformer",
-   "quelle": "heise online",
-   "region": "de",
-   "text": "Modelle mit einem Looped Transformer durchlaufen dieselben Transformer-Schichten mehrfach und verwenden dabei die Parameter wieder.",
-   "link": "https://www.heise.de/hintergrund/LLM-Architektur-im-Trend-Inkling-2-Mini-nutzt-Looped-Transformer-11542814.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
   }
  ]
 }
