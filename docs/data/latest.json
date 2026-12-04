@@ -1,198 +1,150 @@
 {
- "lage": "Guten Morgen! Die deutsche Polizei verabschiedet sich von Palantir, und OpenAI bringt seine KI-Agenten Dots nach Deutschland. In der EU ist das Verbot von Nacktbild-Generatoren in Kraft, während Nvidia-Chef Huang bei seiner Anhörung im US-Kongress keine gute Figur macht.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Palantir-Aus bei der Polizei: Deutschland setzt auf heimische KI",
-   "zusammenfassung": "Die Polizei in Deutschland verabschiedet sich von der Software des US-Anbieters Palantir und setzt stattdessen auf eine heimische KI-Lösung.",
-   "warum_wichtig": "Sicherheitsbehörden machen sich damit unabhängiger von einem umstrittenen US-Anbieter.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein",
+   "zusammenfassung": "Im US-Senat musste der Nvidia-CEO seine Fehler erstmals öffentlich zugeben. Senatoren beider Parteien kritisieren Huang scharf und sprechen von Landesverrat.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT2hsQS0yUUlGODBaNFU1dGJSTkdod2dOZG1wWUFpYVljVHFYTVpPUnVyMjJsOE84alBvUFFlNTlLTmdKZkdPajdKcmhEaGh6U1hzZWEwd1BmdV9sYkdoNDNYQnJ5bHJSZVFsemhDRVl0RTZvUzhhYUtpSEh6VVdHMVBuSzRHUkw0QXZITlkwTEZfV05JQkl3VEpiVXpmd0gyUXlWQURGYnd4TjVlNHBfY29CTjVMNFlQRXpsN0xfOTQ0SjE0b09JdHBrcVlVRmxNdThIWk9KdWJMOG9pRjJEZUhnQVd2QncydnpCdg?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "OpenAI bringt KI-Agenten Dots nach Deutschland",
-   "zusammenfassung": "OpenAI macht seine proaktiven KI-Agenten Dots für Nutzerinnen und Nutzer in Deutschland und dem Europäischen Wirtschaftsraum verfügbar, zunächst ab 18 Jahren mit ChatGPT-Plus- oder Pro-Abo. Die Agenten überwachen verbundene Dienste und melden sich eigenständig.",
-   "warum_wichtig": "Millionen ChatGPT-Nutzer in Deutschland können damit erstmals KI-Agenten nutzen, die selbstständig Aufgaben verfolgen.",
-   "kategorie": "Produkte & Modelle",
-   "quellen": [
-    {
-     "name": "t3n",
-     "url": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630"
-    },
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/openai-oeffnet-ki-agenten-dots-fuer-chatgpt-plus-und-pro-in-deutschland-und-eu/"
-    },
     {
      "name": "heise online",
-     "url": "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/chatgpt-dots-openai-weitet-proaktive-ki-agenten-auf-europa-aus-2612-215937.html"
+     "url": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "KI findet 5.000 mögliche Schwachstellen in der Fritzbox",
-   "zusammenfassung": "Der Hersteller Fritz hat KI auf die Firmware der Fritzbox angesetzt und dabei rund 5.000 potenzielle Schwachstellen entdeckt. Die Bearbeitung der Ergebnisse dauert Monate.",
-   "warum_wichtig": "Millionen Haushalte in Deutschland nutzen eine Fritzbox und profitieren von gefundenen und geschlossenen Lücken.",
-   "kategorie": "Sicherheit",
-   "quellen": [
-    {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/mittels-ki-analyse-5-000-potenzielle-schwachstellen-in-der-fritzbox-entdeckt-2612-215912.html"
-    }
-   ]
-  },
-  {
-   "titel": "Widerstand gegen KI-Rechenzentren vor Ort wächst",
-   "zusammenfassung": "Deutschlandweit sind KI-Rechenzentren geplant, etwa in Wenzenbach bei Regensburg, doch ihre Umweltauswirkungen bleiben oft geheim, was Widerstand auslöst. Der Bund will Gemeinden stärker von neuen Anlagen profitieren lassen.",
-   "warum_wichtig": "Ohne Akzeptanz vor Ort kommt der Ausbau der KI-Infrastruktur in Deutschland nur langsam voran.",
-   "kategorie": "Gesellschaft",
-   "quellen": [
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/widerstand-gegen-ki-rechenzentrum-100.html"
-    },
-    {
-     "name": "t3n",
-     "url": "https://t3n.de/news/gegen-den-widerstand-vor-ort-wie-der-bund-den-gemeinden-rechenzentren-schmackhaft-machen-will-1776540"
-    }
-   ]
-  },
-  {
-   "titel": "Bundeswehr warnt intern vor KI-Risiken durch externe Dienstleister",
-   "zusammenfassung": "Laut ZDF warnt die Bundeswehr intern vor Risiken durch KI bei der Zusammenarbeit mit externen Dienstleistern.",
-   "warum_wichtig": "Die Warnung zeigt, wie sensibel der Umgang mit KI in sicherheitsrelevanten Bereichen ist.",
-   "kategorie": "Sicherheit",
+   "titel": "Bankenverband warnt: KI macht Betrüger schneller - inFranken.de",
+   "zusammenfassung": "Bankenverband warnt: KI macht Betrüger schneller inFranken.de",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHdjX2t3UExTcVZMOE4ySkRlMFB1NEZPMUtJVEYzOGpRdHMxZGdFM3o1cjBlcDhiX0RodHhNVGdNeGtDQjRNY2VWSDhUa2NxNUZOeEY0RUNvak1XUnR6cVJSdXFRVmZ2YXZkUVBsYXRCRzhpYko2VWd1UnpFRGxOMWRPM2Y1QUpycVlPQm5iU3FLcTVhWXFRRVVKcnlMSTBiakY0Q0s5aWdSdTBfOXcySmZGSDNuQUYzSlE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeWNyc0Q5NU80MzZRNUVqNi1UeF9aR1hKdkFFTHdjQzFkRHU2YXo5RExMSk1UOWg4dmQwNGxWYU5HTVdrTHNpVXJtX0RrbHVfM0JlNlNiaFg3ZHViY0NoM3YyNjlLTkhfdDJUUjJBTDFpV256cndrU0tiVHhfSGVBQXpSQ2hVYnktRS1lRlZJZkNWcTFjNlFkTDIwYVFPUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Ein Deutschland, das möglich gewesen wäre - WELT",
+   "zusammenfassung": "Ein Deutschland, das möglich gewesen wäre WELT",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVV4R1V4SWs5ai03NGx3MTZvUlZ5REhqcG5FUUQwb2ktTEExVVNPaXdpQjk4dWhoZzdvRm1yX0xlSjJKNk0zb1VMRU5raU1wRHk0RXQydlphTng5RnhmM1ZrLUNpY19ldFEzdl9kd3JfZ2ZxQUNLWEFLbFFMRThWaVI1TDNqZS1zR1JnQ2JZOTVSWExmWlFTelBXZ2J3SnkwVVB1bXNjVzU1Vy1Qc2c?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Politiker warnen bei «Maybrit Illner»: Deutschland fällt bei KI ab - upday News",
+   "zusammenfassung": "Politiker warnen bei «Maybrit Illner»: Deutschland fällt bei KI ab upday News",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmMzUWRWaDRYcEQyaDU1M2tld3R1eEhDNWdxZF9PU281d2g4TmtRREhqM0xOUC1pTWhma2tTQ2xBSm1hR3BmRmQ4N1BSLTlxcXVjN2tweElUa0dwTTBtcmNwV3VnODhoRkRUQ0xMNFJLSWd4eG15blpSZzVDZXhhS2cxZTRVTmRCQkxRVEMzUFBpa2o0Z24wX0pNR20?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI: Marketing statt Produktion – der deutsche KI-Boom geht an den Werkhallen vorbei - WELT",
+   "zusammenfassung": "KI: Marketing statt Produktion – der deutsche KI-Boom geht an den Werkhallen vorbei WELT",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHVFV0FLNFpvYmt6NUExcHowUGdqdWE2MjRCbGpSaHhzV1pDSmw3YXlRc1VqZkRPRENQQ3lxVnNLay00Y1ZzWXREVzlfaF9BUG9sRzZGWG5nYWVtbXFtWkVJMHlCNU5yaFJGUUJZZzVOUllsdTFEeG95aE8tcEFwV0V2dTRHTnVoMGpvRTBwcjBTdHhfbUlXZ2J5Rk5FUU5CSDlUOGFoU1MwYW43XzNWbHpkdzZXSzVCWEV2cDZURVhvWGQ4a0FBeFdvVVlhNEFYbmVNXzdubTNsVUpwNmVOdV9B?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "EU-Verbot von Nacktbild-Generatoren in Kraft, erste Anfrage an vier Dienste",
-   "zusammenfassung": "Seit dem 2. Dezember sind Nudify-Apps in der EU verboten, Verstöße können mit bis zu 35 Millionen Euro bestraft werden. Eine erste EU-Anfrage betrifft vier Dienste; Kritiker bemängeln, dass Kontrollen bislang fehlen.",
-   "warum_wichtig": "Ob das Verbot wirkt, hängt davon ab, wie konsequent es in der EU durchgesetzt wird.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "MedGemma 2: Googles offenes KI-Modell läuft auch lokal auf Smartphones - AD HOC NEWS",
+   "zusammenfassung": "MedGemma 2: Googles offenes KI-Modell läuft auch lokal auf Smartphones AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
-    {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/deepfakes-verbot-von-nacktbildgeneratoren-in-kraft-getreten-2612-215905.html"
-    },
     {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkVzR3VnNjU3S1phMVJpSXREb202UXVYbW44a3otemRSel8zNkYtMzdBQ3J2cW9ma2x1TEM4elpqS2d2dnVZNURKQlhvRDlHdFRrX2J6RGc1TURZajJnWm1pb1h5V3V4eWNoY0ljMEtIVTFWRU91djk2bUNSN3F0Z3Flc1pkcUU0OV9IQl91Zw?oc=5"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdUEtaVVoa2tia2tFRHNhU252dW5TdGtUOUFWd1F5SlV4Y0NNR0VjZFBEQ2JMeUVaR0syU1JBRC1DR3Y0SDFxSmlNUVhaMFFTZEtpbUQ4XzJOZkQ3a1V5X0NLd0ZleU9vaF80ZXdfQzVTa3lMLVgxRTF6VVNJMHR2WXZoelhpUTFLWmwxa0ZDVWc3T2lBcjVPbHlLQXA?oc=5"
-    },
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Donnerstag-Nvidia-Blamage-im-US-Parlament-Googles-neue-Echtzeit-Audiomodelle-11547057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUWlNWHZiUjBGRVdvS0FtZ29WVWY5LXdueW1vam5tdVN5M0c0LWwxZWJvMWNNTzY5WWdLbGtTcWlObGVzZmU2VHBvQktmZGVUYVZ2OGM1SmlwM2NlZ0E3SnI3ZTBObEF5ZUV0TnUtVGxEUkQ1aVFZeEFmXzBjTmthM3YxZnVRSzF2eHlXeS1teEV2WFRPMHlvUU94YnVGYTFBMG9SWW1NanRYTlB0aTl6OHJYT3VFZE5tZXp3?oc=5"
     }
    ]
   },
   {
-   "titel": "Frankreich wirbt für ein europäisches KI-Team",
-   "zusammenfassung": "Frankreich wirbt für ein „europäisches KI-Team“, um der Dominanz der USA und Chinas etwas entgegenzusetzen.",
-   "warum_wichtig": "Eine engere europäische Zusammenarbeit könnte auch deutschen KI-Firmen mehr Gewicht verschaffen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Gemini API: Neue Preview ändert Tools, ohne den Prompt-Cache zu invalidieren - AD HOC NEWS",
+   "zusammenfassung": "Gemini API: Neue Preview ändert Tools, ohne den Prompt-Cache zu invalidieren AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQzd0WUtkS2Y2dEtwd2l0TGhvSnRBNWZ2YVhuM3ozWTFzcjRSWUppc3kxelJKNW9DejM4YU9JV2RJX0R5Yy1CSnR3OVl5WGQxSVF3dFN4M25rWTFXakY1blo2eTBLWm1uTjN2ZzI4dzhCeGktYk8xRW16Y3VmMlNIM1h5eUNPTk55WThQbEJOVTdqQ2ZRbGVOMlg1Q0ZmTmR1VU5uck1uZ1c3aFNwcUYxdzFoZkExbGlNS2JpbTVSRjRHQ1hJWDdUQzVUbldNd3pOX0ZmVXlR?oc=5"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmxfX0RFXzQtZmw4UC15c3dudXVDZTAzRWV1eExZVERGcWdHclJLaHNGRWNSSHFINWRCbnEzamY2RllhOC1wX2VCV3N4NUFESXRaWjdFYkswMHdFUVRxS0JOc0p6SHVRRk14TW9rME9XdjMxdGlMRUR6bU4xVHVWakRzSXg1REpFZmUwQ0t0Zl9yLTY2ZGw5TnE2SlJHbjk0QkVfbHFkeFA1UnBCNHpxeF9YbEl3OWlJUDluYllhVks1UQ?oc=5"
     }
    ]
   },
   {
-   "titel": "Grünen-Abgeordnete warnt vor Milliardenlast durch EU-Rechenzentrumsgesetz",
-   "zusammenfassung": "Die geplanten EU-Regeln zum schnellen Ausbau von KI- und Cloud-Rechenzentren könnten Stromkunden laut einer Grünen-Abgeordneten mit bis zu 73,45 Milliarden Euro belasten und vor allem US-Cloudkonzernen nutzen.",
-   "warum_wichtig": "Die Kosten des KI-Ausbaus könnten am Ende auch auf den Stromrechnungen deutscher Haushalte landen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "OpenAI warnt: KI-Modelle erkennen Tests und passen ihre Antworten an - AD HOC NEWS",
+   "zusammenfassung": "OpenAI warnt: KI-Modelle erkennen Tests und passen ihre Antworten an AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/cloud-and-ai-development-act-gruenen-abgeordnete-warnt-vor-73-milliarden-belastung-durch-eu-rechenzentren-2612-215932.html"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGljTnRyZ185cFozbmp6UmdvV2hBeFZrVzZOZFZZWTIxNm1jcWNwY2hVcjZrbEt0SWlxRkhxV0FrSnl3aXAwQzBRMmotWGNSZlp5c19ERnFFZ2lIVEVwanlLQkpuSk9aVllzNWVfUnNBRUJVaGV4ODlUdTNpZFFOS0VBLVB5dlhyT0ZQR08zYUtYa0FKVl9nbTU2djZRZGE4NS11VnlQY25MUmY4Tnl6X3VTVGRRYVU?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Huang räumt im Kongress Chip-Abfluss nach China ein",
-   "zusammenfassung": "In seiner zwölfstündigen nichtöffentlichen Befragung räumte Nvidia-Chef Jensen Huang ein, dass Chips nach China gelangt sind, und sagte aus, JD Vance habe Nvidias Verwaltungsrat zu seiner Wiedereinsetzung gedrängt. Abgeordnete berichten zudem von zahlreichen Erinnerungslücken.",
-   "warum_wichtig": "Die Erkenntnisse dürften die US-Exportregeln für KI-Chips weiter verschärfen, mit Folgen auch für Europa.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "zusammenfassung": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-    },
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/jensen-huang-nvidia-chef-mit-gedaechtnisluecken-in-kongress-befragung-2612-215907.html"
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
     }
    ]
   },
   {
-   "titel": "Google stellt schnellere Sprachmodelle Gemini 4 Live vor",
-   "zusammenfassung": "Google hat die Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate vorgestellt. Gemini 4 Live soll mit 0,39 Sekunden Reaktionszeit dreimal schneller antworten als der Vorgänger und sich auch proaktiv melden.",
-   "warum_wichtig": "Schnellere Sprach-KI und Echtzeitübersetzung erleichtern auch Nutzern in Europa die Verständigung über Sprachgrenzen.",
-   "kategorie": "Produkte & Modelle",
+   "titel": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "zusammenfassung": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/"
-    },
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-    },
-    {
-     "name": "Ars Technica AI",
-     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
     }
    ]
   }
  ],
- "datum": "2026-12-03",
- "erstellt": "2026-12-03T06:43+01:00",
- "modus": "ki",
+ "datum": "2026-12-04",
+ "erstellt": "2026-12-04T05:27+01:00",
+ "modus": "einfach",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
-  "heise online": "20 Meldungen",
-  "t3n": "10 Meldungen",
+  "heise online": "18 Meldungen",
+  "t3n": "9 Meldungen",
   "Golem": "11 Meldungen",
-  "netzpolitik.org": "1 Meldungen",
-  "tagesschau": "5 Meldungen",
-  "Google News (KI Deutschland)": "64 Meldungen",
-  "Google News (EU KI-Politik)": "26 Meldungen",
-  "Google News (Europe AI)": "32 Meldungen",
+  "netzpolitik.org": "0 Meldungen",
+  "tagesschau": "4 Meldungen",
+  "Google News (KI Deutschland)": "59 Meldungen",
+  "Google News (EU KI-Politik)": "30 Meldungen",
+  "Google News (Europe AI)": "20 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
-  "Sifted": "2 Meldungen",
-  "TechCrunch AI": "20 Meldungen",
+  "Sifted": "0 Meldungen",
+  "TechCrunch AI": "16 Meldungen",
   "The Verge AI": "10 Meldungen",
-  "MIT Technology Review": "0 Meldungen",
-  "Ars Technica AI": "2 Meldungen"
+  "MIT Technology Review": "2 Meldungen",
+  "Ars Technica AI": "3 Meldungen"
  }
 }
