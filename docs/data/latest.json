@@ -1,190 +1,150 @@
 {
- "lage": "Guten Morgen! Der deutsche Plan für eine KI-Gigafabrik gerät ins Wanken, und in Bayern darf KI künftig Verwaltungsentscheidungen treffen. Weltweit drängen Tech-Konzerne und Behörden auf neue Verschlüsselung, während Nvidia-Chef Huang vor dem US-Senat Chip-Schmuggel einräumt.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Vodafone und Ionos steigen aus deutschem KI-Gigafabrik-Plan aus",
-   "zusammenfassung": "Kurz vor Ablauf der Bewerbungsfrist für die europäischen KI-Rechenzentren verliert der Baukonzern Hochtief seine zentralen Partner Vodafone und Ionos. Damit droht der deutsche Gigafactory-Plan zu platzen.",
-   "warum_wichtig": "Ohne starke Bewerbung könnte Deutschland bei den großen europäischen KI-Rechenzentren leer ausgehen.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
+   "zusammenfassung": "Die Protokolle der nicht-öffentlichen Befragungen von Huang im US-Kongress sind mehr als 250 Seiten lang. Es offenbarten sich einige Erinnerungslücken beim Nvidia-Chef.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
-    {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/europaeische-ki-souveraenitaet-vodafone-und-ionos-lassen-deutschen-gigafactory-plan-platzen-2612-215985.html"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOUN3am5aUXdtb2pwOEF5c3RqcG91Q0gwb0p0LUF5OFFkdlFVX0JHODl4THZKZVZsM1dwMHpRcXpORUJYdWJOd1lfSFFkMGZNdkxZNkE3bmpJd2h1MEVKVzR5RkNVaF8xRlp1RE16Ml9JZndmcDBvRkswb3hSeVJEWDVqbDlGNkpDaHhTSm9xT01mdm4zcFdmLURZQTRMRVRlRFlZRA?oc=5"
-    },
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcEV1LVJINnB4SnloVTNFS1l1MEw5c0p5b1d6Z2tfakN0SWNNOUNBZ2tHTHhEZjdTSnlleUlSUnpKaHFIMThXeFpPbUNEWmdyd1VrLWF0TkZGOGFGMzBLNm9XbVdmMUdMNzFIdV9tZU1zbmk5bjJOWlZ0MkdwZEZKT2RTUUFpcTNvZEJJZ2UtODdqQ1dQU21xNEhNdFUzeE81bU9GM21vOGhkLVVFSEgzazZ1OXA?oc=5"
-    },
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNY1BLTDd0WWg1eHYxUzl4M3hGOXR1WWhlNWltR0tYdWxqR1UwaDZ1UDBVUDVDNWlhSHVrU2pfUUJLR1lha3hSTzZRYjNEdmJ6OVlpdElBaHZWemQ3aEFUekdWcE1faXBWVXlJM0t1V0lfTzBMV0NJZnkzNzQ?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Bayern erlaubt KI Entscheidungen in der Verwaltung",
-   "zusammenfassung": "Der bayerische Landtag hat ein Gesetz verabschiedet, nach dem KI künftig auch Verwaltungsentscheidungen treffen darf, bei denen es keine eindeutige Antwort gibt. Das reicht von Kindeswohlgefährdung bis zu Gefahrenlagen.",
-   "warum_wichtig": "Bayern geht damit beim KI-Einsatz in Behörden weiter als andere Länder, was Fragen nach Kontrolle und Rechtsschutz aufwirft.",
-   "kategorie": "Politik & Regulierung",
-   "quellen": [
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "titel": "BSI drängt auf schnellen Umstieg auf quantensichere Verschlüsselung",
-   "zusammenfassung": "Nach einer gemeinsamen Warnung von US-Behörden und Tech-Konzernen drängt auch das BSI zum raschen Umstieg auf quantensichere Verschlüsselung. Hintergrund sind KI-Fortschritte bei kryptografischer Mathematik.",
-   "warum_wichtig": "Unternehmen und Behörden in Deutschland sollten ihre Verschlüsselung jetzt auf den Prüfstand stellen.",
-   "kategorie": "Sicherheit",
-   "quellen": [
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/post-ki-standards-dringend-noetig-warum-nsa-bsi-und-big-tech-ploetzlich-bei-der-verschluesselung-tempo-machen/"
-    }
-   ]
-  },
-  {
-   "titel": "Greenpeace stellt KI-Rechenzentren in Deutschland schlechtes Zeugnis aus",
-   "zusammenfassung": "Greenpeace hat 33 Projekte für KI-Rechenzentren in Deutschland nach ökologischen und sozialen Kriterien bewertet und 22 davon als „mangelhaft“ oder „untragbar“ eingestuft. Branchenverbände widersprechen, fordern aber ebenfalls mehr Transparenz.",
-   "warum_wichtig": "Die Debatte über Umweltfolgen dürfte den Bau neuer Rechenzentren in Deutschland weiter erschweren.",
-   "kategorie": "Gesellschaft",
-   "quellen": [
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
     {
      "name": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"
     }
    ]
   },
   {
-   "titel": "Fernsehsender wollen realistisches KI-Material besser kennzeichnen",
-   "zusammenfassung": "ARD, ZDF und die Privatsender haben gemeinsame Leitlinien vorgestellt, um realistisches KI-Material künftig klar zu kennzeichnen. Verwechslungen mit der Realität sollen so ausgeschlossen werden.",
-   "warum_wichtig": "Zuschauerinnen und Zuschauer in Deutschland sollen KI-Bilder im Fernsehen künftig sicher erkennen können.",
-   "kategorie": "Gesellschaft",
+   "titel": "Ein Deutschland, das möglich gewesen wäre - WELT",
+   "zusammenfassung": "Ein Deutschland, das möglich gewesen wäre WELT",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/neue-richtlinien-fernsehsender-wollen-zu-realistisches-ki-material-kuenftig-besser-kennzeichnen-2612-215989.html"
-    },
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVV4R1V4SWs5ai03NGx3MTZvUlZ5REhqcG5FUUQwb2ktTEExVVNPaXdpQjk4dWhoZzdvRm1yX0xlSjJKNk0zb1VMRU5raU1wRHk0RXQydlphTng5RnhmM1ZrLUNpY19ldFEzdl9kd3JfZ2ZxQUNLWEFLbFFMRThWaVI1TDNqZS1zR1JnQ2JZOTVSWExmWlFTelBXZ2J3SnkwVVB1bXNjVzU1Vy1Qc2c?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Deutschland fordert eine verbesserte Verschlüsselung zum Schutz vor KI. - Vietnam.vn",
+   "zusammenfassung": "Deutschland fordert eine verbesserte Verschlüsselung zum Schutz vor KI. Vietnam.vn",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPclFqUUpsdVFGd01ENnBzTzVYenRoX2p6NWxudHQzWWpZR0FtYmlkbmJLYmk5S1RlT2dCbG1lLXlfT2dlZnR6bk9GZ3Y4X2dQNVNYYVpjcE1NRzhaYkRma2tESzRvVFdSRWJkVzR2Yi1JY3c4U01kLWI0WFJpVU9VeVZxVUg1d25Idjg4ZGxvci1INWROaFJyVXlhTlVmYi1zWjgtNkNPMDgyNmc5T3owNGdPaFoxS3NEcl96Z2ZZVDI5ZllocW94NFJ3?oc=5"
-    },
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XZC1ieHJjdnI5YmZvd01uUzZTU2xLeFNrMmhpcHhtUjdMREhMU0FfUkZQeEpoZzFpaERNdklRZlo3RWNGMHVIQ0xzQ21USzczYTA0MDhFZElYbkF3aXhWQS1mS0xLZmFjZENQaFI4aUhlQ29J?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "US-Aktienmärkte schließen wegen Bedenken im Zusammenhang mit KI niedriger - MarketScreener Deutschland",
+   "zusammenfassung": "US-Aktienmärkte schließen wegen Bedenken im Zusammenhang mit KI niedriger MarketScreener Deutschland",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY1lsTVViT05uQi1NZU9HMVJNOEIyNldnRTV5aDktVTg2b1pkcGNrQmVpaXJ4ZmxrM2MyX2xNNjZvM3VPTG90eWxmVU9ueVEtM1Zrcm9IYlJka1liRUg1VlVsb1lOS1hhSXFQaV90WDBTNTVBQlA3cVBGRU52aUdQcTl3dzFNcGZJT1BMRXl2TjJGVkVQOUhHeEZKMUhEYkxKNG1sX2dTUDlXaHVFZ1B1cmFxa0tCcG96VWRuZnl3NHlnb1JjTjcxbllhZnJTY0tR?oc=5"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNWVlOTVoOTNBV0g1S040UEhTeHQyTWV5anRUMEJRbGdETWpvbnlNUlk3T3NleDFfbjhmcWdTM3J3XzRzNWY3Wk5EYVdpSU1mSllycURHcHE2TTdPWnZZbTBZWEg1NTFxWTc4eW12dkFPS1ptQ2pFRWVHQWtoTDZKYk9hT2dneDk2QUNzRUdSZXBvamtyaWFRcHVOYmg4MEx1emMyWkVRanBMNEVtaTJ6bDBRUWFtYnFyNXR6N3NUZXk1TUN5aEV3S05uR3JXRnlJYUV6N253Smo?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "360.000 Akademiker ohne Job: Debatte über KI-Folgen - Dosya Haber",
+   "zusammenfassung": "360.000 Akademiker ohne Job: Debatte über KI-Folgen Dosya Haber",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSk4xRmhyWUNyZTd5cHI2NWw0N2cwejlpT1JSTEZVdkRBWU1UclJwMjVDVUFiMkdlTXFhRDJkcGc0cmNpUzF6WWwwYk9aNUN3NzRFbEprX0d5VEtNUmREMU9NWE5FNlluTEVBV2JDUFNmbmZneHFmOUQxLTVlU29hWEtZMENVZ2RWTUhteDVpY1pnQW1BTEJmYWln?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "Mistral stellt Physik-KI „Crashtral“ für schnellere Crashtests vor",
-   "zusammenfassung": "Mistral AI hat mit „Crashtral“ ein Modell vorgestellt, das Verformungen bei Frontalaufprallen in Sekunden statt Stunden berechnet. Es wurde auf über 40.000 Simulationen trainiert.",
-   "warum_wichtig": "Die Fahrzeugentwicklung, auch in der deutschen Autoindustrie, könnte damit deutlich schneller werden.",
-   "kategorie": "Produkte & Modelle",
+   "titel": "Anthropic gegen Loss-Grenzwert: Warum KI-Fähigkeiten mehr Tests brauchen - AD HOC NEWS",
+   "zusammenfassung": "Anthropic gegen Loss-Grenzwert: Warum KI-Fähigkeiten mehr Tests brauchen AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/mistral-stellt-physik-ki-crashtral-fuer-schnellere-crashtests-vor/"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzRHUUlxYzRheHhBTVk2M2tGN0dUWTM1aTlnVUVpZm9ZZEVsalppdGo1alhRVndnRHZwYlBxaERzT3Z3V3FsMFgxN1ZXYjBnbjlXbnBZVTVOdnVFemVRNXpSTU5iRzNiLUJnUFVidUN5OVJfbGo4akMwQ1NvTXIyMXdmc1YtMmcydDNQMUpGanJCN3R0WmdUeG5CUU51YWdZUS1vOWZYMldUNlZLUklkUk82eURLVnlPRTVnbk53?oc=5"
     }
    ]
   },
   {
-   "titel": "EU-Kommission legt Vorlage für Grundrechte-Folgenabschätzung vor",
-   "zusammenfassung": "Die EU-Kommission hat den Entwurf einer Vorlage für die Grundrechte-Folgenabschätzung nach dem AI Act veröffentlicht.",
-   "warum_wichtig": "Betreiber von Hochrisiko-KI in Europa erhalten damit eine konkrete Vorlage für ihre Pflichten.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Gewaltschutz beginnt im Internet - Wiener Zeitung",
+   "zusammenfassung": "Gewaltschutz beginnt im Internet Wiener Zeitung",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNczE2V1RKcktLcUpLV2FFSlIzdXp4STdkWGNJN0g4SWhKd2ltNER6aHhpTUc1TzZSVWpZcTAtZnZ1STFTRjg3OVYzSHFYT2gzR2hPTFJmY2pPVjM0WEVSS3hpM2tQMFdSeWNTck9veHFEM0RYc0xrZERKUENjVXlJdF9PSmEyT0RRMEVGLURMNzE5b1hGbmNBRXN5WEVFSXEycTliQUpTU3FaY01uYmpZeGxSZzFBN2w0Um9FcHFwMURTeERkdFowdXBlZzRHM3VVdXN1T0V2eFlLNUpIU3M1UnhJS0MyRnFvXzdiemJpRFptZTAtdFE?oc=5"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1QV9MUkFxRl9pNTgwcWtvalBwMGdrdWMzNjdWdldMeXdfZ3B6bF82TFBhcjJtLWNEZ0VpZURaYWFya1ExV1B4Q2dJYWlnclp1azQ0eG9lOWFCa2l4Qy1POXJ0MGNsdE9QaFYxYjVpY1Q?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Verordnung: Bußgelder für OpenAI und Anthropic bis zu 3 Prozent möglich - AD HOC NEWS",
+   "zusammenfassung": "KI-Verordnung: Bußgelder für OpenAI und Anthropic bis zu 3 Prozent möglich AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa3JacDVVdkZ4N0VkTjJvVzFDM3BTMHJXWHdYTkNtZ1dmc0ZVUmZ3aVIzbXJhS2hXaWw1WkFiZlk5cWp0Tm1OWUdTU05hcUpIWkNpOFFETVJTLTZHZU1WbGVyS1RKcjhvZjVnX1poc2w5cElOOUU3WXZFQklzeGplbHRtM01vdTc0R0lRZEt5dE1BYzNqWUlObm9maktQMjhmZEtzTWFYUGcxRkdCS3JKTkp4MTRldU9Uakd3MnBMNEQ?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Huang räumt vor US-Senat Chip-Schmuggel nach China ein",
-   "zusammenfassung": "Nvidia-Chef Jensen Huang hat vor dem US-Senat erstmals öffentlich eingeräumt, dass Nvidia-Chips illegal nach China gelangten, und verwies auf „Lecks“ in der Lieferkette. Senatorin Elizabeth Warren wirft ihm vor, den Kongress belogen zu haben, und will eine strafrechtliche Prüfung anregen.",
-   "warum_wichtig": "Der Skandal dürfte zu strengeren Exportregeln führen, die auch die Chipversorgung in Europa beeinflussen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "zusammenfassung": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html"
-    },
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
-    },
-    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
-    },
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
     }
    ]
   },
   {
-   "titel": "Tech-Konzerne fordern schnellen Umstieg auf neue Verschlüsselung, Bitcoin fällt",
-   "zusammenfassung": "Amazon, Anthropic, Apple, Google, OpenAI, Microsoft und weitere Konzerne unterstützen eine Leitlinie von US-Behörden, rasch auf quantensichere Verschlüsselung umzusteigen. Eine akute Gefahr sehen die Behörden nicht, der Bitcoin fiel dennoch auf ein Zwei-Jahres-Tief.",
-   "warum_wichtig": "Die Umstellung betrifft weltweit Banken, Behörden und Unternehmen, auch in Europa.",
-   "kategorie": "Sicherheit",
+   "titel": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "zusammenfassung": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
-    },
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html"
-    },
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/nsa-cisa-und-oncd-warnen-vor-ki-risiken-fuer-aktuelle-verschluesselungssysteme/"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     }
    ]
   }
  ],
- "datum": "2026-12-04",
- "erstellt": "2026-12-04T06:42+01:00",
- "modus": "ki",
+ "datum": "2026-12-05",
+ "erstellt": "2026-12-05T06:42+01:00",
+ "modus": "einfach",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
-  "heise online": "18 Meldungen",
-  "t3n": "9 Meldungen",
-  "Golem": "11 Meldungen",
-  "netzpolitik.org": "0 Meldungen",
-  "tagesschau": "4 Meldungen",
-  "Google News (KI Deutschland)": "59 Meldungen",
-  "Google News (EU KI-Politik)": "30 Meldungen",
-  "Google News (Europe AI)": "20 Meldungen",
+  "heise online": "16 Meldungen",
+  "t3n": "10 Meldungen",
+  "Golem": "8 Meldungen",
+  "netzpolitik.org": "1 Meldungen",
+  "tagesschau": "5 Meldungen",
+  "Google News (KI Deutschland)": "49 Meldungen",
+  "Google News (EU KI-Politik)": "32 Meldungen",
+  "Google News (Europe AI)": "36 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
-  "Sifted": "0 Meldungen",
-  "TechCrunch AI": "16 Meldungen",
-  "The Verge AI": "10 Meldungen",
-  "MIT Technology Review": "2 Meldungen",
-  "Ars Technica AI": "3 Meldungen"
+  "Sifted": "2 Meldungen",
+  "TechCrunch AI": "11 Meldungen",
+  "The Verge AI": "8 Meldungen",
+  "MIT Technology Review": "0 Meldungen",
+  "Ars Technica AI": "4 Meldungen"
  }
 }
