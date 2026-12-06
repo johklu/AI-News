@@ -1,0 +1,150 @@
+{
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "deutschland": [
+  {
+   "titel": "Schrumpfende Teams am Bohrturm: Warum selbst körperliche Schwerstarbeit nicht mehr vor KI sicher ist",
+   "zusammenfassung": "Debatten über künstliche Intelligenz drehen sich vor allem um Bürojobs, Texte und Softwareentwicklung. Körperliche Schwerstarbeit im Freien gilt gemeinhin als geschützt vor Algorithmen. Jetzt hat die Software auch raue Industrieanlagen erreicht.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/schrumpfende-teams-bohrturm-1775916"
+    }
+   ]
+  },
+  {
+   "titel": "Wie China den Bau von Rechenzentren vorantreibt",
+   "zusammenfassung": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html"
+    }
+   ]
+  },
+  {
+   "titel": "Kopfhörer Tacit: KI soll stummes Diktieren ermöglichen - Dosya Haber",
+   "zusammenfassung": "Kopfhörer Tacit: KI soll stummes Diktieren ermöglichen Dosya Haber",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblZnZlhPRVJVaGJFdWxWeXo1Z2pZQzhXY1drQ3BqWi1FU3F0RGpCa0dTeHlmbDhpX21LYmJ4dWxJNmpCc1JqRURXeTN3Sml5Y3I3RldMd1JHQnNNejBWT0stUDdiZDNsdXI2QnRBS3JXcGEyMnNiVnBLQzNIcFZPOTctYnVsYWFaNFYwOVB4YVNNNlRMRTdMTXNWeko1Q0E?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Kryptografie: Anthropic und OpenAI finden Lücken in Verschlüsselung",
+   "zusammenfassung": "Anthropic und OpenAI haben bei Tests mit neuen KI-Modellen Schwachstellen in verbreiteter Kryptografie gefunden. ( Verschlüsselung , KI )",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html"
+    }
+   ]
+  },
+  {
+   "titel": "OpenAI und Anthropic bestätigen offiziell ihre Rolle bei KI-Kryptografie-Funden",
+   "zusammenfassung": "OpenAI und Anthropic bestätigen in einer gemeinsamen Erklärung erstmals offiziell, dass ihre unveröffentlichten Modelle Schwachstellen in Teilen der Internet-Verschlüsselung fanden. Beide wollen eigene Systeme bis Mitte 2027 auf NIST-Post-Quanten-Standards umstellen. Welche Algorithmen betroffen sind, bleibt weiter geheim. Der Artikel OpenAI und Anthropic bestätigen offiziell ihre Rolle bei KI-Kryptografie-Funden erschien zuerst auf The Decoder .",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/openai-und-anthropic-bestaetigen-offiziell-ihre-rolle-bei-ki-kryptografie-funden/"
+    }
+   ]
+  }
+ ],
+ "eu": [
+  {
+   "titel": "Juice-1: MagicPaths Designmodell erreicht 92 % im Slop-Off-Test - BornCity",
+   "zusammenfassung": "Juice-1: MagicPaths Designmodell erreicht 92 % im Slop-Off-Test BornCity",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN3ZhYnRvaC1HUHMxX2dvczJMc0gybWhtMHJIOEFBWGdoazVBcXVweEhSOG9GdE5pRkFhU21HRmVFcUtJZUp6RjFBTFMwZEdwcHIxRXd0Z1p1WVhNUFlzVGdQZkJITUdRU1BoZjh6RE8tNUpDRG94UzFNTmpOTHlwakpCQTRqNUd0RkhHUzA5QVE?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say - Digg",
+   "zusammenfassung": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say Digg",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Nvidia TFU: Neue Kennzahl misst Tensor-Auslastung in GPU-Flotten - BornCity",
+   "zusammenfassung": "Nvidia TFU: Neue Kennzahl misst Tensor-Auslastung in GPU-Flotten BornCity",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVjJCZHdQdzZYT19MTXFmZjNKNzF2enBYSkFlNDhxYkVhRWF3d3JmNksxWENkMXZJMFBPTEhOQ0FwTE9TRnFhMXhMS0c4bVZPbUEtcXlHX3cxRWNRR3Z6aW5QcTM2bDJpQzFzdHFxZmZXNGlZRnVtUmpVWTBwRFlfZ0RuWlBlTEZCNjk1NWJUNi1HNVZM?oc=5"
+    }
+   ]
+  }
+ ],
+ "welt": [
+  {
+   "titel": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "zusammenfassung": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+    }
+   ]
+  },
+  {
+   "titel": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "zusammenfassung": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+   ]
+  }
+ ],
+ "datum": "2026-12-06",
+ "erstellt": "2026-12-06T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 91,
+ "feeds": {
+  "The Decoder": "10 Meldungen",
+  "heise online": "4 Meldungen",
+  "t3n": "10 Meldungen",
+  "Golem": "3 Meldungen",
+  "netzpolitik.org": "0 Meldungen",
+  "tagesschau": "3 Meldungen",
+  "Google News (KI Deutschland)": "19 Meldungen",
+  "Google News (EU KI-Politik)": "28 Meldungen",
+  "Google News (Europe AI)": "32 Meldungen",
+  "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
+  "Sifted": "0 Meldungen",
+  "TechCrunch AI": "8 Meldungen",
+  "The Verge AI": "7 Meldungen",
+  "MIT Technology Review": "0 Meldungen",
+  "Ars Technica AI": "2 Meldungen"
+ }
+}
