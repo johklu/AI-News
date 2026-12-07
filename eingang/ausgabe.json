@@ -1,0 +1,38 @@
+{
+  "stand": "2026-12-07T05:42:02+00:00",
+  "lage": "Guten Morgen und einen guten Start in die Woche! Die Grünen wollen auf ihrem Parteitag die KI-Debatte anführen, und die Chefin des britischen Geheimdienstes MI6 warnt vor katastrophalen Risiken durch KI. Außerdem melden OpenAI und Anthropic Erfolge bei großen Mathematik-Problemen.",
+  "deutschland": [
+    {"titel": "Grüne wollen beim Parteitag die KI-Debatte anführen",
+     "zusammenfassung": "Auf ihrem Bundesparteitag in Berlin wollen die Grünen die KI-Debatte anführen und sehen den Staat dabei als Großkunden. Bei Wachstum und KI wolle die Partei nicht auf der Bremse stehen.",
+     "warum_wichtig": "Die Position der Grünen beeinflusst, wie Bund und Länder künftig KI einkaufen und fördern.",
+     "kategorie": "Politik & Regulierung", "quellen": [41, 33]},
+    {"titel": "Konzerne entwickeln eigene KI, kleine Firmen drohen zurückzufallen",
+     "zusammenfassung": "Deutschlands Konzerne entwickeln eigene KI-Lösungen. Laut einem Bericht könnten kleine Firmen dabei den Anschluss verlieren.",
+     "warum_wichtig": "Für den Mittelstand wächst der Druck, eigene Wege zur KI-Nutzung zu finden.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [37]},
+    {"titel": "WEF-Studie: KI schafft Stellen, aber Weiterbildung fehlt",
+     "zusammenfassung": "Laut einer Studie des Weltwirtschaftsforums wälzt KI den Arbeitsmarkt um und schafft unterm Strich 89 Millionen Stellen mehr. Jedem siebten Beschäftigten fehlt demnach aber die nötige Weiterbildung.",
+     "warum_wichtig": "Auch in Deutschland entscheidet Weiterbildung darüber, wer vom KI-Wandel profitiert.",
+     "kategorie": "Gesellschaft", "quellen": [52]}
+  ],
+  "eu": [
+    {"titel": "MI6-Chefin warnt vor katastrophalen Risiken durch KI",
+     "zusammenfassung": "Blaise Metreweli, Leiterin des britischen Auslandsgeheimdienstes MI6, warnt vor potenziell katastrophalen Risiken durch KI und fordert Grenzen für die Entwicklung. Zudem warnt sie vor kognitiver Kriegsführung und Desinformation aus Russland.",
+     "warum_wichtig": "Die Warnung zeigt, wie stark KI inzwischen als Sicherheitsfrage für ganz Europa gilt.",
+     "kategorie": "Sicherheit", "quellen": [18, 47, 16]},
+    {"titel": "Le Pen fordert KI-Kennzeichnung, die die EU schon hat",
+     "zusammenfassung": "Die französische Politikerin Marine Le Pen fordert Regeln zur Kennzeichnung von KI-Inhalten. Laut France 24 gibt es solche Regeln in der EU bereits.",
+     "warum_wichtig": "Die Debatte zeigt, dass die Kennzeichnungspflichten des AI Act vielen noch kaum bekannt sind.",
+     "kategorie": "Politik & Regulierung", "quellen": [32, 21]}
+  ],
+  "welt": [
+    {"titel": "KI-Modelle knacken große Mathematik-Probleme",
+     "zusammenfassung": "Ein KI-Modell von OpenAI soll die verallgemeinerte Poincaré-Vermutung widerlegt haben; ein Beweisansatz wurde in der formalen Sprache Lean bestätigt. Das Clay Mathematics Institute nennt zudem den formal verifizierten Riemann-Beweis von Anthropic-Forscher Levent Alpöge historisch, verweigert aber vorerst den Millionenpreis.",
+     "warum_wichtig": "KI wird zum Werkzeug für Spitzenforschung, auch an europäischen Universitäten.",
+     "kategorie": "Forschung", "quellen": [59, 42]},
+    {"titel": "US-Justizminister verteidigt Nvidia",
+     "zusammenfassung": "US-Justizminister Todd Blanche sieht keine Straftaten bei Nvidia und verteidigte den Konzern in mehreren Sonntags-Talkshows. Nvidia steht nach der Anhörung von Chef Jensen Huang und seinem verschobenen Quartalsbericht weiter unter Druck.",
+     "warum_wichtig": "Die Affäre um den wichtigsten KI-Chiphersteller bleibt ein Risiko für Märkte und Lieferketten, auch in Europa.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [12, 0, 13]}
+  ]
+}
