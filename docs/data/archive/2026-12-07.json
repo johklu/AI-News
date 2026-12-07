@@ -1,134 +1,126 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und einen guten Start in die Woche! Die Grünen wollen auf ihrem Parteitag die KI-Debatte anführen, und die Chefin des britischen Geheimdienstes MI6 warnt vor katastrophalen Risiken durch KI. Außerdem melden OpenAI und Anthropic Erfolge bei großen Mathematik-Problemen.",
  "deutschland": [
   {
-   "titel": "Montag: Nvidias vergessene & verschobene Meldepflichten von CEO & Finanzbericht",
-   "zusammenfassung": "Sicherheitsfreigabe von Jensen Huang + Meldeaufschub wegen Manager-Affäre + Cyberattacke auf US-Haftanstalten + Datenhunger von Smart-TVs + 50. Emacs-Jubiläum",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Grüne wollen beim Parteitag die KI-Debatte anführen",
+   "zusammenfassung": "Auf ihrem Bundesparteitag in Berlin wollen die Grünen die KI-Debatte anführen und sehen den Staat dabei als Großkunden. Bei Wachstum und KI wolle die Partei nicht auf der Bremse stehen.",
+   "warum_wichtig": "Die Position der Grünen beeinflusst, wie Bund und Länder künftig KI einkaufen und fördern.",
+   "kategorie": "Politik & Regulierung",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmpOMmtVTjN5eUpQbEJOWjI5S3VXaEI2Z3dYdldMb09zc0VfNEZWbkJFUTZJbmk1R09LRThOUVRPeXRSQlB4Q2pLUWRUZk9HVTJSblNWSUNmcHMwcHBoU1dLNk1vcDk1MTY1SnYtV2pOdER1MFpxMUlNRW1Fb1RQWVZFdTJVWmtHdHFGTndsQVJnWm1FX2c?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcThaOTU1N3FjVnl2Z1NyVGxWc2JzTGZNeDN3Q3E4SDBNbnRyRWhSOEZ3V0YxaVJXbnNVSzdiaXBQVkFWTWZFOTdoNUhJNHpuYlY0OWw0STdTYVBrUnY5UDZUeF8yLTg3U0k3ZXczZ0R6cElEWnBWb3ZMYzBLTWJrUEtITUlQNzBhUmtvcU9seUh2ekVRQl93dVVkX1l5WDRKdGhUMUZOeG1pZ3l2X01oTzBLc0xqbkZDaGV3YzlWMV9XcUsyRU1zRWk4bw?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Konzerne entwickeln eigene KI, kleine Firmen drohen zurückzufallen",
+   "zusammenfassung": "Deutschlands Konzerne entwickeln eigene KI-Lösungen. Laut einem Bericht könnten kleine Firmen dabei den Anschluss verlieren.",
+   "warum_wichtig": "Für den Mittelstand wächst der Druck, eigene Wege zur KI-Nutzung zu finden.",
+   "kategorie": "Wirtschaft & Startups",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeUNKdXF2RFFESGs1U2xnR05NTjBpWmRURXZvVkQxczdQczMydGRLLUQzTlJaRnNhM1J1amdjWmVLYzJvT3hZT2NIaEFZOUlvMzJqWG5uRUc3d3JiSTQtcGk1NTN6NmFuQXNvV25JUWdhX0VmdkFGcC1GNHhnYUxpalRwV2NTMGs3Y012ak0wWUxUM3ljRmdDX0ZPbTRBVWE2Q21SYlViVWtneXQ0RjF3M1F6TUdkQ3VCcmIxdFhLcUZ0Zy16LW9sZlhmVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "WEF-Studie: KI schafft Stellen, aber Weiterbildung fehlt",
+   "zusammenfassung": "Laut einer Studie des Weltwirtschaftsforums wälzt KI den Arbeitsmarkt um und schafft unterm Strich 89 Millionen Stellen mehr. Jedem siebten Beschäftigten fehlt demnach aber die nötige Weiterbildung.",
+   "warum_wichtig": "Auch in Deutschland entscheidet Weiterbildung darüber, wer vom KI-Wandel profitiert.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "heise online",
-     "url": "https://www.heise.de/news/Montag-Nvidias-vergessene-verschobene-Meldepflichten-von-CEO-Finanzbericht-11551082.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "titel": "EU-Kommission untersucht Anthropic und OpenAI wegen Sicherheitsverstößen bei KI - MarketScreener Deutschland",
-   "zusammenfassung": "EU-Kommission untersucht Anthropic und OpenAI wegen Sicherheitsverstößen bei KI MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdXVGdfRUZlU2dSWUN0Q2J5Wl8zaERETk1ZYmpnVXFRcDFVb1pZZFJKcTdJWGJWeVpFaktMM3dyaHZZejN6UVB4clcwT0NNX0w5MWVUeEF2QkZ0eHE5V295YlJPWXBwOTE4N3o2LTZJbUJfOVQ0bklBUjFBaXppV21raUFxWk5tNGM1OTV6UEVuREZCUGlQeWszazM5a0JDd0V4Xzd3V0FJbFRFdGhHYlBIZWNZdVdzbGdWLS1QXy1nVGRzRmdPTkVhV05SYmF0Qk9vS3NOT09lUjVXRkpkdA?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "KI Chatbot kostenlos: 4 Dienste für E-Mail und Übersetzung - shattered.io",
-   "zusammenfassung": "KI Chatbot kostenlos: 4 Dienste für E-Mail und Übersetzung shattered.io",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0JJZGQzUXlfc2IzOTlqQmo4THBWVXRxTFZvTlo2NkZDTTd4ZG45a29LLWZYdU1PM2hWRjFaTm5FNjFrR2xWb3JWZkFMdWxqdVVVcjVJaUFvZmY3YUVoMnhQTGRwcEtiWmpNMTBxQk5sQ19NenRpTWhwS1ZEWkVpTjBQMGQtV1UyRFp6SjhJNVJCdDJobFpydE1vd2pqdw?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Viele sehen Rechnen oder selbst Denken durch KI in Gefahr - Zeitungsverlag Waiblingen",
-   "zusammenfassung": "Viele sehen Rechnen oder selbst Denken durch KI in Gefahr Zeitungsverlag Waiblingen",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVkNvbEVRTU1hc0E3S0hpQ3oyR0FZTmpTaFYwRHM3V1V1UEY0MG96dGo3LThVbjByN1hZSmtkS29rcWI5Nm9IaTBEb0NtdEZaaEZidE5ROEdJeHZROWxuZ2czb0xWcHVraXRXeHAxbWRTRUwyNGJuOXV4Y3pJc0JBc3J3WlNhVTVqUUZUVnpJalg1UGFPTUowQk41NWRCcGFLNU9TeTA5QjlDSVhTRjBYU0dyVUR4MVdGTkE?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "NSA plant strenge Auflagen für KI-Verschlüsselungsforschung - Dosya Haber",
-   "zusammenfassung": "NSA plant strenge Auflagen für KI-Verschlüsselungsforschung Dosya Haber",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnZ2QU1yenFDRXZvVlZackJROUZCTjNucExDay1XTUVNaURibF9UZEMwSmRIdkNiWGhYb1hQVFI5Rlh2OFJnMGU3YVp4Uy1BTElDUXA4UVdOTUVkYmJrMVlIWmFleHh0TDgtcG1rR1cyRVI4UkxsYlhUUUZfZUJNanNuWnF6dkFMaTZxUGw3bmdlQnZKZEtNTmRXOGhYLUhCbGl0TjF0Yw?oc=5"
+     "url": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "This Recent IPO Could Soar By 198%, According to Wall Street (Hint: It’s Not SpaceX or Anthropic) - Nasdaq",
-   "zusammenfassung": "This Recent IPO Could Soar By 198%, According to Wall Street (Hint: It’s Not SpaceX or Anthropic) Nasdaq",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "MI6-Chefin warnt vor katastrophalen Risiken durch KI",
+   "zusammenfassung": "Blaise Metreweli, Leiterin des britischen Auslandsgeheimdienstes MI6, warnt vor potenziell katastrophalen Risiken durch KI und fordert Grenzen für die Entwicklung. Zudem warnt sie vor kognitiver Kriegsführung und Desinformation aus Russland.",
+   "warum_wichtig": "Die Warnung zeigt, wie stark KI inzwischen als Sicherheitsfrage für ganz Europa gilt.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmJtd1JLMWRKX1pGajhSb0ZSSURBbmdVN1RFM2d6Y3dHb29jU3pYcFlSR0oxcXp3T09mbDJ6bTUwdzFkamNnZjh3eTlJRl91OGZCOEhyaGNzN0dkenR1cjJnVGtsRGowV3JCZ3hpenlreF9QU01vTTMwb1JmdDBMUktXYXJreWFDa2hiZjlSYWY3VHo3bVc1R3UtZGwzZW9uN1hqcWl3Q2NfUGp1a3hMV2J3?oc=5"
+     "name": "t3n",
+     "url": "https://t3n.de/news/sabotage-und-kognitive-kriegsfuehrung-mi6-chefin-warnt-vor-potenziell-katastrophalen-risiken-durch-ki-1777187"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/britischer-geheimdienst-mi6-chefin-warnt-vor-katastrophalen-risiken-durch-ki-2612-216057.html"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEI2SG5LZHE0Z2ZCUHgwOVEzT0dJVE8zam4zbXg1S3VieFZ4aDluYWdsMWlYUi1JRDNJcTdablRXc1JJd2Rhd0ZuNWJPcEhxY1FSUEVHNTdLSkxFWWZGdVZodDJtREZiT1d3V1lYVmxmbkZQOS1rVEk2OTloek9SdU9HanZXVTloa19waGFPSjY0TGx4TTFqaFF3?oc=5"
     }
    ]
   },
   {
-   "titel": "These 2 Stocks Dropped in 2026. Here’s Why They Could Bounce Back Next Year - Nasdaq",
-   "zusammenfassung": "These 2 Stocks Dropped in 2026. Here’s Why They Could Bounce Back Next Year Nasdaq",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Le Pen fordert KI-Kennzeichnung, die die EU schon hat",
+   "zusammenfassung": "Die französische Politikerin Marine Le Pen fordert Regeln zur Kennzeichnung von KI-Inhalten. Laut France 24 gibt es solche Regeln in der EU bereits.",
+   "warum_wichtig": "Die Debatte zeigt, dass die Kennzeichnungspflichten des AI Act vielen noch kaum bekannt sind.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRjhQZkxrVk1UVFJLRUlQdEpPVTZqLVRhWTZlbVZNRWNZWHBLdUJnLUhDNFpibWM0WHpfbEZlcmtHaE9uT0NMOXNWbGtyS1ozd0hZbDc2Z1hEZTQwTnhsbFN5Y2tpSU1mR3RhOUJ4U25EOUxMWVhfM0pBdzBZRjlKLTlld3gwMkgyN3FNcFpTOEZmTFcxUW5tNGJzaF9zZ0RzSzZmYQ?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - Nasdaq",
-   "zusammenfassung": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. Nasdaq",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV0FvR04zMUNyQWNRUUhWQmVSTmk1MXBVNnBjQk12OFNhTU1rSHAtZVQ5d3dnczNVWGFOdXllZEJ0NXNQMFNFZ1hwS29OOGgyUGJ1Yk5FdEdxdWtuYmQwenk1amZQdGJqaXpqS2JFUnJlZWd3eWJvRkhSSHVoUy1fVE9kZmtKRlNuaXJXaFRxTkhBLXVDZFhIX3FuUQ?oc=5"
+    },
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1ozWTRRaG5jZ1hRN2lHRU1CQXg2aVJqLVlIQjhuc083dkhMaWJNWXRncG84YUt4ZGJWYTVCNzRiYV96OFVRelVQUjJZRjIyd2pmazEyaE1xQmlPTTFQUnRmWTMxSVpwMG5VTDhld3Yzd2hFN2Q0cUpGSHdvdjRLbWw2cWRmb3h3ZWxqSFdnbVNxcEs4OVF2ekRsLS0wVGs3cDNyMlFWT21zQlAyNUE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04YkFWSVp5NWZ1amVQUkpyZmJiekk4MEd3NGIxXzJJcnVNZ0JwUkJmSjhuN0hQUjdCUF80cGN2NWFNX1FXdjJfbFRYdWstNGVvcWZSTUxiMm4zRmZPSGQ0MmRDVkhTVHZPaTRxcy1NbUlMWXVvcl9n?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "zusammenfassung": "Anything is recommending that its app-building customers migrate to rival Replit.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KI-Modelle knacken große Mathematik-Probleme",
+   "zusammenfassung": "Ein KI-Modell von OpenAI soll die verallgemeinerte Poincaré-Vermutung widerlegt haben; ein Beweisansatz wurde in der formalen Sprache Lean bestätigt. Das Clay Mathematics Institute nennt zudem den formal verifizierten Riemann-Beweis von Anthropic-Forscher Levent Alpöge historisch, verweigert aber vorerst den Millionenpreis.",
+   "warum_wichtig": "KI wird zum Werkzeug für Spitzenforschung, auch an europäischen Universitäten.",
+   "kategorie": "Forschung",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/der-ki-riemann-beweis-ist-ein-moment-enormer-historischer-signifikanz-aber-menschen-muessen-ihn-verstehen/"
     }
    ]
   },
   {
-   "titel": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-   "zusammenfassung": "This was probably inevitable.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "US-Justizminister verteidigt Nvidia",
+   "zusammenfassung": "US-Justizminister Todd Blanche sieht keine Straftaten bei Nvidia und verteidigte den Konzern in mehreren Sonntags-Talkshows. Nvidia steht nach der Anhörung von Chef Jensen Huang und seinem verschobenen Quartalsbericht weiter unter Druck.",
+   "warum_wichtig": "Die Affäre um den wichtigsten KI-Chiphersteller bleibt ein Risiko für Märkte und Lieferketten, auch in Europa.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Montag-Nvidias-vergessene-verschobene-Meldepflichten-von-CEO-Finanzbericht-11551082.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY0d6a3dkemFZRTFRbXVyeE1Kc0doQy1sNTJIcWNRYmN4Vld5am4yUFl6OGFWa1JNNUQ4S0EtdW1GM1VxeWRKRjh0VS0yLWxRRTBXWmE0a2pobGdCdWlZanBLYUt3V0QwelpzVHAzN3RGb1E3WW1qX2l2bUtscGxVMGZDS1lwTldhZDd6bERGc01hYU1HQkhKaHg0bF8tcFRwRUwtN2tfamU?oc=5"
     }
    ]
   }
  ],
  "datum": "2026-12-07",
  "erstellt": "2026-12-07T06:42+01:00",
- "modus": "einfach",
+ "modus": "ki",
  "anzahl_meldungen": 78,
  "feeds": {
   "The Decoder": "8 Meldungen",
