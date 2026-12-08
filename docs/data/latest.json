@@ -1,23 +1,51 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen! Metas KI-Agent Muse ist jetzt in Deutschland verfügbar und darf buchen, einkaufen und E-Mails verschicken. Außerdem bremst der Chipmangel die deutsche Elektroindustrie, und das europäische Projekt OpenEuroLLM legt sein erstes offenes Sprachmodell vor.",
  "deutschland": [
   {
-   "titel": "Dienstag: Fusion von SpaceX und Tesla vom Tisch, Datendiebstahl bei DoorDash",
-   "zusammenfassung": "Rückschlag für Elon Musk + DoorDash mit Datenleck + KI-Agent Muse startet in Deutschland + New York Times kauft Letterboxd + USA sperren Netzbetreiber RETN",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Metas KI-Agent Muse startet in Deutschland",
+   "zusammenfassung": "Metas persönlicher KI-Agent Muse ist ab sofort in Deutschland verfügbar und arbeitet Aufgaben selbstständig ab. Er kann Reisen buchen, Einkäufe erledigen und E-Mails verschicken; zum Start sind unter anderem Sixt und Media Markt Saturn angebunden.",
+   "warum_wichtig": "KI-Agenten, die im Namen der Nutzer handeln, werfen für Verbraucher in Deutschland neue Fragen zu Datenschutz und Haftung auf.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
      "name": "heise online",
-     "url": "https://www.heise.de/news/Dienstag-Fusion-von-SpaceX-und-Tesla-vom-Tisch-Datendiebstahl-bei-DoorDash-11552352.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdjVudFJiTUxUM0F2bkZTU1lnRW5MVHNBQ19JSjRFQy03QUdPNS1RVElOUVhiUXlKbkQwRFF4WVRwVjRpRG41SUtDVGx1WUVMd3NOT3kyRktKOWpIUFJETWx5RTJ5Q0tNYndPNlVZYmF6YXJpUWhsWDA0akVYYy1rNXNOZzQ2dVhDSHEyaXVDSUxzYlo3V0NqMEc3Sl9OSk1ST2lFU3U0ZURzVXY5bUo3UFh0VU44SW1TY05scW1HX01Lc0hjQ2g0Qm5LempwZmJjTGhTUC0yU29aUVEzdDExbF93?oc=5"
+    },
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/meta-muse-deutschland-ki-assistent-1777369"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbjFMUHlZWlVMdE1xdkYyWDVRY2FaeVVlUVdpT2MxYV8ySnRPVERIRjU0OElJVTRJTlRRdkhIZllNZ1lJaTBwVE1UWG1TRnFTY2VhZ2hlUFVRZlJuREVZd2t4bllsV1ZJdEFKVVBVbW9MMGEzVXQtNEQ2ZVlGdjVianhVeHdmOWJzT0MyVjdDdkJEbDZzOHF1a2VsNnNmTzlzc2diTHN0NzhoQkt0bjEwSVBB?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2FpUXRqYlh4cG9KUEZFWS1xcUZpXzZDcFVqTk51aUR6NXRGalJOdlFoQTJ2bndiM3RVcFhVYzlYOG1Ca3U1enZYRGRLREZFN29QOGVsMTVjZ2t2aUdiUEJKV0h6QndLczMwNkxIX2xQM1B5MWNkU3pxczlYZmprZ2p5MEljNFZTenBfVDctWGkzWDdLNDFGTW1n0gGYAUFVX3lxTE54MGJKM0IzamlFNUZSSWlwQUVHNFYycjBlWWhDYWRQSFdMdDhuQW9hcWlYcEN2d2UwQmhUcEllb2NjSEtqR3R6cXN0VnppYV9DN2hnQkdqZHdYRURyNlNNdmZyUGtaSjhsNkl2QmJfNlNKd2UxeWtrOUlubkNKMG12RVZiZ2hydHJCQXE1YXhPMXJ0THEzcTc4?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM1R4eEsyaFFvT3psX0RpdlNncVYzY0dOU2h2T0Q1NXdmMzFTODRwVkJWVEhuMFd3WGxYWU80aUVCT084MVRjUk1JaWhQUDdMOWlFQW15MjJmZlZTVWtnbHJ3SWZfMUZVc3Z5MGJMcTkwMnpUSEZ1ODJtdnpXM1ZQcjhFQUVkMWdkZnp3SlhUYnVzQWNwQlJJMmlmNA?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmpxV21ZbVZZMkpiTURKMExsNUQ0bnBVQlUtMnlKdzFZQ0h6ZFhXRHFXaGduR1I1SGVfMTZkbXJ2Z3JyV1E3RTVZSWV1YnpfOXpIZHJJczlLSzdvVjM2MjNPMEs0dTZpaElJaHlUTjRKSWpGbXJ3UFhGWk1HYjkzMU55eUhNZ2ZsX1FaNTctRHdkbWl0bXc?oc=5"
     }
    ]
   },
   {
-   "titel": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
-   "zusammenfassung": "Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Chipmangel bremst die deutsche Elektroindustrie",
+   "zusammenfassung": "Die Elektroindustrie profitiert vom weltweiten KI-Boom und gilt vielen als Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst.",
+   "warum_wichtig": "Der Engpass zeigt, wie abhängig Deutschlands Industrie von Chiplieferungen aus dem Ausland ist.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "tagesschau",
@@ -26,22 +54,10 @@
    ]
   },
   {
-   "titel": "YouTube-Videos auf KI-Wasserzeichen prüfen",
-   "zusammenfassung": "Seit August 2026 müssen KI-generierte Inhalte gekennzeichnet werden. Nicht alle halten sich daran. Ein YouTube-Script legt nun Wasserzeichen offen.",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/YouTube-Videos-auf-KI-Wasserzeichen-pruefen-11552400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "titel": "Oberlandesgericht - KI kann keinen Anwalt ersetzen - Deutschlandfunk",
-   "zusammenfassung": "Oberlandesgericht - KI kann keinen Anwalt ersetzen Deutschlandfunk",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Oberlandesgericht: KI kann keinen Anwalt ersetzen",
+   "zusammenfassung": "Ein Oberlandesgericht hat entschieden, dass KI keinen Anwalt ersetzen kann.",
+   "warum_wichtig": "Wer vor Gericht zieht, kann sich in Deutschland nicht allein auf KI-Hilfe stützen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
@@ -50,85 +66,77 @@
    ]
   },
   {
-   "titel": "Deutsche Tech-Startups setzen voll auf KI - Computerwoche",
-   "zusammenfassung": "Deutsche Tech-Startups setzen voll auf KI Computerwoche",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Investor kritisiert deutsche Rechenzentrumspolitik",
+   "zusammenfassung": "DigitalBridge-Chef Marc Ganzi warnt, dass den USA schon 2027 rund 20 Gigawatt Strom für KI fehlen werden. Zugleich kritisierte er die deutsche Rechenzentrumspolitik.",
+   "warum_wichtig": "Strompreise und Netzanschlüsse entscheiden mit darüber, ob große KI-Rechenzentren in Deutschland entstehen.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1V6bm00bURiUy1SNDQyeTFJcGZIRXJzb09VMGlkcjFvZUJRUERUbExFLTZwcWRLZkJmWVA3eWc3UjRyV1hPQkVqM3ZnSjRET0VDamY5TThnOWRpZVZwQ1lQUEFGd0pTX3NjWEJTdWRBbFVnRFg5eVdkQWlYby1fSnlEV2xhcFJwZ0NMdk1pMUJaRVNrMWc?oc=5"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/ki-infrastruktur-investor-sieht-us-stromnetz-am-limit-und-und-kritisiert-deutsche-rechenzentrumspolitik/"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "EU AI Act im Praxistest: Ist Europas KI-Gesetz noch zeitgemäß? - DWN | Deutsche Wirtschaftsnachrichten",
-   "zusammenfassung": "EU AI Act im Praxistest: Ist Europas KI-Gesetz noch zeitgemäß? DWN | Deutsche Wirtschaftsnachrichten",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "OpenEuroLLM veröffentlicht erstes offenes Sprachmodell",
+   "zusammenfassung": "Das europäische KI-Projekt OpenEuroLLM hat sein erstes Sprachmodell Prelude 9B veröffentlicht. Auch der Trainingsprozess wird offengelegt.",
+   "warum_wichtig": "Offene europäische Modelle können Firmen und Behörden unabhängiger von US-Anbietern machen.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xxdklSUHc2dWU5Z1JrSjRHUTN6UUM5bmgwaVA2OHhKMGNFR2N3N0xBdEkwNUpjNWNWUXI2VkVkZVhkb2ZrRHVtVTJhNGszal9vZFJRYzJldkhycmdDQjNUa2hYV0RXN1N4LVR5dEdCUHI5ZnQ3ZjZmZjQ2ZVhUVFktZ3ZZOUV5XzF4Z2dvbWtsVVV4ZlRDNTRsZzZoTnI2ZTYxME1zcUxENU0taXNJY0ZQUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Shadow AI in Singapur: PDPC warnt vor Datenschutzrisiken bei Software - ad-hoc-news.de",
-   "zusammenfassung": "Shadow AI in Singapur: PDPC warnt vor Datenschutzrisiken bei Software ad-hoc-news.de",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGtva1htYmxpV1g1SXhIREF1Q2ZUeU9UcmVKaG1QX1R0OEhiQkFYSDRscHlyRC1YcFZVdHhPWUNHLWhjN3Y2RVlwRmNaOFcxWWNicmpvend5elBjNlp5QlFNNl9GaHMtMWxZYjh5bkZwRmxPNXg5WGpuUmxnTTVmYV8zYm9FWEpabG5uYnNfRWhoVzRuMVJMTWczNDZydVdqVTRXYWtFVnV4STRBTkZSclQxNHplQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Cohere Transcribe 2: Offenes Sprachmodell erreicht 4,39 % Wortfehlerrate - BornCity",
-   "zusammenfassung": "Cohere Transcribe 2: Offenes Sprachmodell erreicht 4,39 % Wortfehlerrate BornCity",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWNhazZwbmdtcWZoc2hiOENKaTBVS0FOQzdpamhUUXJwT25iQ0hBTjRKR2plcm5RdzhYQ1A0bi10T095TDBkVkp1NGpnR1AzSURnSkQxcDZqbTVVTVB2Vi1Dcmh1Z2NZZzNUbDBGSWdCeXJJMDh5WVhpUHB3bkhSeXM4WTJrSk9EdlpXSWhyRmZ2dmtOeGRrdFkxUQ?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Instinct and DoorDash team up for agent-led deliveries",
-   "zusammenfassung": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Kalifornien will Tempolimit für fortgeschrittene KI",
+   "zusammenfassung": "Kaliforniens Generalstaatsanwalt Rob Bonta und ein Senator haben einen Gesetzentwurf für strengere KI-Schutzregeln vorgelegt. Er sieht Transparenzpflichten und Tempolimits für KI vor, die noch leistungsfähigere KI entwickelt.",
+   "warum_wichtig": "Kalifornien ist Sitz der großen KI-Labore; seine Regeln wirken auch auf Produkte, die in Europa ankommen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXNibW0taXpQQWZXRENEV0FqNjc4NlVWdGhWeTZsaHhnem9FTlNvRDRDQzhWQzR4VW1Bakl1NkNCcTBPQmRXTW9aaUExZnM1LTJaWHlLUFpTM0hqMjZLeDc4YTFfYXo0MlJXTWlBdy1oLWgwY0hRZ2ZCQ1V3RldfYl9yZndUNGhLLWI2cWVzMnFaNk5ack9kVC1mOUxBZ05rRUZGLXphNA?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOFBVQy1QUUV5bjVHYXhXV2dsa0tGVXdiVTVYSVFOdHM0SEdOWGFOYTZVTHVURzFsb3FfYm9CdXBhS0QwR3F0bmFHZDlPY1NkU0wwSlhIUExQbkFfQ3NmZUdWU3RmVFpUX2dHd1ZSdXdsSjE2N0g0WmpOVzFSQVZsZ1U1Zk8wRldncFRTUVB0SldNblhNc3ZXUFFaeFZZSXptUjA4dE45TTloUXE0cnltcEtEU2JIUlp6Z1pVbW8zbmV3T1E?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd25XTVNHVjF5RjdDbUFRSlFvMjFhYkptUDh2YnJUVXE1dEZNZWlfeFNNOEdybGdyY3RNNlU5OTVGR2xKMzZaak13OEpiZmtaRzhHYVVvVDBWLUlGM3BMNzRfcjdfZEgzVDlRTk9IMGFUMGQ0UXZHTjZUeTRGN2U5LVhkSDlQY1hxY0NFWi1NNW5ubE1iTk9KMzZfdmw3NWdHa0NuaDVJNy1adzNZSzRNWDJNUTVkSEQ5Q0VqdFpPZGY2UU5BODg5aURUVndPUk5oX2dSQ1pjUzdUU24zekVOZFQ3V0pObjBMQi1MMlc0UQ?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOVVRRmFaakZITk1RY1FNTTBWRDlNenFQWlUzSDh4cUo0VXdBX2E0Z2Zmb2NYY1ZyNERXYmlnYVlEcmtHa1RIa1lOeHdGaDVocUhJcFZhQ2txZC1ZZlRDM2RQd0VhRm9CQUZralNlaEZ6dWdWN2pMUHhsWGVoZkt6NWJBcWtXZWFkZ2Q5dHljSGhMZ2JLQkctNFZ1UnVEZzZHSHBz?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGZxeFZLYXZNV040MDUtSHBsbkpHXzV1ZFF3TXdDZ2VUTnBBdmNFOUVINTZGV29VdlVBN3poTEVDTGN3SHVLd2hudDRlc0VsVGJlWWxvVGFfNVVLLVZWTUJReXh2V0twRVUwMVRpY05fRzBTeHFHUUw5RXYzTjlfaWZNLUFENUZrV1BsSmc1X1ViVDJDTEswd180NDlGc1VoU2Vpc2VqOXg?oc=5"
     }
    ]
   },
   {
-   "titel": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "zusammenfassung": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Nvidia, Microsoft und OpenAI wollen KI-Agenten verbinden",
+   "zusammenfassung": "OpenAI, Nvidia, Microsoft und Notion unterstützen eine neue Initiative, die KI-Agenten plattformübergreifend verbinden soll.",
+   "warum_wichtig": "Gemeinsame Standards bestimmen, wie offen künftige Agenten-Ökosysteme auch für europäische Anbieter sind.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
     }
    ]
   }
  ],
  "datum": "2026-12-08",
- "erstellt": "2026-12-08T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-08T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "9 Meldungen",
