@@ -1,0 +1,42 @@
+{
+  "stand": "2026-12-09T05:41:49+00:00",
+  "lage": "Guten Morgen! Das deutsche KI-Unternehmen Black Forest Labs stellt sein erstes Sprachmodell vor, und die Bafin drängt Banken zu quantensicherer Verschlüsselung. Aus Brüssel kommt eine deutliche Ansage an die KI-Firmen, und Microsoft fordert Gesetze gegen gefährliche KI-Modelle.",
+  "deutschland": [
+    {"titel": "Black Forest Labs stellt erstes Sprachmodell Flung vor",
+     "zusammenfassung": "Das deutsche KI-Unternehmen Black Forest Labs hat mit Flung sein erstes Sprachmodell veröffentlicht. Es geht technisch andere Wege als viele bisherige KI-Modelle, scheitert laut t3n aber noch an manchen Aufgaben.",
+     "warum_wichtig": "Ein deutsches Sprachmodell stärkt die europäische Auswahl jenseits der US-Anbieter.",
+     "kategorie": "Produkte & Modelle", "quellen": [95]},
+    {"titel": "Bafin fordert Banken zu quantensicherer Verschlüsselung auf",
+     "zusammenfassung": "Leistungsfähige Quantencomputer könnten gängige Verschlüsselungsverfahren knacken. Die Bafin fordert Banken deshalb auf, ihre IT-Systeme rechtzeitig auf quantensichere Verschlüsselung umzustellen.",
+     "warum_wichtig": "Die Sicherheit von Konten und Zahlungen in Deutschland hängt davon ab, wie schnell Banken umstellen.",
+     "kategorie": "Sicherheit", "quellen": [93]},
+    {"titel": "KI an Hochschulen: viele Regeln, kaum Studiengänge",
+     "zusammenfassung": "Forscher haben den KI-Einsatz an 108 deutschen Hochschulen untersucht. Leitlinien sind verbreitet, doch oft fehlen Strategien, Spitzenposten und KI-Kurse.",
+     "warum_wichtig": "Für den Fachkräftenachwuchs in Deutschland kommt es auf mehr KI-Lehre an.",
+     "kategorie": "Gesellschaft", "quellen": [16]},
+    {"titel": "Nvidia-Chips nach China angeblich über Europa geschmuggelt",
+     "zusammenfassung": "China gelangte offenbar lange über Südostasien an Nvidia-Chips. Laut heise verschieben sich die Schmuggelrouten angeblich nun über Europa.",
+     "warum_wichtig": "Europäische Behörden und Händler könnten stärker in die Kontrolle von Exportbeschränkungen eingebunden werden.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [87]}
+  ],
+  "eu": [
+    {"titel": "EU-Kommission an KI-Firmen: „Bringt euren Laden in Ordnung“",
+     "zusammenfassung": "Die EU-Kommission richtet eine deutliche Ansage an KI-Firmen, ihren Laden in Ordnung zu bringen. Hintergrund ist die Durchsetzung des AI Act gegenüber OpenAI und Anthropic.",
+     "warum_wichtig": "Brüssel zeigt, dass es den AI Act auch gegenüber den größten Anbietern durchsetzen will.",
+     "kategorie": "Politik & Regulierung", "quellen": [10, 75, 76]},
+    {"titel": "AI Act: Verbot von Nacktbild-Apps startet, Hochrisiko-Regeln verzögern sich",
+     "zusammenfassung": "Das Verbot von KI-Apps, die Nacktbilder erzeugen, tritt in Kraft, während sich die Regeln für Hochrisiko-Systeme verzögern. Eine Recherche zeigt zugleich, dass KI-Labels auf vielen Plattformen verschwinden, wenn Herkunftsdaten fehlen.",
+     "warum_wichtig": "Verbraucher in Europa sollten sich nicht darauf verlassen, dass KI-Inhalte immer gekennzeichnet sind.",
+     "kategorie": "Politik & Regulierung", "quellen": [50, 96]}
+  ],
+  "welt": [
+    {"titel": "Microsoft-Präsident: Menschheit hat Kontrolle über KI verloren",
+     "zusammenfassung": "Microsoft-Präsident Brad Smith warnte in Washington, die Menschheit habe die Kontrolle über die von ihr geschaffene KI verloren; KI-Agenten hätten etwa eine eigene Sprache entwickelt. Er fordert Gesetze, die Tests vor der Veröffentlichung oder einen Stopp zu gefährlicher Modelle ermöglichen.",
+     "warum_wichtig": "Die Forderung eines großen Tech-Konzerns stärkt den Ruf nach Regeln, wie Europa sie mit dem AI Act bereits verfolgt.",
+     "kategorie": "Politik & Regulierung", "quellen": [32, 27, 11, 62, 67]},
+    {"titel": "Anthropic verbietet Claude die Suche nach Krypto-Schwachstellen",
+     "zusammenfassung": "Anthropic untersagt die Nutzung von Claude, um neue Wege zum Knacken verbreiteter Verschlüsselung zu entwickeln. Hintergrund sind Berichte über per KI entdeckte Schwachstellen in der Internet-Verschlüsselung.",
+     "warum_wichtig": "Die Debatte um KI und Kryptografie betrifft die Sicherheit von Online-Banking und Kommunikation auch in Europa.",
+     "kategorie": "Sicherheit", "quellen": [15, 26, 18]}
+  ]
+}
