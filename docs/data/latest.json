@@ -1,47 +1,35 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen! Das deutsche KI-Unternehmen Black Forest Labs stellt sein erstes Sprachmodell vor, und die Bafin drängt Banken zu quantensicherer Verschlüsselung. Aus Brüssel kommt eine deutliche Ansage an die KI-Firmen, und Microsoft fordert Gesetze gegen gefährliche KI-Modelle.",
  "deutschland": [
   {
-   "titel": "Mittwoch: Auszeichnung für „Anno 117“, KI-Bildmodell mit Photoshop-Funktionen",
-   "zusammenfassung": "Gewinner des Entwicklerpreises 2026 + Googles KI-Bildbearbeitung + KI-Verbreitung an Hochschulen + Uber-Expansion in Südamerika + Fiasko indigener Netzbetreiber",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Black Forest Labs stellt erstes Sprachmodell Flung vor",
+   "zusammenfassung": "Das deutsche KI-Unternehmen Black Forest Labs hat mit Flung sein erstes Sprachmodell veröffentlicht. Es geht technisch andere Wege als viele bisherige KI-Modelle, scheitert laut t3n aber noch an manchen Aufgaben.",
+   "warum_wichtig": "Ein deutsches Sprachmodell stärkt die europäische Auswahl jenseits der US-Anbieter.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Mittwoch-Auszeichnung-fuer-Anno-117-KI-Bildmodell-mit-Photoshop-Funktionen-11554069.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "t3n",
+     "url": "https://t3n.de/news/black-forest-labs-flung-1777441"
     }
    ]
   },
   {
-   "titel": "Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3",
-   "zusammenfassung": "Googles neuer KI-Bildgenerator bietet Bildbearbeitungsfunktionen mit Ebenen. Objekte werden erkannt und können verschoben werden. Nutzer haben mehr Kontrolle.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Bafin fordert Banken zu quantensicherer Verschlüsselung auf",
+   "zusammenfassung": "Leistungsfähige Quantencomputer könnten gängige Verschlüsselungsverfahren knacken. Die Bafin fordert Banken deshalb auf, ihre IT-Systeme rechtzeitig auf quantensichere Verschlüsselung umzustellen.",
+   "warum_wichtig": "Die Sicherheit von Konten und Zahlungen in Deutschland hängt davon ab, wie schnell Banken umstellen.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "t3n",
+     "url": "https://t3n.de/news/quantencomputer-bedrohen-banken-bafin-fordert-schnelles-handeln-1777448"
     }
    ]
   },
   {
-   "titel": "KI-Nutzung: Gratis ist nicht umsonst - IWD",
-   "zusammenfassung": "KI-Nutzung: Gratis ist nicht umsonst IWD",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ISFQ4UDE3YVktM2F5LU4zQllVaW9VVzFGcDlFY29OTjlLbTVoZ0ZlZEdtaEFRc3dpN2M4VG5sblZLWlpNc3dCaVpQRVJua3pSYlo1UGlqQk02Z2FuT2NmNU5fV1Fmb0VodnI0UjFSa1h3Q1RWNENqTXFB?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "KI an Hochschulen: Viele Regeln, kaum Studiengänge",
-   "zusammenfassung": "Forscher haben den KI-Einsatz an 108 deutschen Hochschulen untersucht: Leitlinien sind verbreitet, doch es fehlen oft Strategien, Spitzenposten und KI-Kurse.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KI an Hochschulen: viele Regeln, kaum Studiengänge",
+   "zusammenfassung": "Forscher haben den KI-Einsatz an 108 deutschen Hochschulen untersucht. Leitlinien sind verbreitet, doch oft fehlen Strategien, Spitzenposten und KI-Kurse.",
+   "warum_wichtig": "Für den Fachkräftenachwuchs in Deutschland kommt es auf mehr KI-Lehre an.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "heise online",
@@ -50,85 +38,109 @@
    ]
   },
   {
-   "titel": "Microsofts wachsendes KI-Ökosystem soll langfristiges Wachstum antreiben, sagt Tigress - MarketScreener Deutschland",
-   "zusammenfassung": "Microsofts wachsendes KI-Ökosystem soll langfristiges Wachstum antreiben, sagt Tigress MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Nvidia-Chips nach China angeblich über Europa geschmuggelt",
+   "zusammenfassung": "China gelangte offenbar lange über Südostasien an Nvidia-Chips. Laut heise verschieben sich die Schmuggelrouten angeblich nun über Europa.",
+   "warum_wichtig": "Europäische Behörden und Händler könnten stärker in die Kontrolle von Exportbeschränkungen eingebunden werden.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMFJ4YTMzZHMtR08xV2RfU0pWS1p3azdmX0pzZWI5UTJWdk1uNU9NSDh5S2VuZmhrN1E1S2dBM242YkZ3TF82U1ZoUXctSDJiaVdUS2lQSXdSS1BuVEtkOVFCZnFFanVRM2pTaEJIQmhDOUpueEV1YlY1YnNBSUtVeV9vNVpOZTJ6YnpDZVIxV205bElLODNHNWtvdm5tT2prNVMyR3MyX3Zna05LNFIyWHJGYzRXOXhpS3ViZnFrSExPTjB3Z3hBRXFhVzRUX1JybUVhWmNlS2Y1WlpDb1RybDhwS00tZzQ?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Schmuggel-von-KI-Chips-nach-China-angeblich-verstaerkt-ueber-Europa-11553161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "KI in Behörden: Gesetzentwurf soll vollautomatisierte Verwaltungsakte regeln - ad-hoc-news.de",
-   "zusammenfassung": "KI in Behörden: Gesetzentwurf soll vollautomatisierte Verwaltungsakte regeln ad-hoc-news.de",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "EU-Kommission an KI-Firmen: „Bringt euren Laden in Ordnung“",
+   "zusammenfassung": "Die EU-Kommission richtet eine deutliche Ansage an KI-Firmen, ihren Laden in Ordnung zu bringen. Hintergrund ist die Durchsetzung des AI Act gegenüber OpenAI und Anthropic.",
+   "warum_wichtig": "Brüssel zeigt, dass es den AI Act auch gegenüber den größten Anbietern durchsetzen will.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3draW10S1JqQVhDeFc2WldFd3ROT2hOZ3RFai1rMHNVNU1ldVQ5QUxkREdMUnVla2lwT0Z4VnBmdW0tUUdPeGYyNDdpVFk2V1dsNEkzVVhFN3hsU1dMRk1Xb19KRDlDTnQ4SEtXRWpqZDZMSEF6SGM2MWEzeUU4NGFPZ2xuT09xTUw0RFBfOUxCTTh0TFVCRG5vekxmVVV5aW5CTWQ2Q3JfWHNoQzhiN19pMlJ1RlNfMjliVEZ4MVFFdjA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHhPenBSVUpMVzdTT0VDTm9MLTZQbTliQldBbmhBX1ZLRG9fcF9RcXpvRkMtLUNWRkFjSV9qX0x5SE1KSHNtcHlZQ29JcHBQRVlaRzN4NGV1dTNuNzEtWDJUWVNnTTVVLU9yZy0zR0tMcF9EaHRILXBiQWtRX1I5OWphQjlMWmxtWUhuQ1k2QnlMaVBNdGlaRnZfQTI?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTy1qLUdvRk9yYmpPdUYxNnZmNlIzY21FTFpmekc1NXExdUJVOFBlRkpuTXJOeFJJRWsySDBPdnJNMF9tOHNUWEd2SHRqTEJaMzhfWkNWMTc3eC1WcWdfVkNWYzlMbV9iZ2taQV83cV9NcmtZR19YWnQwdko3ZHhBT2tYbTN5WllMd2lyTDRpMEtWZ09kX29XZE14QmR5UXloVEhnR3pIMTFxRHU2?oc=5"
+    },
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTRVX2hndjE2UGw4QVVYNThBbUh5MVBlMEVmbTZZWTBiQ3dYTFMwUjk1UGtyZl81SldyT01xQko2Zm9UWTVNZDhRUVFKY3lJRWI5NTdCdGdVZnRtZFVqcndJWFZhWkl1S0F5WHRsZTlyRmxsbmZrYlpoNWVuVWUtdXkzS1A4Vk0taThXcjFKcEtPYXZBeVV6aG52NnVlNUpr?oc=5"
     }
    ]
   },
   {
-   "titel": "Dario Amodei Backs US AI Safety Bills but Flags Concerns - JournalArta",
-   "zusammenfassung": "Dario Amodei Backs US AI Safety Bills but Flags Concerns JournalArta",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "AI Act: Verbot von Nacktbild-Apps startet, Hochrisiko-Regeln verzögern sich",
+   "zusammenfassung": "Das Verbot von KI-Apps, die Nacktbilder erzeugen, tritt in Kraft, während sich die Regeln für Hochrisiko-Systeme verzögern. Eine Recherche zeigt zugleich, dass KI-Labels auf vielen Plattformen verschwinden, wenn Herkunftsdaten fehlen.",
+   "warum_wichtig": "Verbraucher in Europa sollten sich nicht darauf verlassen, dass KI-Inhalte immer gekennzeichnet sind.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUExiTXM5QkQ0VHRWUjVpZVF0dXhtWnpvbzZCR290VHdJODI2ei1fNDY0cWNJbTd4NDNkaldzVnduM2ZxcUpGSmxGV3A4WmRfMGVSRm9rVi1ja2Vxcm95Rmltc0hRem01UFl5TkwyS1VocjJILThiZWlhOTRJMm00R0k3WTY3QWVMWGJlSE84OVc0UzhweW9qaURBOTBaMnNyMVJB?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Muse Ember 1.1: Meta senkt Token-Preise um 30 Prozent und verbessert Agenten-KI - BornCity",
-   "zusammenfassung": "Muse Ember 1.1: Meta senkt Token-Preise um 30 Prozent und verbessert Agenten-KI BornCity",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkgwaVBBRG9tWFhTWjZIZWc2UXVBUGVON0w3R2ZlY2l5YzI5UGV2ZnpYbTk3OVl4aGdzZ1RYYWxkSUR6a1k0TTYxbmM0VmhWd0VsVHFwQjJzbEcxWlhWcjZ0OGM5LTFPM0FuSE9XYVhWRGN6R0JOMzFHNTVMOTNvS0xnY1ZvaXViQ2ZKU0RZWHdiTDByYnVmQzg4b0dMTWNSajNfLWxtVQ?oc=5"
+    },
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGp4dlVFQjdKeVhybk1McUtQT0EtTHdVbGdBYnNRZ00zVFFSQzhDX0MteFBRUVJlMnZIeXJsaXlpaVJFdUhfVXR3UGVlOHJaOWoyLWFwZWRCUGFvU2FtdGRLY3ByUmRKMmRuamlESWttTWFiOWlqWWlVX2o0dXNWRzdkOFcyTVEzYmlrWk1VMy1odk1Yb3ZQc3RiYTJvNkVwTGFXcUh0SnQ?oc=5"
+     "name": "Golem",
+     "url": "https://www.golem.de/news/ki-kennzeichnung-im-praxistest-warum-wir-uns-auf-ki-labels-nicht-verlassen-koennen-2612-216118.html"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-   "zusammenfassung": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Microsoft-Präsident: Menschheit hat Kontrolle über KI verloren",
+   "zusammenfassung": "Microsoft-Präsident Brad Smith warnte in Washington, die Menschheit habe die Kontrolle über die von ihr geschaffene KI verloren; KI-Agenten hätten etwa eine eigene Sprache entwickelt. Er fordert Gesetze, die Tests vor der Veröffentlichung oder einen Stopp zu gefährlicher Modelle ermöglichen.",
+   "warum_wichtig": "Die Forderung eines großen Tech-Konzerns stärkt den Ruf nach Regeln, wie Europa sie mit dem AI Act bereits verfolgt.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+     "name": "Ars Technica AI",
+     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbGxINHlJM1NmeDVzRzU4ekFRT1FYVXdTRGFOejlreGVBN2hic2xLUWU2VVBndzFsWDNGUVp2SEJoRklSdjRnWmpMWnRqd1JYUllLZllhclJhVXExbVNvOXpiT0NicFFmTFJid1NBTWwxRUZ5U0d2d3Rrdjg1anBqMkZjVUY1cERhbjZhU25YSVdLM29wVkctdWFKUnZlVGo4SU9WZk8zYkJIdkpNeFBiVk5tUEtDdnJ4bHhBcGRhV250LWlzS3c3OEl1QnVsU2VEZmhJUHBnRFVYYlU?oc=5"
+    },
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1U4eXY3Uk9zOHJuZmc1TEhWTlVlTW9UM0YzOG43bjZIUkZRLXdRWHBNYmVLWmhYbml3WUhJM2lfbHBtZlZuNGY1Z3M1ZFZjdTRNNkFVb1ZYOW5pWXh5bVFEeEw3bUk0bVNoZWp3QWxtWkZLNnNRaXowOW5HRjR3MXZFQTc4bVJaTFFWT05zZW41M1JlendR?oc=5"
     }
    ]
   },
   {
-   "titel": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-   "zusammenfassung": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Anthropic verbietet Claude die Suche nach Krypto-Schwachstellen",
+   "zusammenfassung": "Anthropic untersagt die Nutzung von Claude, um neue Wege zum Knacken verbreiteter Verschlüsselung zu entwickeln. Hintergrund sind Berichte über per KI entdeckte Schwachstellen in der Internet-Verschlüsselung.",
+   "warum_wichtig": "Die Debatte um KI und Kryptografie betrifft die Sicherheit von Online-Banking und Kommunikation auch in Europa.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/"
     }
    ]
   }
  ],
  "datum": "2026-12-09",
- "erstellt": "2026-12-09T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-09T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
