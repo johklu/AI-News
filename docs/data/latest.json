@@ -1,134 +1,126 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen! Kinder und Jugendliche nutzen KI laut einer Umfrage rasant häufiger, und Europa ist offenbar zur Drehscheibe für den Schmuggel von KI-Chips nach China geworden. Nvidia hat seinen Quartalsbericht nachgereicht und senkt das Gehalt von Chef Jensen Huang auf einen Dollar.",
  "deutschland": [
   {
-   "titel": "Donnerstag: Nvidia-Nachmeldung zeigt Skandalfolgen, Rückkehr des Mikrofilms",
-   "zusammenfassung": "Nvidia-Ermittlungen & -Klagen + Mikrofilm-Wiederanlauf bei Kodak + „Dune 3“ als Roman-Neuerzählung + „Gemini for Business“ ist KI-offen + KI als Planeten-Sucher",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Donnerstag-Nvidia-Nachmeldung-zeigt-Skandalfolgen-Rueckkehr-des-Mikrofilms-11555472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "titel": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
-   "zusammenfassung": "Wenn Nvidia-Chef Huang heute vor US-Abgeordneten erscheint, dürfte es auch um einen Kunden in Taiwan gehen. Um wen es geht, ist noch unklar - doch der Chipkonzern hält hohe Strafen für möglich. Zudem streicht Nvidia seinem Chef die Vergütung.",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"
-    }
-   ]
-  },
-  {
-   "titel": "Nachgereichte Zahlen: Nvidia zieht den Kopf vorerst aus der Schlinge",
-   "zusammenfassung": "Nvidia hat seinen Quartalsfinanzbericht kurz vor knapp eingereicht. Die Firma gibt Fehler zu, aber die bisherigen Zahlen sollen korrekt sein.",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "titel": "Australien fordert globale Reaktion auf eine Welle KI-gestützter Hackerangriffe - MarketScreener Deutschland",
-   "zusammenfassung": "Australien fordert globale Reaktion auf eine Welle KI-gestützter Hackerangriffe MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KI-Nutzung bei Kindern und Jugendlichen nimmt rasant zu",
+   "zusammenfassung": "Laut einer Umfrage nutzen Kinder und Jugendliche KI deutlich häufiger als zuvor.",
+   "warum_wichtig": "Eltern und Schulen in Deutschland müssen den Umgang mit KI stärker begleiten.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMEt0bXZrZ0FhbGdUMzktRk4xQWMwNzdQWDBPNDVveURYeUY3aUZEVXZzdGdnTzV0RmFIa0hqUXdIMWlGbC14X1lTTXZXRG5Nb245ZVhCNVFOYnhBNEppTVNHU25ELWE4Q2FrWkhHTUhqbmVZcTFtUXBuSGc1RGoyUVZlR0R6eXlpVmplVjV6ZmtPRWYzcmVQOUJSdHVxcUo4amxpVi0wSzFYdG9aQldYMXMxTjNXXzl6SVZJN1NtbHRiV2o0SEV6ZTJVRm5Pa0I1ZVhSS3ByTnMyeWNHMWVZ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdXhVTzhMaDZXTUV3LXh5UFg4Nl9LTDBXS0hRXy1WWjE0WWxveElmZmJNMmE4ZnZtbklydGxpcFNRMm1IQURfNW43YnBvQnJQOGtXVVprU2VUNHNrRFUyYzQtSDBOQWRVd29XRmJmcWtxVVVBLWlFUE5abnFnSHFDb2g2RDJGQ1VIbU54Uk9oXzRZRUxGQXUtX2pyZXF5Zw?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW1ERUdZS250ZjlJc21PZXFKeDZ3VlVWWFlLWUVyYzA0SjhyaFFHOTZJc1hnRnh5Y05CeHhacjJtc2ItRjJuWElNZVJ3STQ0MUtqQkNzTHZDUGtYUWQteFVyYWZsNnh4Z2tZMDlRNkpHZVdmT0E0YjhWWXFJQjZoSktvLVVLTFBD?oc=5"
     }
    ]
   },
   {
-   "titel": "Rubio: Es wäre dumm, China unsere KI-Technologie zu überlassen - MarketScreener Deutschland",
-   "zusammenfassung": "Rubio: Es wäre dumm, China unsere KI-Technologie zu überlassen MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Europa wird zur Drehscheibe für KI-Chip-Schmuggel nach China",
+   "zusammenfassung": "Die Financial Times hat mit Insidern des Chip-Schwarzmarkts gesprochen. Demnach ist Europa zur Drehscheibe für den Schmuggel von KI-Chips nach China geworden, und auch Deutschland spielt dabei eine Rolle.",
+   "warum_wichtig": "Deutsche Behörden und Händler geraten bei der Kontrolle von Exportbeschränkungen stärker in den Blick.",
+   "kategorie": "Wirtschaft & Startups",
+   "quellen": [
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/wirtschaft-europa-wird-zur-drehscheibe-fuer-chinesischen-ki-chip-schmuggel-2612-216194.html"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdXQxcmdFQ19acmNfNTF3aUhFaE9MTjdQZFYybnpnd1ZxYWRBa2dlai1RWURuVkdQejFYQkh5Vm9zVWtnV0lZbHdYb1NDd05LQ0loVnZ1SktMUThheDQteEVFVS04WV9sSjI0SHI1b3dveVRaSHZLSWR5c1gwWmI3d2JiSDlCMDdhR0paS3FDMFRPU0RWQ0tB?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Handwerkspräsident: KI kann Betriebe entlasten",
+   "zusammenfassung": "Der Handwerkspräsident sieht in KI eine Chance, Handwerksbetriebe zu entlasten.",
+   "warum_wichtig": "Gerade kleine Betriebe mit Fachkräftemangel könnten von KI bei Routinearbeiten profitieren.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjZqbXFES2J1UmhINFhUSzI2OW55Z1pLOVNtUDFwQ05IRnB3UWUxNUpOUFp2WU9jWjBNdkpzdUxqTkJZOGF2M1Ewd0JPbV9tbExUN1VwZzdOYU9LaVhpVUVPZWgwblRVRFNKR3hzTG1zRkRDYk1sQ1RfdnZwVDZHYVRRQmZuX2VHbVFYc0xJSmdmUFBQMGFZb19QcWVCTkJsVnlhQ2ZqLXNKUnNEaUQzcFhuU1VxSWhXMmNtcFRWSHRDcjdDR2VJ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTDhQOHFWOE4wY0dkR21TdGtlRndJREdhb2sxY05naXBBVTZjYTVJMFI1UFFGTnpBSW8yMkNkVmRxYVl5X1V0WU9pU2lRLURHYlg4QXVtMFl5Z1ZWX0x3TjJiM2U0SjBGMEo5c3IzOGxYMENSQWl0YmFDZS1WOW55MWJNallQd3M?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035 - The Globe and Mail",
-   "zusammenfassung": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035 The Globe and Mail",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "EPI will Zahlungen durch KI-Agenten mitgestalten",
+   "zusammenfassung": "Die European Payments Initiative tritt der Fido Alliance bei, um Spezifikationen für Zahlungen durch KI-Agenten mitzugestalten. Das soll auch für das Bezahlsystem Wero gelten.",
+   "warum_wichtig": "Europa will beim Bezahlen per KI-Agent eigene Standards setzen statt sie US-Anbietern zu überlassen.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNXzZaMFVoc0Z2UGRYZ256eU1yNXJqcEh4WHJFSnJBWlZkeGROc0pKUk5iSnI0VERHQ0YxUHYtR1FPeFA3ekRqdTNWb1lEV1Yyd2pTUTNVeURwNGxfeXJrMTFFTU5hby1TZEVWUy1IRklTdWVrX01JcWVnR20zZ2w4Sk1UZENfWGJhU0d1UF81WC0xTUZPR3NnVkk2VTV2c21wMTVXVXg2M0plQkJLbXZ4by12bzhCbWY2dmxTV1lzc01DQTk4T1JSVXBtU2o5ZHozbHl1SS1uUHA1WVZPQ2hXQ3M0X2dEUQ?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "Why Micron Stock Just Jumped - The Globe and Mail",
-   "zusammenfassung": "Why Micron Stock Just Jumped The Globe and Mail",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "EU plant Verbot algorithmischer Kündigungen",
+   "zusammenfassung": "Die EU plant ein Verbot von Kündigungen, die allein von Algorithmen ausgesprochen werden.",
+   "warum_wichtig": "Beschäftigte in Europa sollen davor geschützt werden, ohne menschliche Entscheidung ihren Job zu verlieren.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUp1SHFfQ21HZ0JWQkNWTzM2d21obkowVGFYNFgtMHpEZ2JPeVBpaW9XYjVtSFZTX0tCSDVIVDRxaURxcE5FX2tHaV9memtOZFNfZGRlX1QyVXlGZnZ0UTE1cmRCVnNsNC1FbTRjZ1J2R1ltaTdyaWhlZWphZDdVQUZGMUxpNTF6ZUh3WkJhYXM0ZFFpaUszdEdzb2dYZEFaQVR1cUtzVnhmc1ZUNEVNTjluUG1tZw?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "How To Investigate European AI Surveillance Exports - Part II - Pulitzer Center",
-   "zusammenfassung": "How To Investigate European AI Surveillance Exports - Part II Pulitzer Center",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDhnWklsSjdySE8wVnFFanV5QXZCenlweXRVTnRlc1o3MmF5bU4tTDM1d1huQkdoNzgtY3V0RGlLblE5dWJzanFIV19LQWtEV1BEZHhHQk1RSDd3ZmZmOFR6UjZTbTgza21OX18yRWRCaFAwbWlHd0xVS3hHdENxczRRa0tKSThIWEpzTnRlV19kekNkWTVR?oc=5"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGZsQWg2T1hEMkY0bzZPMEJiQUxDb1J1YTdlSk1FRW9RRDBRaEdQVTJSa19HeXZobWtvd19pcmZocXJRUm03NzZVQUh3dVBXTVNsYW9xUDNib2kwUk01ZFgzQW9QN013SWVyaUkydUdoa1BsNXlQZVdpcThmNWloblVOMGtUT29ER3VQWVA2ZnBuRDBXTXBldE9BRmlhZDBYMW5JNUxlSzFwTXNDbGc?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "zusammenfassung": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Nvidia reicht Quartalsbericht nach, Huangs Gehalt sinkt auf einen Dollar",
+   "zusammenfassung": "Nvidia hat seinen Quartalsbericht kurz vor Fristende eingereicht, räumt Fehler ein und warnt vor zahlreichen Problemen, etwa bei Exportkontrollen und Verkäufen nach China. Wegen Lieferungen an einen Kunden in Taiwan hält der Konzern hohe Strafen für möglich. Das Gehalt von Chef Jensen Huang wird bis zum Ende des Geschäftsjahres auf einen Dollar gesenkt.",
+   "warum_wichtig": "Die Krise beim wichtigsten KI-Chiphersteller bleibt ein Risiko für Märkte und Lieferketten, auch in Europa.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    },
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
     }
    ]
   },
   {
-   "titel": "Nvidia just issued a slew of new warnings about problems with its business",
-   "zusammenfassung": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Googles Gemini-Agent für Firmen nutzt auch Modelle der Konkurrenz",
+   "zusammenfassung": "Google schaltet seinen Gemini-Agenten für Unternehmen weltweit frei. Neben eigenen Modellen kann er auch Claude von Anthropic und künftig OpenAI-Modelle nutzen; dazu kommen KI-Helfer namens „Minis“.",
+   "warum_wichtig": "Auch Unternehmen in Europa können damit verschiedene KI-Modelle über eine Plattform nutzen.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
     }
    ]
   }
  ],
  "datum": "2026-12-10",
- "erstellt": "2026-12-10T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-10T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "8 Meldungen",
