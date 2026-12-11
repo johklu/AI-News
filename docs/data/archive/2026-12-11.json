@@ -1,134 +1,154 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und schönes Wochenende in Sicht! Der Bund will vollautomatische Bescheide per Gesetz erlauben, und Black Forest Labs aus Freiburg steigt offenbar in die Robotik ein. In Großbritannien verliert Getty Images vor Gericht gegen Stability AI.",
  "deutschland": [
   {
-   "titel": "heise+ | Terminator im Heimkinotest: I’ll be back in 4K und Atmos",
-   "zusammenfassung": "Der erste Terminator ist der kompromissloseste und erhält in 4K erstmals deutschen Atmos-Ton. Wir prüfen, ob Camerons KI-Revisionismus zu weit geht.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Bund will vollautomatische Bescheide per Gesetz erlauben",
+   "zusammenfassung": "Laut Regierung sollen Anträge nach drei Monaten automatisch als genehmigt gelten, und KI darf Massenverfahren entscheiden. Der Bund zieht dabei engere Grenzen als Bayern.",
+   "warum_wichtig": "Bürgerinnen, Bürger und Firmen in Deutschland könnten schneller Bescheide erhalten, teils ohne menschliche Bearbeitung.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "heise online",
-     "url": "https://www.heise.de/tests/Terminator-im-Heimkinotest-I-ll-be-back-in-4K-und-Atmos-11551342.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
+     "url": "https://www.heise.de/news/KI-in-der-Verwaltung-Bund-will-vollautomatische-Bescheide-per-Gesetz-erlauben-11556280.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "Hongkonger Aktien eröffnen wegen Bedenken zur KI-Finanzierung deutlich schwächer - MarketScreener Deutschland",
-   "zusammenfassung": "Hongkonger Aktien eröffnen wegen Bedenken zur KI-Finanzierung deutlich schwächer MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Black Forest Labs will offenbar in die Robotik einsteigen",
+   "zusammenfassung": "Das Freiburger KI-Unternehmen Black Forest Labs übernimmt laut Medienberichten das Züricher Robotik-Start-up Mimic Robotics; t3n nennt einen dreistelligen Millionenbetrag, Golem spricht von Verhandlungen. Zudem hat das Unternehmen mit Flung 8B sein erstes Sprachmodell veröffentlicht.",
+   "warum_wichtig": "Eines der wichtigsten deutschen KI-Unternehmen verbreitert sein Geschäft deutlich.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc2VLRVFrUzIzMFdqcmVaSmhEZnBTRTg5ZHI0TFlQWm9tOEhSZGl2aEJaTE1yVy1LUlV0eXkzdmpORkFxUGlUUnlNSWJDdFY4NTBRMXJDdWZjNmFmbFkwYkMxaHBtdVdvUmpiOUhEUnFxaGxEYUNHTGFrWmlRZDNtVXROcUVYblN1TEdtUFp2emRDU1l6dGY1N1p4ZWpmRDJqUkZHd0RYd2dBNEhGZm9xSndhUzhqUEtKTU5fSHpDSFV1MkdVaGpRUV9jTU5VSzNjTUxXUGp3djZFMzBvWjllUFZn?oc=5"
+     "name": "t3n",
+     "url": "https://t3n.de/news/black-forest-labs-zuericher-robotik-start-up-mimic-millionenbetrag-1778102"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/mimic-robotics-black-forest-labs-schielt-auf-roboter-2612-216211.html"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/"
     }
    ]
   },
   {
-   "titel": "Überschätzen Unternehmen ihre KI-Reife? - Der Bank Blog",
-   "zusammenfassung": "Überschätzen Unternehmen ihre KI-Reife? Der Bank Blog",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Münchner Firma plant 25-Milliarden-KI-Fabrik in Bulgarien",
+   "zusammenfassung": "Das Münchner Unternehmen Brinell Compute treibt ein KI-Megaprojekt in Bulgarien voran. Geplant ist eine KI-Fabrik mit einem Gigawatt Leistung für 25 Milliarden Euro.",
+   "warum_wichtig": "Das Projekt zeigt, dass große KI-Rechenzentren aus Deutschland heraus eher im europäischen Ausland geplant werden.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2ZkNTJGUjdJMlgzMDdTb2tWaUkyVmVyb1MwalhvYVdfaDN2a193ak5WQnJxTW9xMGxtVkx0ZVdXU0dYOVVfMk9RQnpHNWJGX3NhTGEtUzBBaUFBNUZDRTVwZlRjMUQyWm5iRlNqMVREemd4UFFDNHVHRDZGdVl0SW5VSHI5bTVPSWfSAY8BQVVfeXFMT0lUdE94ckQybjRPT3FzZ3RuQzNjVERsRjc1QWhzNHFEUGcwRU1qdHZuVjEtdUpkMEpET0puMDNRWE80Zkt2TVQ5TU5icHQyVFJ6UG1Rdm1wVFBacUE3dDNCdGdqVlRwaFJ1RGljdkZOTlZpZjBfTHEtdzNOTDZJUHBkTkg2SWZKV1VSLVowU0E?oc=5"
+     "name": "Golem",
+     "url": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html"
     }
    ]
   },
   {
-   "titel": "Samsung-KI-Brille: Der Verkauf startet in zwei Ländern - Netz Trends",
-   "zusammenfassung": "Samsung-KI-Brille: Der Verkauf startet in zwei Ländern Netz Trends",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Leibniz-Preis für Freiburger KI-Forscher Frank Hutter",
+   "zusammenfassung": "Die Deutsche Forschungsgemeinschaft hat Frank Hutter, Professor für Maschinelles Lernen in Freiburg, mit dem Leibniz-Preis ausgezeichnet.",
+   "warum_wichtig": "Die Auszeichnung würdigt deutsche Spitzenforschung im maschinellen Lernen.",
+   "kategorie": "Forschung",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QTXB4M1Z1b2tEeU0tMHl2enItZExHaWxfcUFxYndpdnJKY1hqRC1nRzFNcGdOUFdjUFYtY0FaaDB5eHo0VDZLTm5aR3VsYmh3amxXdVVlWjRsY0lrenpOM1ZveW9xR0hfVnlwWUV6dUJ5ZDBYNUc2UTFjRUtPQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Nach dem bunten Kreis: WhatsApp-Nutzer sehen bald ein weiteres KI-Symbol - CHIP",
-   "zusammenfassung": "Nach dem bunten Kreis: WhatsApp-Nutzer sehen bald ein weiteres KI-Symbol CHIP",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVnpramgxV0o4bVdtbzZMcW5mXzhTWUJIRU14VTVhRjJ2Y0NDOWlsQXppbmh5SkVPVmVRNk13aGFiZ1B3bVlPLUxEX290cFVTbklCekpSRTVldll0RDBLNjY1Q3FvM3FhYXNWQmtGeDFvNkxZS0VwcXE5MlR2NHFuMWg0YmRSc2xOSXFQRExzTkZvYzNHWi1Na3dETE5tbHhwd3ZrQ1pWMFZHaTF0ekM0b2NKV2U2b2pibUtFcmc3RFdWaWVQZGJJNTU2dTZ6dTZXODAzWlhISkZQdllsa2NqdQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNU3NpdnBLeWVaQi1QUy0xanZ4X19uUk5VelU0NFpHWElINkFKQkRqWWVGdExXdC12V01rSGZCdHZzNzhGNTlHd3JFalRQM0ZhcHlBM3dTeEhyc1o4cDdvMW51YTlNUXJ2dkFNaWlMUVJGdEswanJaV0FaY0lCZV9ob3pfQWN2dm9ITG82UTcwSkpTODM4N1ZzRUgwMnFYNERlTTk3RTJXQ0hqVXBkdkxvQVJaR3RWNGFGdWdPYXhSUGI4ekVXQU5MVWxtSDhxR1JpZXBNQzRpNjQ2cGpnVFRyeXVHT2J0Yk4ySE5Mb0VLWEpleUQwRFRWVlBFYkVFVWI5Z2Viam0zd1dhNWRxcFFSdUtZZEdKLWdDbE9tcUdjTmdZdkhCN2ZNeEtWU0NWaGpRS082QkdkalNEY0E5U0lTYkZ5MGNMUGg0?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "The AI-native back office mapped: 134 companies billing the hours",
-   "zusammenfassung": "",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Britisches Gericht: Modellgewichte sind keine rechtswidrige Kopie",
+   "zusammenfassung": "Getty Images hat seine Berufung im britischen Urheberrechtsstreit gegen Stability AI verloren. Das Berufungsgericht urteilte einstimmig, dass Modellgewichte keine Kopien des Trainingsmaterials enthalten.",
+   "warum_wichtig": "Das Urteil dürfte auch die Urheberrechtsdebatte um KI-Training in Deutschland und der EU beeinflussen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Sifted",
-     "url": "https://sifted.eu/articles/the-ai-native-back-office-mapped-134-companies-billing-the-hours/"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"
     }
    ]
   },
   {
-   "titel": "Tencent WeMM-Embedding-Omni: 35B-A3B erreicht 65,4 im MMEB-v3 - BornCity",
-   "zusammenfassung": "Tencent WeMM-Embedding-Omni: 35B-A3B erreicht 65,4 im MMEB-v3 BornCity",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVZZLW9odkg1OG9WSEtvcVJfMzNwNWVyUWFud0NNVmN4M3kzbTVveDlOWWxOV0Y3dFBCcWE1WDdqX0dHdmhOQzlocVlkMkZvc3M3anlEZUZMdXZBUE0tQi0tYlo1dGEwcmRidlBDbFFva1VQY05qbGtNdEtoTTBwX2RwLTJmYzlPM0taa3ViVQ?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "@JacobRobinsonJD warns SAFE AI Act draft would kill open-weight models - Digg",
-   "zusammenfassung": "@JacobRobinsonJD warns SAFE AI Act draft would kill open-weight models Digg",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Macron will europäische KI-Modelle für die Verteidigung",
+   "zusammenfassung": "Frankreichs Präsident Emmanuel Macron drängt darauf, europäische Spitzen-KI-Modelle für die Verteidigung einzusetzen.",
+   "warum_wichtig": "Europa könnte damit eigene KI-Anbieter stärken und unabhängiger von US-Modellen werden.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GT2V3WjlZTWthQjUzMnRqMWtXWE5kQzJQTE1DSzNCcWZSb3p5R0dhYllzRUtwZkRhWDBJT3ZGaG44dw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcFFuN2VLLXhhU3BYM2owWlN5d2pNcUhvU29jQ3QycjJORGNxSDMzZ1ZSM055bUZZU0FVcy1UOTNXVm9tQTdYQ3JGczhCeFdRSkhFUVNmQlVsX2Z1X1VYQkMtazNnV1d0QUhrRUZhX3lzazNoTUg0M0k3dk42eTBfT0twSjM2REpZYXdwV3JiaktLek0zX1p1Q0JfeWZMVFFOMGtDWjJkSXJGTV9uOVpJ?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05MFNDUmN0cmRsWnBxZE0xN3VQQVhaMTdQbl9nR3VGUk04cUxjWjVuR2tTY25RWndjb21mV2o4VU9sNVIzOWNyUzZ1eS1rNTJ1c2tLeWlGUVNWQ0JHazFYS2MwVFdYN2RhOTJOMHJnWHlGZWpNbkdoQlJKTVZ1QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Nscale pausiert Rechenzentrumsbau für Anthropic",
+   "zusammenfassung": "Wegen offener Finanzierung pausiert der Betreiber Nscale den Bau eines Großrechenzentrums in den USA, dessen erster Mieter Anthropic wäre. Laut Sifted lässt Nscale zudem eine Übernahme für 1,65 Milliarden Dollar fallen; ein Grund ist der Sparkurs von Nvidia.",
+   "warum_wichtig": "Der Fall zeigt, dass auch europäische KI-Infrastruktur-Anbieter unter der Nvidia-Krise leiden.",
+   "kategorie": "Wirtschaft & Startups",
+   "quellen": [
+    {
+     "name": "Sifted",
+     "url": "https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/KI-Rechenzentrum-Nscale-stoppt-Bauarbeiten-fuer-Anthropic-11546147.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/finanzierungsprobleme-nscale-muss-rechenzentrumsbau-fuer-anthropic-pausieren-2612-216220.html"
+    },
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Nvidia’s stock gives back its Huang bump entirely",
-   "zusammenfassung": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Huang will Chip-Schmuggel mit neuen Regeln stoppen",
+   "zusammenfassung": "Nvidia-Chef Jensen Huang hat zum dritten Mal in diesem Monat vor dem US-Kongress ausgesagt. Nvidia will das Eigentum an KI-Cloud-Systemen künftig behalten, um die Weiterleitung von Chips zu verhindern.",
+   "warum_wichtig": "Strengere Kontrollen könnten auch die Chip-Versorgung europäischer Kunden verändern.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+     "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
     }
    ]
   },
   {
-   "titel": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "zusammenfassung": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Claude findet Zwergplaneten-Kandidaten in alten Daten",
+   "zusammenfassung": "Ein Doktorand schickte Anthropics Modell Claude Fable 5.2 auf die Suche nach dem neunten Planeten. Stattdessen fand die KI in unter fünf Stunden einen mutmaßlichen Zwergplaneten in öffentlichen Astronomie-Archiven.",
+   "warum_wichtig": "KI kann Forschenden auch in Europa helfen, vorhandene Datenarchive neu auszuwerten.",
+   "kategorie": "Forschung",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/forscher-findet-mit-claudes-hilfe-in-nur-fuenf-stunden-einen-neuen-zwergplaneten-kandidaten-in-oeffentlichen-daten/"
+    },
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/mutmasslichen-zwergplaneten-claude-1777887"
     }
    ]
   }
  ],
  "datum": "2026-12-11",
- "erstellt": "2026-12-11T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-11T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
