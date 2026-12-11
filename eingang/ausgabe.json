@@ -1,0 +1,99 @@
+{
+  "stand": "2026-12-11T05:41:38+00:00",
+  "lage": "Guten Morgen und schönes Wochenende in Sicht! Der Bund will vollautomatische Bescheide per Gesetz erlauben, und Black Forest Labs aus Freiburg steigt offenbar in die Robotik ein. In Großbritannien verliert Getty Images vor Gericht gegen Stability AI.",
+  "deutschland": [
+    {
+      "titel": "Bund will vollautomatische Bescheide per Gesetz erlauben",
+      "zusammenfassung": "Laut Regierung sollen Anträge nach drei Monaten automatisch als genehmigt gelten, und KI darf Massenverfahren entscheiden. Der Bund zieht dabei engere Grenzen als Bayern.",
+      "warum_wichtig": "Bürgerinnen, Bürger und Firmen in Deutschland könnten schneller Bescheide erhalten, teils ohne menschliche Bearbeitung.",
+      "kategorie": "Politik & Regulierung",
+      "quellen": [
+        66
+      ]
+    },
+    {
+      "titel": "Black Forest Labs will offenbar in die Robotik einsteigen",
+      "zusammenfassung": "Das Freiburger KI-Unternehmen Black Forest Labs übernimmt laut Medienberichten das Züricher Robotik-Start-up Mimic Robotics; t3n nennt einen dreistelligen Millionenbetrag, Golem spricht von Verhandlungen. Zudem hat das Unternehmen mit Flung 8B sein erstes Sprachmodell veröffentlicht.",
+      "warum_wichtig": "Eines der wichtigsten deutschen KI-Unternehmen verbreitert sein Geschäft deutlich.",
+      "kategorie": "Wirtschaft & Startups",
+      "quellen": [
+        35,
+        92,
+        28
+      ]
+    },
+    {
+      "titel": "Münchner Firma plant 25-Milliarden-KI-Fabrik in Bulgarien",
+      "zusammenfassung": "Das Münchner Unternehmen Brinell Compute treibt ein KI-Megaprojekt in Bulgarien voran. Geplant ist eine KI-Fabrik mit einem Gigawatt Leistung für 25 Milliarden Euro.",
+      "warum_wichtig": "Das Projekt zeigt, dass große KI-Rechenzentren aus Deutschland heraus eher im europäischen Ausland geplant werden.",
+      "kategorie": "Wirtschaft & Startups",
+      "quellen": [
+        40
+      ]
+    },
+    {
+      "titel": "Leibniz-Preis für Freiburger KI-Forscher Frank Hutter",
+      "zusammenfassung": "Die Deutsche Forschungsgemeinschaft hat Frank Hutter, Professor für Maschinelles Lernen in Freiburg, mit dem Leibniz-Preis ausgezeichnet.",
+      "warum_wichtig": "Die Auszeichnung würdigt deutsche Spitzenforschung im maschinellen Lernen.",
+      "kategorie": "Forschung",
+      "quellen": [
+        55
+      ]
+    }
+  ],
+  "eu": [
+    {
+      "titel": "Britisches Gericht: Modellgewichte sind keine rechtswidrige Kopie",
+      "zusammenfassung": "Getty Images hat seine Berufung im britischen Urheberrechtsstreit gegen Stability AI verloren. Das Berufungsgericht urteilte einstimmig, dass Modellgewichte keine Kopien des Trainingsmaterials enthalten.",
+      "warum_wichtig": "Das Urteil dürfte auch die Urheberrechtsdebatte um KI-Training in Deutschland und der EU beeinflussen.",
+      "kategorie": "Politik & Regulierung",
+      "quellen": [
+        34
+      ]
+    },
+    {
+      "titel": "Macron will europäische KI-Modelle für die Verteidigung",
+      "zusammenfassung": "Frankreichs Präsident Emmanuel Macron drängt darauf, europäische Spitzen-KI-Modelle für die Verteidigung einzusetzen.",
+      "warum_wichtig": "Europa könnte damit eigene KI-Anbieter stärken und unabhängiger von US-Modellen werden.",
+      "kategorie": "Politik & Regulierung",
+      "quellen": [
+        51,
+        12
+      ]
+    },
+    {
+      "titel": "Nscale pausiert Rechenzentrumsbau für Anthropic",
+      "zusammenfassung": "Wegen offener Finanzierung pausiert der Betreiber Nscale den Bau eines Großrechenzentrums in den USA, dessen erster Mieter Anthropic wäre. Laut Sifted lässt Nscale zudem eine Übernahme für 1,65 Milliarden Dollar fallen; ein Grund ist der Sparkurs von Nvidia.",
+      "warum_wichtig": "Der Fall zeigt, dass auch europäische KI-Infrastruktur-Anbieter unter der Nvidia-Krise leiden.",
+      "kategorie": "Wirtschaft & Startups",
+      "quellen": [
+        90,
+        71,
+        84,
+        62
+      ]
+    }
+  ],
+  "welt": [
+    {
+      "titel": "Huang will Chip-Schmuggel mit neuen Regeln stoppen",
+      "zusammenfassung": "Nvidia-Chef Jensen Huang hat zum dritten Mal in diesem Monat vor dem US-Kongress ausgesagt. Nvidia will das Eigentum an KI-Cloud-Systemen künftig behalten, um die Weiterleitung von Chips zu verhindern.",
+      "warum_wichtig": "Strengere Kontrollen könnten auch die Chip-Versorgung europäischer Kunden verändern.",
+      "kategorie": "Wirtschaft & Startups",
+      "quellen": [
+        15,
+        18
+      ]
+    },
+    {
+      "titel": "Claude findet Zwergplaneten-Kandidaten in alten Daten",
+      "zusammenfassung": "Ein Doktorand schickte Anthropics Modell Claude Fable 5.2 auf die Suche nach dem neunten Planeten. Stattdessen fand die KI in unter fünf Stunden einen mutmaßlichen Zwergplaneten in öffentlichen Astronomie-Archiven.",
+      "warum_wichtig": "KI kann Forschenden auch in Europa helfen, vorhandene Datenarchive neu auszuwerten.",
+      "kategorie": "Forschung",
+      "quellen": [
+        48,
+        63
+      ]
+    }
+  ]
+}
