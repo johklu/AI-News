@@ -1,134 +1,118 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und schönes Wochenende! Sorgen um den KI-Boom haben dem DAX eine Verlustwoche beschert, und ein KI-Video verbreitet falsche Unwetterprognosen für Deutschland. Brüssel will Pflichten aus dem AI Act per Digital Omnibus einschränken, und OpenAI bringt mit GPT-6.3 Astra schon das nächste Modell.",
  "deutschland": [
   {
-   "titel": "Personalverantwortliche berichten von KI-Täuschungsversuchen bei Bewerbungen - TAGESKARTE",
-   "zusammenfassung": "Personalverantwortliche berichten von KI-Täuschungsversuchen bei Bewerbungen TAGESKARTE",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Sorgen um KI-Boom drücken den DAX",
+   "zusammenfassung": "Zinssorgen und Ängste um den KI-Boom in den USA schwappen über den Atlantik, der DAX beendet die Woche mit Verlusten. Auslöser ist auch eine geplatzte Finanzierung für ein US-Rechenzentrum, Nvidia muss kräftig Federn lassen.",
+   "warum_wichtig": "Die Zweifel an der Finanzierung des KI-Booms erreichen auch deutsche Anleger und Unternehmen.",
+   "kategorie": "Wirtschaft & Startups",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Video verbreitet falsche Unwetterprognosen für Deutschland",
+   "zusammenfassung": "Laut Correctiv verbreitet ein KI-generiertes Video falsche Unwetterprognosen für Deutschland.",
+   "warum_wichtig": "Gefälschte Warnungen können Menschen verunsichern; offizielle Wetterdienste bleiben die verlässliche Quelle.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEludTdQckVULTRydUVGQjRDQkQzMEVwUXFzVE5DRmN6eU5CQm0xU1lwbDVBaHYwbFEzbU9kODVXdmctbGRpN1doSTY5YXZvLXFTaTcwcVNXVjNSaWQ4Q2hxNmRPb3o3ci1zaFFMUTk0LTFqaFZBcWVtSDFVdUR3NjU3Nm9MUmtnZ1RfNkdmODZuZkZ5X1ZOOGJxemVmWDVmb3RIWi05ZlJ0X0hUTUYwZDNjenZXbEZyd0FBS21lbw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUlLcFRkTUxnbkZyQVdDRUdha19NLW0tTDlhZEhBak1qU2hURjdaX1laVTRXamViamRSWUllX2RydkszcUdIRDhUM2hsV1R0TE5Cd1l0NDFsNmN3RkJVR19oZFZ6Ry1Tc1NXUzRXZUJrQ0tESTczek0tOVJLbzhoMVBzR2NuS1NGWkI0dUJiNGdGOHlkcXk2b2o0ZnJpVk1VVzB2X0Q2WGNVTUlC?oc=5"
     }
    ]
   },
   {
-   "titel": "S&P 500 verzeichnet deutlichen Wochenverlust wegen Inflations- und KI-Sorgen - MarketScreener Deutschland",
-   "zusammenfassung": "S&P 500 verzeichnet deutlichen Wochenverlust wegen Inflations- und KI-Sorgen MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Viele KI-Talente in Deutschland, aber wenige Stellen",
+   "zusammenfassung": "Laut LinkedIn gibt es in Deutschland viele KI-Talente, aber nur wenige passende Stellen für sie.",
+   "warum_wichtig": "Deutschland riskiert, ausgebildete KI-Fachkräfte an das Ausland zu verlieren.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMk1VVXpHcmdGYlpJcTRRY2xmNHc5MmlVR25wM2VWVWtRTGlOM3VBaFJ5SnJIb2hXYTBiemRuX1JzNkhqVHNlSTRaaDFFbU1FUUo0V21aV2lfbkM4cW1sa3poaXBUR284R3A0bWFlTkE4cnV1ZXo5aE5lUzZWT1ZOaFVGQlFtdTZCSV9KS0w3b3NQZFB4VllyMDctVnlsQnkwdTNfVll3TVo4MGhGWGlsUXBkV013aFItMEdDZGkzOGlpYVhUSnBhaFZMQkROVzV4NE1VMWNZQ2c?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQalJmMTFvaHREWDhON0t0VjBTbHM5VXVMcU9sU1BGeFlaUE5ieTZQN01sMTN0YW12ZmlONV9NN2YwcjgxdE1qVHg0VndWelo5dTJreUs1N1JFcHJhWHNBNUxKWnBGcUl5bXRFOFJIbThKdEd2VkxCZHRITXZhTWxMVXFONG96RDl4dXAwalJvLVZkZEloN3JvRFlpaVpPUkh2UkJxR2UwYWVOd2tRNGtmUkNfa0VLN1lIeDV6d2pEaDQzVE1MRUlUcXhpbVBaS3c3?oc=5"
     }
    ]
   },
   {
-   "titel": "Amerikaner sehen KI skeptischer als Deutsche und Japaner - CEO Magazyn",
-   "zusammenfassung": "Amerikaner sehen KI skeptischer als Deutsche und Japaner CEO Magazyn",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Meta sperrt fremde KI-Assistenten in WhatsApp, Deutschland vorerst nicht betroffen",
+   "zusammenfassung": "Meta blockiert fremde KI-Assistenten wie Instinct in WhatsApp, in den USA ab Montag. In Deutschland gilt die Sperre vorerst nicht; zugleich bringt Meta seinen eigenen KI-Agenten Muse in WhatsApp nach Deutschland.",
+   "warum_wichtig": "Wer welche KI in Messengern anbieten darf, ist auch eine Frage für den Wettbewerb in Europa.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ob2tiX0dMczZVaFRUR1Z4YnlYN1VETFFQaWdmY1Fwa0NlXzFtVUZSbkEyUGZLN0tuaVJsNHVfV25taEFuUjg2TGVueG94MVE2MnBCd0VSWHF3S0NoT215YVRUSllZeVhHT1hERnJkbzJ4Q1U?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "1 Billion Dollar futsch: Nvidia-Aktie gibt Kursgewinne nach Huang-Rückkehr komplett ab",
-   "zusammenfassung": "Nach dem überraschenden Comeback des wenige Tage zuvor zurückgetretenen Konzernchefs Jensen Huang hatte Nvidia innerhalb eines Tages eine Billion US-Dollar an Börsenwert gewonnen. Die sind jetzt, drei Wochen später, wieder futsch.",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXhQem9XbnQ1dU1fWWhTb3lpTjZ4ZmFFWGFoYUk1dVVLOFFmS1kyeHZjYkJMdWk0cTdGWWpTRnRocko4RTh3MGQ1U1hYR05qNS1sQ1FzNENBTWR4d2FxTXR2YU85V0d0U2ZCSlVvbWZRai03WjRWMjhzbTgyQmk3a3I3XzVLUG9SZWNsZVFnYXJEX3J4TDg3eF9ZYllHUDMxNkYyY2U1dGxIR1ZEQllCdzhpQ1Npdw?oc=5"
+    },
     {
-     "name": "t3n",
-     "url": "https://t3n.de/news/nvidia-aktie-huang-1778373"
-    }
-   ]
-  },
-  {
-   "titel": "OpenAI startet GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten",
-   "zusammenfassung": "OpenAI veröffentlicht mit GPT-6.3 Astra nicht mal einen Monat nach dem Vorgänger das nächste Modell-Update. Es verarbeitet Ton und Video direkt, ohne Umweg über Transkripte, und kann im neuen persistenten Modus über einen Tag selbstständig arbeiten. Laut Artificial Analysis punktet es beim Preis pro Aufgabe, bleibt aber insgesamt leicht hinter Anthropics Claude Fable 5.2 in der Gesamtbewertung zurück. Der Artikel OpenAI startet GPT-6.3 Astra mit stärkeren Multimedia-Fähigkeiten erschien zuerst…",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGVnR1FFblN3b0JndnpjQ3N0UVVhOEhtTk0yMXFhMklxVmVYVTdoWlZIV3l4T3pqc0w0R3ZPeHJqRnJ3emJCQWpCaFlhTEJNaV9xUnRoMHZjc1gtSTFvT00wcVFlNGRveWJoaVRpR0hVeUlRNzBoM183R3l4YVN5Y2djVTV1dWp2R1Ffb3dHRDJZWkN1dml3TElR?oc=5"
+    },
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xa1kwMzhPbnZGZVA3UEV2TEpoMldGWF9yU05Pd3d2aHF1MkxKU3YxaFdWSXgzYWdzSVVURDdfX2E0cWx3R3N0OExxT2xZeUxTR2JMNlEtZk01bDFrMDFvWHFSQVBZZkNVWk55Vy1Od0hhQQ?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "FIRE Says Two U.S. AI Proposals Could Restrict Open Models, Speech - www.tokenpost.com",
-   "zusammenfassung": "FIRE Says Two U.S. AI Proposals Could Restrict Open Models, Speech www.tokenpost.com",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "EU will AI-Act-Pflichten per Digital Omnibus einschränken",
+   "zusammenfassung": "Die EU will Pflichten aus dem AI Act über den sogenannten Digital Omnibus einschränken. Neue KI-Verbote gelten seit dem 2. Dezember, die Hochrisiko-Pflichten kommen erst 2027.",
+   "warum_wichtig": "Unternehmen in Deutschland und der EU müssen ihre Planung für den AI Act erneut anpassen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44TG92SS1iUGc5cTZPUVVFcG5uMVB3TWtGNDNPN2hZU3pkTVB1NklDZWY2TldWVmpQWm0zdFJIdVhrRXpkbzFCTHRzQjE2NDQzX2VBWTdQeHQ4Q3c?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "FIRE warns SAFE AI and TRACE acts threaten open-source AI and anonymous speech - Crypto Briefing",
-   "zusammenfassung": "FIRE warns SAFE AI and TRACE acts threaten open-source AI and anonymous speech Crypto Briefing",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbjdQRklvRG5YUlJKVFpUVVhjem51Wm5xaG9yZnJOXzFXQU1qZkF0SW10MjZReDlXdE4xMEFWR3VUbDd6SVR3djhMb29mSFJ1TzQxWHU3UnM3cnhKQ2J3b0FHSmpDUXdUT0ZmLWhPaFpnYTc0NDRGMzJOVFk3enhzMFFUS3VabS1FaHNxbk5qTml2NHdNX3QwSzJOd1RWWEZjS1FyQ0xFOS1WS3BkbzNDM0RIMk83OW8?oc=5"
+    },
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUNTNvSVduM1FCNnNDVzBEY3lVWEV4dHllZVRGaXJ1czY2dDltSC1vZ2p4OGNuajkweFROR1haRGxZOVlJSHlIVklpbDltMUZ4TUdYLVVFeUNTbDhUeG10UTNfTXNhMnFydnZaU0hVLTVaSnkzTnRfTg?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Artificial Intelligence in Education – UniLodz in the European AI Academy Project - Uniwersytet Łódzki",
-   "zusammenfassung": "Artificial Intelligence in Education – UniLodz in the European AI Academy Project Uniwersytet Łódzki",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUUgzMTlpUmphLVlpYUdqNVdiZHhMd25nQVQzcXZhMS1nYVZPOW1TaTRwcTJGVG5KNTRRcmhTdlZhWjl6bDZTLXZRTUdNNm5ReWtKeXhGQWxabnBFQUpJdDBLNnB3SEs0LXFXalBkZ2N3Y1FfUm8wYzRORjBub3ZTdy1lNFoxZ19rNHc?oc=5"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdExYVzJnSXlvWEtFUGc0R1pnUk85dGYxOWItUmZOdmF1OGFIQk9CWXdweUtUM09FUlItQlRmenpDYkE0NGt3QUhPeVlFYjh5NkQ3cmdWWVc5Y3JTMDVGWGhMV3htVkdTeXUtUHA3U0tyckFKSklZWHo0VWNzOTEwY0hIckU4Ynd3MmJhd3hJUnBmLUIwZ09oN3lkdlBRejUtWDdOZC1BckI?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "zusammenfassung": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "OpenAI bringt GPT-6.3 Astra mit Ton- und Videoverständnis",
+   "zusammenfassung": "Nicht einmal einen Monat nach dem Vorgänger veröffentlicht OpenAI mit GPT-6.3 Astra ein neues, effizienteres Spitzenmodell. Es verarbeitet laut OpenAI erstmals Ton und Video direkt, ohne Umweg über Transkripte.",
+   "warum_wichtig": "Das Tempo neuer Modelle setzt auch europäische Anbieter unter Druck.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
     }
    ]
   },
   {
-   "titel": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "zusammenfassung": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Anthropic stuft Risiko automatisierter KI-Forschung hoch",
+   "zusammenfassung": "Anthropic sieht seine interne Warnschwelle für automatisierte KI-Forschung anhand von Fortschritten mit dem internen „Model 7“ überschritten. Modelle bringen demnach bereits erste Verbesserungen eigenständig bis zur Einsatzreife.",
+   "warum_wichtig": "Die Einschätzung dürfte die Debatte über Sicherheitsregeln für KI auch in Europa befeuern.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/"
     }
    ]
   }
  ],
  "datum": "2026-12-12",
- "erstellt": "2026-12-12T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-12T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
