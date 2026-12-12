@@ -1,0 +1,38 @@
+{
+  "stand": "2026-12-12T05:41:44+00:00",
+  "lage": "Guten Morgen und schönes Wochenende! Sorgen um den KI-Boom haben dem DAX eine Verlustwoche beschert, und ein KI-Video verbreitet falsche Unwetterprognosen für Deutschland. Brüssel will Pflichten aus dem AI Act per Digital Omnibus einschränken, und OpenAI bringt mit GPT-6.3 Astra schon das nächste Modell.",
+  "deutschland": [
+    {"titel": "Sorgen um KI-Boom drücken den DAX",
+     "zusammenfassung": "Zinssorgen und Ängste um den KI-Boom in den USA schwappen über den Atlantik, der DAX beendet die Woche mit Verlusten. Auslöser ist auch eine geplatzte Finanzierung für ein US-Rechenzentrum, Nvidia muss kräftig Federn lassen.",
+     "warum_wichtig": "Die Zweifel an der Finanzierung des KI-Booms erreichen auch deutsche Anleger und Unternehmen.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [28, 61]},
+    {"titel": "KI-Video verbreitet falsche Unwetterprognosen für Deutschland",
+     "zusammenfassung": "Laut Correctiv verbreitet ein KI-generiertes Video falsche Unwetterprognosen für Deutschland.",
+     "warum_wichtig": "Gefälschte Warnungen können Menschen verunsichern; offizielle Wetterdienste bleiben die verlässliche Quelle.",
+     "kategorie": "Gesellschaft", "quellen": [57]},
+    {"titel": "Viele KI-Talente in Deutschland, aber wenige Stellen",
+     "zusammenfassung": "Laut LinkedIn gibt es in Deutschland viele KI-Talente, aber nur wenige passende Stellen für sie.",
+     "warum_wichtig": "Deutschland riskiert, ausgebildete KI-Fachkräfte an das Ausland zu verlieren.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [59]},
+    {"titel": "Meta sperrt fremde KI-Assistenten in WhatsApp, Deutschland vorerst nicht betroffen",
+     "zusammenfassung": "Meta blockiert fremde KI-Assistenten wie Instinct in WhatsApp, in den USA ab Montag. In Deutschland gilt die Sperre vorerst nicht; zugleich bringt Meta seinen eigenen KI-Agenten Muse in WhatsApp nach Deutschland.",
+     "warum_wichtig": "Wer welche KI in Messengern anbieten darf, ist auch eine Frage für den Wettbewerb in Europa.",
+     "kategorie": "Produkte & Modelle", "quellen": [55, 76, 26]}
+  ],
+  "eu": [
+    {"titel": "EU will AI-Act-Pflichten per Digital Omnibus einschränken",
+     "zusammenfassung": "Die EU will Pflichten aus dem AI Act über den sogenannten Digital Omnibus einschränken. Neue KI-Verbote gelten seit dem 2. Dezember, die Hochrisiko-Pflichten kommen erst 2027.",
+     "warum_wichtig": "Unternehmen in Deutschland und der EU müssen ihre Planung für den AI Act erneut anpassen.",
+     "kategorie": "Politik & Regulierung", "quellen": [84, 68]}
+  ],
+  "welt": [
+    {"titel": "OpenAI bringt GPT-6.3 Astra mit Ton- und Videoverständnis",
+     "zusammenfassung": "Nicht einmal einen Monat nach dem Vorgänger veröffentlicht OpenAI mit GPT-6.3 Astra ein neues, effizienteres Spitzenmodell. Es verarbeitet laut OpenAI erstmals Ton und Video direkt, ohne Umweg über Transkripte.",
+     "warum_wichtig": "Das Tempo neuer Modelle setzt auch europäische Anbieter unter Druck.",
+     "kategorie": "Produkte & Modelle", "quellen": [16, 11]},
+    {"titel": "Anthropic stuft Risiko automatisierter KI-Forschung hoch",
+     "zusammenfassung": "Anthropic sieht seine interne Warnschwelle für automatisierte KI-Forschung anhand von Fortschritten mit dem internen „Model 7“ überschritten. Modelle bringen demnach bereits erste Verbesserungen eigenständig bis zur Einsatzreife.",
+     "warum_wichtig": "Die Einschätzung dürfte die Debatte über Sicherheitsregeln für KI auch in Europa befeuern.",
+     "kategorie": "Sicherheit", "quellen": [67]}
+  ]
+}
