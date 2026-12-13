@@ -1,0 +1,34 @@
+{
+  "stand": "2026-12-13T05:41:44+00:00",
+  "lage": "Guten Morgen und einen ruhigen dritten Advent! In Deutschland sind derzeit 33 Mega-Rechenzentren geplant, viele davon in Brandenburg. Großbritanniens AI Security Institute legt erstmals Leitlinien für Entwickler von Spitzen-KI vor, und OpenAI verfehlt laut Wall Street Journal fast alle Ziele im November.",
+  "deutschland": [
+    {"titel": "33 Mega-Rechenzentren in Deutschland geplant, viele in Brandenburg",
+     "zusammenfassung": "In Deutschland sind derzeit 33 Mega-Rechenzentren geplant, viele davon in Brandenburg, das sich zu einem der wichtigsten Standorte entwickelt. Die NZZ beschreibt, wie Deutschland mit Gigazentren im Osten zur KI-Großmacht werden soll.",
+     "warum_wichtig": "Die Standortwahl entscheidet über Strombedarf, Arbeitsplätze und Deutschlands Rolle im KI-Wettbewerb.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [21, 0]},
+    {"titel": "KI-Forschung: Deutschland sät, andere ernten",
+     "zusammenfassung": "Laut Capital leistet Deutschland viel KI-Forschung, die wirtschaftlichen Früchte ernten aber andere. Beim Treffen der KI-Elite bleiben deutsche Firmen demnach fast unsichtbar.",
+     "warum_wichtig": "Ohne mehr Umsetzung in Produkte droht Deutschland trotz guter Forschung den Anschluss zu verlieren.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [38, 41]},
+    {"titel": "Telekom schließt Rahmenvertrag für KI-Drohnenabwehr",
+     "zusammenfassung": "Die Deutsche Telekom hat einen Rahmenvertrag für eine KI-gestützte Drohnenabwehr abgeschlossen.",
+     "warum_wichtig": "KI wird auch in Deutschland zunehmend für den Schutz vor Drohnen eingesetzt.",
+     "kategorie": "Sicherheit", "quellen": [1]}
+  ],
+  "eu": [
+    {"titel": "Britisches AI Security Institute legt Leitlinien für Spitzen-KI vor",
+     "zusammenfassung": "Das britische AI Security Institute legt erstmals drei technische Leitlinien vor. Sie machen Entwicklern von Frontier-KI konkrete Vorgaben zu Monitoring, Transparenz und Risikodokumentation.",
+     "warum_wichtig": "Die britischen Vorgaben könnten auch die Umsetzung des AI Act in der EU beeinflussen.",
+     "kategorie": "Politik & Regulierung", "quellen": [16]}
+  ],
+  "welt": [
+    {"titel": "OpenAI verfehlt im November fast alle Ziele",
+     "zusammenfassung": "OpenAI hat laut Wall Street Journal im November fast alle Quartalsziele verfehlt, im Geschäftskundensegment um 42 Prozent. Hauptgrund sei der schwache Start von GPT-6.2 Astra; an den Börsenplänen hält das Unternehmen fest.",
+     "warum_wichtig": "Die Schwäche des größten KI-Anbieters nährt Zweifel am KI-Boom, die auch europäische Märkte spüren.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [25, 13]},
+    {"titel": "Ehemalige Sicherheitsforscher von OpenAI und Anthropic werben für Gesetze",
+     "zusammenfassung": "Frühere Sicherheitsmitarbeiter von OpenAI und Anthropic setzen sich für Gesetze ein, die die Entwicklung von Spitzen-KI verlangsamen sollen. Sie argumentieren, der Wettbewerbsdruck in den Laboren habe die Sicherheitsarbeit untergraben.",
+     "warum_wichtig": "Die Warnungen aus dem Inneren der Labore stärken auch in Europa die Argumente für strenge KI-Regeln.",
+     "kategorie": "Politik & Regulierung", "quellen": [10, 9, 2]}
+  ]
+}
