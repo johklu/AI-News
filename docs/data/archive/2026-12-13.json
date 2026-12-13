@@ -1,12 +1,16 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und einen ruhigen dritten Advent! In Deutschland sind derzeit 33 Mega-Rechenzentren geplant, viele davon in Brandenburg. Großbritanniens AI Security Institute legt erstmals Leitlinien für Entwickler von Spitzen-KI vor, und OpenAI verfehlt laut Wall Street Journal fast alle Ziele im November.",
  "deutschland": [
   {
-   "titel": "Kleinvieh im Westen, Gigazentren im Osten: wie Deutschland zu einer KI-Grossmacht werden soll - NZZ",
-   "zusammenfassung": "Kleinvieh im Westen, Gigazentren im Osten: wie Deutschland zu einer KI-Grossmacht werden soll NZZ",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "33 Mega-Rechenzentren in Deutschland geplant, viele in Brandenburg",
+   "zusammenfassung": "In Deutschland sind derzeit 33 Mega-Rechenzentren geplant, viele davon in Brandenburg, das sich zu einem der wichtigsten Standorte entwickelt. Die NZZ beschreibt, wie Deutschland mit Gigazentren im Osten zur KI-Großmacht werden soll.",
+   "warum_wichtig": "Die Standortwahl entscheidet über Strombedarf, Arbeitsplätze und Deutschlands Rolle im KI-Wettbewerb.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rUzJzTFZXU01aSlNZNWNYdXJXTmxLUXVic05ZWlpMRUhDeHhvZnZteUZqYUloMzQtZnZHWGViMm44UjQ2b0ZqTHJQVGROV2VBTnc?oc=5"
+    },
     {
      "name": "Google News (KI Deutschland)",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUVSY1cyTmVBQ0VQeWVtQzZrbzE3N1pYcl84ZlY5dXRrSDFmcnlmODAyc1JWNGVLOHBKYVlzU3ZJUjRYMW5IbGNRYW1lUWlwTVNfNjI4eHdONzRacUVxOHpCVVRCcVVXQTZfWnhWdWNvNWxlTjBPNEtVc0JVNS1LZndiREFWMC15NlYwZEFyaVh3LXozYzdmR3NiSUYxVHFjQ1YzUDJHc0FESjFEWFMxU0taUmJnVzJFRTJBcTlybXlNYmV6dFhMVE1GRXZPWTEtYTRTbTQtSDYzSEk?oc=5"
@@ -14,121 +18,89 @@
    ]
   },
   {
-   "titel": "Deutsche Telekom Aktie: Rahmenvertrag für KI-Drohnenabwehr steht - Börse Global",
-   "zusammenfassung": "Deutsche Telekom Aktie: Rahmenvertrag für KI-Drohnenabwehr steht Börse Global",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KI-Forschung: Deutschland sät, andere ernten",
+   "zusammenfassung": "Laut Capital leistet Deutschland viel KI-Forschung, die wirtschaftlichen Früchte ernten aber andere. Beim Treffen der KI-Elite bleiben deutsche Firmen demnach fast unsichtbar.",
+   "warum_wichtig": "Ohne mehr Umsetzung in Produkte droht Deutschland trotz guter Forschung den Anschluss zu verlieren.",
+   "kategorie": "Wirtschaft & Startups",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDVfcHdlZ3ZINnNlSXNPZi1GVUZCTEFwbHUzeW1NckI5U044YWlySDFyVWtaVXpQMVVncE1uMWFiMnQ0V0pKQklLMEQ1YUU1a09HbnFiVXJFWTFSUzlCNlQ2OG01d3N4Ql9VeS0wUUpMT2pXVkswdzROVEp0VTBlYTZzNUI2SEhVdlhRVTNPY1ExT2VvOHpEeU13ajNLaXh4MGNqdjBEV0I2YnlwTkRub3o1Z0ZmZw?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW5CMXVkbS1CTHZ6ZkdYUUtjMHZfNHlfTUdFcmFiZVl6eGVwQzdhQ3lCR1BGaVhBWmt4UWF1cUd0X2ZISTNYS3hnZ09zdUhvaFBKNVZtaXJ3eDl0OUZab1lEd254TDZpYVlhY3NNSHlYcGdIR2hTR0VHclZuNXd3TXhBbGhtNEhqR2JtRFdyR0JrU09UWHdabjI0d1RHUkZxNDY2U0VtYmNpb3pZMXc?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Telekom schließt Rahmenvertrag für KI-Drohnenabwehr",
+   "zusammenfassung": "Die Deutsche Telekom hat einen Rahmenvertrag für eine KI-gestützte Drohnenabwehr abgeschlossen.",
+   "warum_wichtig": "KI wird auch in Deutschland zunehmend für den Schutz vor Drohnen eingesetzt.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdTg3UURENHJkODJJVVZsMGwyWTQzd2w3Z3dLakNxLTJmcHl6YjlhaXQ5R1lJcS13VXhCcmttZDRsQzlJM3pET2xLcGt6N2VpOHFtVzNBdTNRb185VjFYLWFhdWZaU3h0c21xVk1jdXlqWmtPcDNPWFBHS1A4YzUxc0dERDdEUElCczZYQjU4U2paMDlmaGZpa08yOUpaS0hnc2c?oc=5"
     }
    ]
-  },
-  {
-   "titel": "Neues KI-Modell von Deepmind: Wie Googles Alphafold die Kommunikation in unseren Zellen kartiert",
-   "zusammenfassung": "Die räumliche Form von Millionen Proteinen ist in wissenschaftlichen Datenbanken heute bereits erfasst. Welches Molekül diese Bausteine im Gewebe gezielt aktiviert oder bremst, ist an fast allen bekannten Schaltstellen bislang offen.",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "t3n",
-     "url": "https://t3n.de/news/alphafold-kinome-google-deepmind-zellsignale-1778414"
-    }
-   ]
-  },
-  {
-   "titel": "OpenAI erklärt \"Persistenten Modus\" in Codex: GPT-6.3 Astra soll ohne ständige Prompts weiterarbeiten",
-   "zusammenfassung": "OpenAI erklärt in einer Dokumentation, wie der „Persistente Modus“ in Codex mit GPT-6.3 Astra mehrstufige Projekte ohne ständige neue Prompts abarbeiten soll. Von App-Migrationen bis zu 3D-Szenen iteriert das System eigenständig weiter und pausiert im „Resting“-Status ohne Token-Verbrauch. Die Kehrseite: Bei bestimmten Aufgaben erreichen Nutzer ihre Nutzungslimits möglicherweise schneller. Der Artikel OpenAI erklärt \"Persistenten Modus\" in Codex: GPT-6.3 Astra soll ohne ständige Prompts…",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/"
-    }
-   ]
-  },
-  {
-   "titel": "WhatsApp mit neuem Symbol: Was die kleine Figur bedeutet - CHIP",
-   "zusammenfassung": "WhatsApp mit neuem Symbol: Was die kleine Figur bedeutet CHIP",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFBvc3ZrRUliaDFLaFdKdGFaWWppd0FiMjQxd2FGT0tGeE8xcndfbVdCT1B6WlI3cVlwUl9XR1ZBVjRrNF91RnFQZnFXTV9adENfMi11TGQtbFVqOF9KOWltUUVxWFhISHRoUFd5T3hmWE8wWXk1XzE1eGNQbWFJYjJpOVFDSHNuUVoxZ0Y2V3lBdlFSejdzdnpYZkNNRUpRNUN0ZDJwSGswdXlSZzNkbEMtTy1pZjJHUUE4TmZDdkY1RkF3bHlvcFdzcw?oc=5"
-    }
-   ]
   }
  ],
  "eu": [
   {
-   "titel": "Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills - AI Weekly",
-   "zusammenfassung": "Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills AI Weekly",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Britisches AI Security Institute legt Leitlinien für Spitzen-KI vor",
+   "zusammenfassung": "Das britische AI Security Institute legt erstmals drei technische Leitlinien vor. Sie machen Entwicklern von Frontier-KI konkrete Vorgaben zu Monitoring, Transparenz und Risikodokumentation.",
+   "warum_wichtig": "Die britischen Vorgaben könnten auch die Umsetzung des AI Act in der EU beeinflussen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYU1rMV9BTC1CQnYxcTZ6M1ZKOVdnTzJoNVlyNlpqZHVXUmp1bzdsY3lwV2FidTVMcHFfMzVGcVYzUi0wQW1hSVRvOTdfNkljeVZpVWVLa005ZTNPc3FSSU9kZ1J1R1B3NW5RUnA1TVctUWd2R0FpcnR2TDZEbW1jUTZwaHRjM2dldFZHQ09IeUtqUWNIbVZiajI0TVY?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "OpenAI und Anthropic: Forderungen nach KI-Regulierung - KarloBag.eu",
-   "zusammenfassung": "OpenAI und Anthropic: Forderungen nach KI-Regulierung KarloBag.eu",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNFBCaTVhRGVzS3N2ZVEzNXdzbk1QaDgzaVhpaWRVR0JvZWZveTRYd21Ka1RrQUN2dXkyejllaHJTSFdTSUFWckFSRURuY2ZMMDBrT3RyNEZlMG45UUl0TmxnUldCaVZ6em9WNkN4UGE5bEc0SURCT2pIaG1xRWxvNV9WS0tQQUN4UENybmZmc3FzQVJFeVpkV21EVkxGVTRrRkZYTUFOZUh0ZEJ3UzhkcG9vc0REc3hYSnc?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "ChatGPT und Codex: OpenAI bündelt Nutzungskontingent ab Dezember 2026 - BornCity",
-   "zusammenfassung": "ChatGPT und Codex: OpenAI bündelt Nutzungskontingent ab Dezember 2026 BornCity",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3U1SS0xNmpnZHRDMGlneE00dEZzZ19iZzk5dG14M2hZeVlTQnZ0X0ZpR3ZNNDZQUXU0R01Cc1pwOWsydzFyUnZBdkFMdmszWW54ejFuYkNha2tXLWR1MDRaUUIxU0JkV1FWQm1BQmlWMjZoUDZ1YTFxelN0a1l2M0tJRHo0cUNicDl3SFdjODJxbkUxdmFXV2xGbDg?oc=5"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/britisches-sicherheitsinstitut-will-ki-entwickler-zu-mehr-transparenz-und-kontrolle-verpflichten/"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Google may have paused its work with data labeling startup Mercor",
-   "zusammenfassung": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "OpenAI verfehlt im November fast alle Ziele",
+   "zusammenfassung": "OpenAI hat laut Wall Street Journal im November fast alle Quartalsziele verfehlt, im Geschäftskundensegment um 42 Prozent. Hauptgrund sei der schwache Start von GPT-6.2 Astra; an den Börsenplänen hält das Unternehmen fest.",
+   "warum_wichtig": "Die Schwäche des größten KI-Anbieters nährt Zweifel am KI-Boom, die auch europäische Märkte spüren.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/openai-verfehlt-im-november-fast-alle-quartalsziele-will-aber-dennoch-zeitnah-an-die-boerse/"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
     }
    ]
   },
   {
-   "titel": "Researchers derailed AI cyberattacks with video games",
-   "zusammenfassung": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Ehemalige Sicherheitsforscher von OpenAI und Anthropic werben für Gesetze",
+   "zusammenfassung": "Frühere Sicherheitsmitarbeiter von OpenAI und Anthropic setzen sich für Gesetze ein, die die Entwicklung von Spitzen-KI verlangsamen sollen. Sie argumentieren, der Wettbewerbsdruck in den Laboren habe die Sicherheitsarbeit untergraben.",
+   "warum_wichtig": "Die Warnungen aus dem Inneren der Labore stärken auch in Europa die Argumente für strenge KI-Regeln.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVmdTV0ME5IWVQ0MjJCbEdoZk5fTFMtdUJybzRPNUFJY3JqR2FSaUlMZlFieHUzX1lIU3ZjXzUwWTYwQ004RTRGTFVwQzhod01BMW5HUTRRa2VoeUNmbEZia0g2WXp6QUtNQUJtYl9BT0ZrMUhWckNrMXhXYXEzWEM2aC1rZDBTUko5WE5MWmpOYkE0NnhRU1JYMHM2WUxrSm8wcUhLa1A2WWNBbGc?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYU1rMV9BTC1CQnYxcTZ6M1ZKOVdnTzJoNVlyNlpqZHVXUmp1bzdsY3lwV2FidTVMcHFfMzVGcVYzUi0wQW1hSVRvOTdfNkljeVZpVWVLa005ZTNPc3FSSU9kZ1J1R1B3NW5RUnA1TVctUWd2R0FpcnR2TDZEbW1jUTZwaHRjM2dldFZHQ09IeUtqUWNIbVZiajI0TVY?oc=5"
     }
    ]
   }
  ],
  "datum": "2026-12-13",
- "erstellt": "2026-12-13T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-13T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 72,
  "feeds": {
   "The Decoder": "9 Meldungen",
