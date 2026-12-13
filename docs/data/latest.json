@@ -1,134 +1,150 @@
 {
- "lage": "Guten Morgen und schönes Wochenende! Sorgen um den KI-Boom haben dem DAX eine Verlustwoche beschert, und ein KI-Video verbreitet falsche Unwetterprognosen für Deutschland. Brüssel will Pflichten aus dem AI Act per Digital Omnibus einschränken, und OpenAI bringt mit GPT-6.3 Astra schon das nächste Modell.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Sorgen um KI-Boom drücken den DAX",
-   "zusammenfassung": "Zinssorgen und Ängste um den KI-Boom in den USA schwappen über den Atlantik, der DAX beendet die Woche mit Verlusten. Auslöser ist auch eine geplatzte Finanzierung für ein US-Rechenzentrum, Nvidia muss kräftig Federn lassen.",
-   "warum_wichtig": "Die Zweifel an der Finanzierung des KI-Booms erreichen auch deutsche Anleger und Unternehmen.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "Kleinvieh im Westen, Gigazentren im Osten: wie Deutschland zu einer KI-Grossmacht werden soll - NZZ",
+   "zusammenfassung": "Kleinvieh im Westen, Gigazentren im Osten: wie Deutschland zu einer KI-Grossmacht werden soll NZZ",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html"
-    },
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUVSY1cyTmVBQ0VQeWVtQzZrbzE3N1pYcl84ZlY5dXRrSDFmcnlmODAyc1JWNGVLOHBKYVlzU3ZJUjRYMW5IbGNRYW1lUWlwTVNfNjI4eHdONzRacUVxOHpCVVRCcVVXQTZfWnhWdWNvNWxlTjBPNEtVc0JVNS1LZndiREFWMC15NlYwZEFyaVh3LXozYzdmR3NiSUYxVHFjQ1YzUDJHc0FESjFEWFMxU0taUmJnVzJFRTJBcTlybXlNYmV6dFhMVE1GRXZPWTEtYTRTbTQtSDYzSEk?oc=5"
     }
    ]
   },
   {
-   "titel": "KI-Video verbreitet falsche Unwetterprognosen für Deutschland",
-   "zusammenfassung": "Laut Correctiv verbreitet ein KI-generiertes Video falsche Unwetterprognosen für Deutschland.",
-   "warum_wichtig": "Gefälschte Warnungen können Menschen verunsichern; offizielle Wetterdienste bleiben die verlässliche Quelle.",
-   "kategorie": "Gesellschaft",
+   "titel": "Deutsche Telekom Aktie: Rahmenvertrag für KI-Drohnenabwehr steht - Börse Global",
+   "zusammenfassung": "Deutsche Telekom Aktie: Rahmenvertrag für KI-Drohnenabwehr steht Börse Global",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUlLcFRkTUxnbkZyQVdDRUdha19NLW0tTDlhZEhBak1qU2hURjdaX1laVTRXamViamRSWUllX2RydkszcUdIRDhUM2hsV1R0TE5Cd1l0NDFsNmN3RkJVR19oZFZ6Ry1Tc1NXUzRXZUJrQ0tESTczek0tOVJLbzhoMVBzR2NuS1NGWkI0dUJiNGdGOHlkcXk2b2o0ZnJpVk1VVzB2X0Q2WGNVTUlC?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdTg3UURENHJkODJJVVZsMGwyWTQzd2w3Z3dLakNxLTJmcHl6YjlhaXQ5R1lJcS13VXhCcmttZDRsQzlJM3pET2xLcGt6N2VpOHFtVzNBdTNRb185VjFYLWFhdWZaU3h0c21xVk1jdXlqWmtPcDNPWFBHS1A4YzUxc0dERDdEUElCczZYQjU4U2paMDlmaGZpa08yOUpaS0hnc2c?oc=5"
     }
    ]
   },
   {
-   "titel": "Viele KI-Talente in Deutschland, aber wenige Stellen",
-   "zusammenfassung": "Laut LinkedIn gibt es in Deutschland viele KI-Talente, aber nur wenige passende Stellen für sie.",
-   "warum_wichtig": "Deutschland riskiert, ausgebildete KI-Fachkräfte an das Ausland zu verlieren.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "Neues KI-Modell von Deepmind: Wie Googles Alphafold die Kommunikation in unseren Zellen kartiert",
+   "zusammenfassung": "Die räumliche Form von Millionen Proteinen ist in wissenschaftlichen Datenbanken heute bereits erfasst. Welches Molekül diese Bausteine im Gewebe gezielt aktiviert oder bremst, ist an fast allen bekannten Schaltstellen bislang offen.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQalJmMTFvaHREWDhON0t0VjBTbHM5VXVMcU9sU1BGeFlaUE5ieTZQN01sMTN0YW12ZmlONV9NN2YwcjgxdE1qVHg0VndWelo5dTJreUs1N1JFcHJhWHNBNUxKWnBGcUl5bXRFOFJIbThKdEd2VkxCZHRITXZhTWxMVXFONG96RDl4dXAwalJvLVZkZEloN3JvRFlpaVpPUkh2UkJxR2UwYWVOd2tRNGtmUkNfa0VLN1lIeDV6d2pEaDQzVE1MRUlUcXhpbVBaS3c3?oc=5"
+     "name": "t3n",
+     "url": "https://t3n.de/news/alphafold-kinome-google-deepmind-zellsignale-1778414"
     }
    ]
   },
   {
-   "titel": "Meta sperrt fremde KI-Assistenten in WhatsApp, Deutschland vorerst nicht betroffen",
-   "zusammenfassung": "Meta blockiert fremde KI-Assistenten wie Instinct in WhatsApp, in den USA ab Montag. In Deutschland gilt die Sperre vorerst nicht; zugleich bringt Meta seinen eigenen KI-Agenten Muse in WhatsApp nach Deutschland.",
-   "warum_wichtig": "Wer welche KI in Messengern anbieten darf, ist auch eine Frage für den Wettbewerb in Europa.",
-   "kategorie": "Produkte & Modelle",
+   "titel": "OpenAI erklärt \"Persistenten Modus\" in Codex: GPT-6.3 Astra soll ohne ständige Prompts weiterarbeiten",
+   "zusammenfassung": "OpenAI erklärt in einer Dokumentation, wie der „Persistente Modus“ in Codex mit GPT-6.3 Astra mehrstufige Projekte ohne ständige neue Prompts abarbeiten soll. Von App-Migrationen bis zu 3D-Szenen iteriert das System eigenständig weiter und pausiert im „Resting“-Status ohne Token-Verbrauch. Die Kehrseite: Bei bestimmten Aufgaben erreichen Nutzer ihre Nutzungslimits möglicherweise schneller. Der Artikel OpenAI erklärt \"Persistenten Modus\" in Codex: GPT-6.3 Astra soll ohne ständige Prompts…",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/"
+    }
+   ]
+  },
+  {
+   "titel": "WhatsApp mit neuem Symbol: Was die kleine Figur bedeutet - CHIP",
+   "zusammenfassung": "WhatsApp mit neuem Symbol: Was die kleine Figur bedeutet CHIP",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXhQem9XbnQ1dU1fWWhTb3lpTjZ4ZmFFWGFoYUk1dVVLOFFmS1kyeHZjYkJMdWk0cTdGWWpTRnRocko4RTh3MGQ1U1hYR05qNS1sQ1FzNENBTWR4d2FxTXR2YU85V0d0U2ZCSlVvbWZRai03WjRWMjhzbTgyQmk3a3I3XzVLUG9SZWNsZVFnYXJEX3J4TDg3eF9ZYllHUDMxNkYyY2U1dGxIR1ZEQllCdzhpQ1Npdw?oc=5"
-    },
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGVnR1FFblN3b0JndnpjQ3N0UVVhOEhtTk0yMXFhMklxVmVYVTdoWlZIV3l4T3pqc0w0R3ZPeHJqRnJ3emJCQWpCaFlhTEJNaV9xUnRoMHZjc1gtSTFvT00wcVFlNGRveWJoaVRpR0hVeUlRNzBoM183R3l4YVN5Y2djVTV1dWp2R1Ffb3dHRDJZWkN1dml3TElR?oc=5"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xa1kwMzhPbnZGZVA3UEV2TEpoMldGWF9yU05Pd3d2aHF1MkxKU3YxaFdWSXgzYWdzSVVURDdfX2E0cWx3R3N0OExxT2xZeUxTR2JMNlEtZk01bDFrMDFvWHFSQVBZZkNVWk55Vy1Od0hhQQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFBvc3ZrRUliaDFLaFdKdGFaWWppd0FiMjQxd2FGT0tGeE8xcndfbVdCT1B6WlI3cVlwUl9XR1ZBVjRrNF91RnFQZnFXTV9adENfMi11TGQtbFVqOF9KOWltUUVxWFhISHRoUFd5T3hmWE8wWXk1XzE1eGNQbWFJYjJpOVFDSHNuUVoxZ0Y2V3lBdlFSejdzdnpYZkNNRUpRNUN0ZDJwSGswdXlSZzNkbEMtTy1pZjJHUUE4TmZDdkY1RkF3bHlvcFdzcw?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "EU will AI-Act-Pflichten per Digital Omnibus einschränken",
-   "zusammenfassung": "Die EU will Pflichten aus dem AI Act über den sogenannten Digital Omnibus einschränken. Neue KI-Verbote gelten seit dem 2. Dezember, die Hochrisiko-Pflichten kommen erst 2027.",
-   "warum_wichtig": "Unternehmen in Deutschland und der EU müssen ihre Planung für den AI Act erneut anpassen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills - AI Weekly",
+   "zusammenfassung": "Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills AI Weekly",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYU1rMV9BTC1CQnYxcTZ6M1ZKOVdnTzJoNVlyNlpqZHVXUmp1bzdsY3lwV2FidTVMcHFfMzVGcVYzUi0wQW1hSVRvOTdfNkljeVZpVWVLa005ZTNPc3FSSU9kZ1J1R1B3NW5RUnA1TVctUWd2R0FpcnR2TDZEbW1jUTZwaHRjM2dldFZHQ09IeUtqUWNIbVZiajI0TVY?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "OpenAI und Anthropic: Forderungen nach KI-Regulierung - KarloBag.eu",
+   "zusammenfassung": "OpenAI und Anthropic: Forderungen nach KI-Regulierung KarloBag.eu",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbjdQRklvRG5YUlJKVFpUVVhjem51Wm5xaG9yZnJOXzFXQU1qZkF0SW10MjZReDlXdE4xMEFWR3VUbDd6SVR3djhMb29mSFJ1TzQxWHU3UnM3cnhKQ2J3b0FHSmpDUXdUT0ZmLWhPaFpnYTc0NDRGMzJOVFk3enhzMFFUS3VabS1FaHNxbk5qTml2NHdNX3QwSzJOd1RWWEZjS1FyQ0xFOS1WS3BkbzNDM0RIMk83OW8?oc=5"
-    },
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNFBCaTVhRGVzS3N2ZVEzNXdzbk1QaDgzaVhpaWRVR0JvZWZveTRYd21Ka1RrQUN2dXkyejllaHJTSFdTSUFWckFSRURuY2ZMMDBrT3RyNEZlMG45UUl0TmxnUldCaVZ6em9WNkN4UGE5bEc0SURCT2pIaG1xRWxvNV9WS0tQQUN4UENybmZmc3FzQVJFeVpkV21EVkxGVTRrRkZYTUFOZUh0ZEJ3UzhkcG9vc0REc3hYSnc?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "ChatGPT und Codex: OpenAI bündelt Nutzungskontingent ab Dezember 2026 - BornCity",
+   "zusammenfassung": "ChatGPT und Codex: OpenAI bündelt Nutzungskontingent ab Dezember 2026 BornCity",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
     {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdExYVzJnSXlvWEtFUGc0R1pnUk85dGYxOWItUmZOdmF1OGFIQk9CWXdweUtUM09FUlItQlRmenpDYkE0NGt3QUhPeVlFYjh5NkQ3cmdWWVc5Y3JTMDVGWGhMV3htVkdTeXUtUHA3U0tyckFKSklZWHo0VWNzOTEwY0hIckU4Ynd3MmJhd3hJUnBmLUIwZ09oN3lkdlBRejUtWDdOZC1BckI?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3U1SS0xNmpnZHRDMGlneE00dEZzZ19iZzk5dG14M2hZeVlTQnZ0X0ZpR3ZNNDZQUXU0R01Cc1pwOWsydzFyUnZBdkFMdmszWW54ejFuYkNha2tXLWR1MDRaUUIxU0JkV1FWQm1BQmlWMjZoUDZ1YTFxelN0a1l2M0tJRHo0cUNicDl3SFdjODJxbkUxdmFXV2xGbDg?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "OpenAI bringt GPT-6.3 Astra mit Ton- und Videoverständnis",
-   "zusammenfassung": "Nicht einmal einen Monat nach dem Vorgänger veröffentlicht OpenAI mit GPT-6.3 Astra ein neues, effizienteres Spitzenmodell. Es verarbeitet laut OpenAI erstmals Ton und Video direkt, ohne Umweg über Transkripte.",
-   "warum_wichtig": "Das Tempo neuer Modelle setzt auch europäische Anbieter unter Druck.",
-   "kategorie": "Produkte & Modelle",
+   "titel": "Google may have paused its work with data labeling startup Mercor",
+   "zusammenfassung": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
     }
    ]
   },
   {
-   "titel": "Anthropic stuft Risiko automatisierter KI-Forschung hoch",
-   "zusammenfassung": "Anthropic sieht seine interne Warnschwelle für automatisierte KI-Forschung anhand von Fortschritten mit dem internen „Model 7“ überschritten. Modelle bringen demnach bereits erste Verbesserungen eigenständig bis zur Einsatzreife.",
-   "warum_wichtig": "Die Einschätzung dürfte die Debatte über Sicherheitsregeln für KI auch in Europa befeuern.",
-   "kategorie": "Sicherheit",
+   "titel": "Researchers derailed AI cyberattacks with video games",
+   "zusammenfassung": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/"
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     }
    ]
   }
  ],
- "datum": "2026-12-12",
- "erstellt": "2026-12-12T06:42+01:00",
- "modus": "ki",
- "anzahl_meldungen": 100,
+ "datum": "2026-12-13",
+ "erstellt": "2026-12-13T06:41+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 72,
  "feeds": {
-  "The Decoder": "10 Meldungen",
-  "heise online": "10 Meldungen",
+  "The Decoder": "9 Meldungen",
+  "heise online": "5 Meldungen",
   "t3n": "9 Meldungen",
-  "Golem": "6 Meldungen",
-  "netzpolitik.org": "1 Meldungen",
-  "tagesschau": "2 Meldungen",
-  "Google News (KI Deutschland)": "42 Meldungen",
-  "Google News (EU KI-Politik)": "15 Meldungen",
-  "Google News (Europe AI)": "32 Meldungen",
+  "Golem": "2 Meldungen",
+  "netzpolitik.org": "0 Meldungen",
+  "tagesschau": "0 Meldungen",
+  "Google News (KI Deutschland)": "14 Meldungen",
+  "Google News (EU KI-Politik)": "7 Meldungen",
+  "Google News (Europe AI)": "25 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
-  "Sifted": "3 Meldungen",
-  "TechCrunch AI": "10 Meldungen",
-  "The Verge AI": "9 Meldungen",
+  "Sifted": "0 Meldungen",
+  "TechCrunch AI": "5 Meldungen",
+  "The Verge AI": "5 Meldungen",
   "MIT Technology Review": "1 Meldungen",
-  "Ars Technica AI": "1 Meldungen"
+  "Ars Technica AI": "0 Meldungen"
  }
 }
