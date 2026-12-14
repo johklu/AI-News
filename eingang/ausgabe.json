@@ -1,0 +1,38 @@
+{
+  "stand": "2026-12-14T05:41:40+00:00",
+  "lage": "Guten Morgen und einen guten Start in die Woche! Die Telekom bringt einen KI-Assistenten in Handytelefonate, und Ifo-Chef Fuest warnt, dass Deutschland die Energie für den KI-Ausbau fehlt. Außerdem will OpenAI trotz verfehlter Umsatzziele wohl schon Anfang 2027 an die Börse.",
+  "deutschland": [
+    {"titel": "Telekom bringt KI-Assistenten in Handytelefonate",
+     "zusammenfassung": "Die Deutsche Telekom startet einen KI-Assistenten, der direkt in Handytelefonate eingebunden wird.",
+     "warum_wichtig": "Damit erreicht KI im Alltag Millionen Mobilfunkkunden in Deutschland, ohne dass sie eine eigene App brauchen.",
+     "kategorie": "Produkte & Modelle", "quellen": [2, 4]},
+    {"titel": "Ifo-Chef Fuest: Nicht genug Energie für KI",
+     "zusammenfassung": "Ifo-Chef Fuest warnt vor fehlender Energie und Rechenkapazität für den KI-Ausbau in Deutschland. Zugleich baut AWS in Baruth in Brandenburg.",
+     "warum_wichtig": "Ohne ausreichend Strom und Rechenzentren droht Deutschland beim KI-Ausbau zurückzufallen.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [14, 12, 13, 1]},
+    {"titel": "Bildungsexpertin wirft Schulen Stillstand bei KI vor",
+     "zusammenfassung": "Die Bildungsexpertin Müller wirft den Schulen in Deutschland Stillstand beim Thema KI vor.",
+     "warum_wichtig": "Schülerinnen und Schüler nutzen KI längst, die Schulen müssen den Umgang damit erst noch lernen.",
+     "kategorie": "Gesellschaft", "quellen": [10]}
+  ],
+  "eu": [
+    {"titel": "Europäische KI-Tools bekommen trotz Souveränitätswunsch kaum eine Chance",
+     "zusammenfassung": "Der Wunsch nach digitaler Souveränität ist groß, doch europäische KI-Tools bekommen bisher kaum eine Chance. Ein Unternehmen zeigt laut t3n, wie eine DSGVO-konforme Alternative zu KI-Agenten wie Muse oder Instinct aussehen könnte.",
+     "warum_wichtig": "Für Firmen und Verbraucher in Europa geht es um Datenschutz und Unabhängigkeit von US-Anbietern.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [62]},
+    {"titel": "Niederländische Datenschutzbehörde testet KI-Grundrechteprüfungen",
+     "zusammenfassung": "Die niederländische Datenschutzbehörde erprobt Prüfungen von KI-Systemen auf Grundrechte. Für zehn Plätze im Testlauf haben sich 25 Interessenten gemeldet.",
+     "warum_wichtig": "Das Pilotprojekt zeigt, wie Behörden in der EU die Kontrolle von KI-Systemen praktisch umsetzen könnten.",
+     "kategorie": "Politik & Regulierung", "quellen": [25]}
+  ],
+  "welt": [
+    {"titel": "OpenAI will trotz verfehlter Ziele schnell an die Börse",
+     "zusammenfassung": "Laut US-Medien hat OpenAI seine internen Umsatzziele bisher verfehlt, plant aber dennoch einen baldigen Börsengang, möglicherweise schon Anfang 2027. Anlass könnte der Erfolg von Anthropic sein.",
+     "warum_wichtig": "Ein Börsengang von OpenAI wäre ein Gradmesser für die Stimmung am KI-Markt, auch für europäische Anleger.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [31, 49, 0]},
+    {"titel": "Anthropic-Umfrage: Viele fürchten, das Denken zu verlernen",
+     "zusammenfassung": "Anthropic hat fast 500.000 Claude-Nutzer aus 180 Ländern befragt. Rund 215.000 sprachen von sich aus das Thema KI-Abhängigkeit an, und 62 Prozent davon haben eine zu starke Abhängigkeit bei sich oder anderen beobachtet.",
+     "warum_wichtig": "Die Sorge, durch KI eigene Fähigkeiten zu verlieren, betrifft Nutzerinnen und Nutzer weltweit, auch in Europa.",
+     "kategorie": "Gesellschaft", "quellen": [23, 21]}
+  ]
+}
