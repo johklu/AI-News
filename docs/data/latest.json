@@ -1,122 +1,150 @@
 {
- "lage": "Guten Morgen und einen ruhigen dritten Advent! In Deutschland sind derzeit 33 Mega-Rechenzentren geplant, viele davon in Brandenburg. Großbritanniens AI Security Institute legt erstmals Leitlinien für Entwickler von Spitzen-KI vor, und OpenAI verfehlt laut Wall Street Journal fast alle Ziele im November.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "33 Mega-Rechenzentren in Deutschland geplant, viele in Brandenburg",
-   "zusammenfassung": "In Deutschland sind derzeit 33 Mega-Rechenzentren geplant, viele davon in Brandenburg, das sich zu einem der wichtigsten Standorte entwickelt. Die NZZ beschreibt, wie Deutschland mit Gigazentren im Osten zur KI-Großmacht werden soll.",
-   "warum_wichtig": "Die Standortwahl entscheidet über Strombedarf, Arbeitsplätze und Deutschlands Rolle im KI-Wettbewerb.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "Montag: OpenAI-Börsengang 2027 trotz Umsatzbremse, Kiew-Strategiespiel per KI",
+   "zusammenfassung": "IPO des KI-Vorreiters wohl 2027 + Ukraine-Simulation mit Claude Code + WhatsApp-Bildqualität per Abo + Windows-Updates und -Probleme + Wikileaks wird 20 Jahre",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rUzJzTFZXU01aSlNZNWNYdXJXTmxLUXVic05ZWlpMRUhDeHhvZnZteUZqYUloMzQtZnZHWGViMm44UjQ2b0ZqTHJQVGROV2VBTnc?oc=5"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUVSY1cyTmVBQ0VQeWVtQzZrbzE3N1pYcl84ZlY5dXRrSDFmcnlmODAyc1JWNGVLOHBKYVlzU3ZJUjRYMW5IbGNRYW1lUWlwTVNfNjI4eHdONzRacUVxOHpCVVRCcVVXQTZfWnhWdWNvNWxlTjBPNEtVc0JVNS1LZndiREFWMC15NlYwZEFyaVh3LXozYzdmR3NiSUYxVHFjQ1YzUDJHc0FESjFEWFMxU0taUmJnVzJFRTJBcTlybXlNYmV6dFhMVE1GRXZPWTEtYTRTbTQtSDYzSEk?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "KI-Forschung: Deutschland sät, andere ernten",
-   "zusammenfassung": "Laut Capital leistet Deutschland viel KI-Forschung, die wirtschaftlichen Früchte ernten aber andere. Beim Treffen der KI-Elite bleiben deutsche Firmen demnach fast unsichtbar.",
-   "warum_wichtig": "Ohne mehr Umsetzung in Produkte droht Deutschland trotz guter Forschung den Anschluss zu verlieren.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "AWS baut in Baruth: Wer am KI-Ausbau in Deutschland verdient - AktienCheck.de",
+   "zusammenfassung": "AWS baut in Baruth: Wer am KI-Ausbau in Deutschland verdient AktienCheck.de",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDVfcHdlZ3ZINnNlSXNPZi1GVUZCTEFwbHUzeW1NckI5U044YWlySDFyVWtaVXpQMVVncE1uMWFiMnQ0V0pKQklLMEQ1YUU1a09HbnFiVXJFWTFSUzlCNlQ2OG01d3N4Ql9VeS0wUUpMT2pXVkswdzROVEp0VTBlYTZzNUI2SEhVdlhRVTNPY1ExT2VvOHpEeU13ajNLaXh4MGNqdjBEV0I2YnlwTkRub3o1Z0ZmZw?oc=5"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW5CMXVkbS1CTHZ6ZkdYUUtjMHZfNHlfTUdFcmFiZVl6eGVwQzdhQ3lCR1BGaVhBWmt4UWF1cUd0X2ZISTNYS3hnZ09zdUhvaFBKNVZtaXJ3eDl0OUZab1lEd254TDZpYVlhY3NNSHlYcGdIR2hTR0VHclZuNXd3TXhBbGhtNEhqR2JtRFdyR0JrU09UWHdabjI0d1RHUkZxNDY2U0VtYmNpb3pZMXc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE1pRWJybkM5cURRYV9pLXNLTzNFdHprcFVXdHp1UkhEYVY0MDhqZkljbm1LLS1zVnk1cWpHSU1OZk94VjE3dHNoUFlTVGl0Zl9UUTFUczdpOFJybEVUT2ttdTg2clRPM2dJLXpvWUxxZ3ZoeDNOdzh3SjRwVGd1TWswSGk1bkEzNFFrUUZ6Q0hhZXZvYlM2ZnZNSkZIN1ZZd3hnbnRhQm5RZ3M?oc=5"
     }
    ]
   },
   {
-   "titel": "Telekom schließt Rahmenvertrag für KI-Drohnenabwehr",
-   "zusammenfassung": "Die Deutsche Telekom hat einen Rahmenvertrag für eine KI-gestützte Drohnenabwehr abgeschlossen.",
-   "warum_wichtig": "KI wird auch in Deutschland zunehmend für den Schutz vor Drohnen eingesetzt.",
-   "kategorie": "Sicherheit",
+   "titel": "Telekom schaltet KI-Assistenten in Handytelefonate - T-Online",
+   "zusammenfassung": "Telekom schaltet KI-Assistenten in Handytelefonate T-Online",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdTg3UURENHJkODJJVVZsMGwyWTQzd2w3Z3dLakNxLTJmcHl6YjlhaXQ5R1lJcS13VXhCcmttZDRsQzlJM3pET2xLcGt6N2VpOHFtVzNBdTNRb185VjFYLWFhdWZaU3h0c21xVk1jdXlqWmtPcDNPWFBHS1A4YzUxc0dERDdEUElCczZYQjU4U2paMDlmaGZpa08yOUpaS0hnc2c?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXVLazJVcXhud2wzTHZ5NjlvTTBERHNsQXFpSlRRbFVUcV8tMWNDNXVKMjA1SExKTFoxSFJfSF95UV9makhsNnd0MzBCeWFUSy1FZ3hZTEdfZjNsaEZuOTZWRjF3aUtLSlhWRHhfQ1FyWUdmbmlDMm51OVFHNGFoaThia2pnUDR1RWZmVlFCbVBZYlp4Qkc0cE1vMVgzVS12ay1wQW1RMVNKeFBNd05SSXJvRmJQdw?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Telekom startet KI-Assistenten für Handytelefonate - Zeitungsverlag Waiblingen",
+   "zusammenfassung": "Telekom startet KI-Assistenten für Handytelefonate Zeitungsverlag Waiblingen",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDY3VmpDMmJleUZHWTV3UmlXckxzYXVCQTBfS2Z4YlYyWm8zYXJ6R1lRby1WNF9NaXV3U1NKcm5NWm5wdkdiWHZ0S2Mxb1g3S3htNjFvTm1wR09uQzRNYm5XaFFwbGNoS1NMbU1WQ0thYzlnN3R2ZFJiaU5PZXRVTWxEMVhUUDBpQTB6YU1LYTVZal9KUm9wTDhha3Vla2R1LTVNc09QQTBmUzcxeFgwZHV6cXBCcXM?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Wer KI besitzen will, muss Rechenzentren bauen – doch wo und zu welchem Preis? - MDR.de",
+   "zusammenfassung": "Wer KI besitzen will, muss Rechenzentren bauen – doch wo und zu welchem Preis? MDR.de",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3pXVzRiekxkNmJhSTluUEpSd29zWWtCWHQ1Q1lkbWMzbWJ2anNRSlFYcDRZVThhWVlFcjJIbS1uV2pQSTVfLVR5VFZGOHF4TThGN2ZIR1UzZDlqbXpzUnBKX1dsSkRwZDFEalVQVXpxU3AxeVV2RVFnZ0Q2MGNCNkxUaFZIeUlUeG9OX3BhcFlHazgySEx3MGl4a3IxSFJsWjk5a1RNQQ?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "Britisches AI Security Institute legt Leitlinien für Spitzen-KI vor",
-   "zusammenfassung": "Das britische AI Security Institute legt erstmals drei technische Leitlinien vor. Sie machen Entwicklern von Frontier-KI konkrete Vorgaben zu Monitoring, Transparenz und Risikodokumentation.",
-   "warum_wichtig": "Die britischen Vorgaben könnten auch die Umsetzung des AI Act in der EU beeinflussen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "„Systematisch aussortiert“: Personalerinnen warnen vor Trend bei Bewerbungen - Frankfurter Rundschau",
+   "zusammenfassung": "„Systematisch aussortiert“: Personalerinnen warnen vor Trend bei Bewerbungen Frankfurter Rundschau",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/britisches-sicherheitsinstitut-will-ki-entwickler-zu-mehr-transparenz-und-kontrolle-verpflichten/"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZDZyS1o0TTE3OWFCTGZpRTNrdDFMOXNTOUEzNEp5MU5aMEFvMU43MXktM2V1VzAwdEhoWWYwUnRXbVFpa1FZMHJlaXBsQ0NEelA2SUNsNExoSFcxWTc3R1l5YmpWb2hkRzVQU0ZCLVJSOEhSWktQWC15Q08tNklrejFTWFFvMWg4WXFaZ2hfWmQ2V0lYaGhmTzZSM0NXMk1ubFlCUU5jLUZseE1JeVR3ZWFBOTM?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI im Bewerbungsverfahren: Was Arbeitgeber schon heute und ab Dezember 2027 beachten müssen - Anwalt.de",
+   "zusammenfassung": "KI im Bewerbungsverfahren: Was Arbeitgeber schon heute und ab Dezember 2027 beachten müssen Anwalt.de",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVBEZXN1OUJ0eEJaZjlNTHB1eTAtRG9PY3hOampOTnVCcl9FWWtBV1lNYWdJcjRkZVVzbUNxOEFIMlhsVFRkZGdhV2tCUFpKbXNQMXhiNW9aN1BYaFp3STZDYXVkWG55M09IZ2FsQ3liU0k1WEFMalA1NnJ4ZUVKUWxKWXd3MEZLNEROVGphZ1NIdXlyTnhFOWh0cndpV3UxVlhYTGd3WTFkTWNualUtajZVVEEyNWdjM0VIVjBnal9TU2IwSzdtNThWcF9nS3l0NGVz?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Kalifornien: Was das geplante KI-Gesetz SB 27 vorsieht - NeoTeo",
+   "zusammenfassung": "Kalifornien: Was das geplante KI-Gesetz SB 27 vorsieht NeoTeo",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1VOUjFkdEowY1MxcnpOOFE1c002OUFkS1U0N3luX2s1Q1R5ZTF5ek9Vcmt4eGhxblJVdTdPblNoRjdNMWpEMlgzOXlEclZVSmFkLTAzNVZHOWduUUdtU3U2bFFYLXJZQkV4S3RQeW96c19oZlBrQ3k5S2cxdjhqTVJVUFpoRnNQMWtMVTZJUE9jRGR5NDJn?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "OpenAI verfehlt im November fast alle Ziele",
-   "zusammenfassung": "OpenAI hat laut Wall Street Journal im November fast alle Quartalsziele verfehlt, im Geschäftskundensegment um 42 Prozent. Hauptgrund sei der schwache Start von GPT-6.2 Astra; an den Börsenplänen hält das Unternehmen fest.",
-   "warum_wichtig": "Die Schwäche des größten KI-Anbieters nährt Zweifel am KI-Boom, die auch europäische Märkte spüren.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "zusammenfassung": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/openai-verfehlt-im-november-fast-alle-quartalsziele-will-aber-dennoch-zeitnah-an-die-boerse/"
-    },
-    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
     }
    ]
   },
   {
-   "titel": "Ehemalige Sicherheitsforscher von OpenAI und Anthropic werben für Gesetze",
-   "zusammenfassung": "Frühere Sicherheitsmitarbeiter von OpenAI und Anthropic setzen sich für Gesetze ein, die die Entwicklung von Spitzen-KI verlangsamen sollen. Sie argumentieren, der Wettbewerbsdruck in den Laboren habe die Sicherheitsarbeit untergraben.",
-   "warum_wichtig": "Die Warnungen aus dem Inneren der Labore stärken auch in Europa die Argumente für strenge KI-Regeln.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Claude users’ biggest request is AI safety",
+   "zusammenfassung": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXVmdTV0ME5IWVQ0MjJCbEdoZk5fTFMtdUJybzRPNUFJY3JqR2FSaUlMZlFieHUzX1lIU3ZjXzUwWTYwQ004RTRGTFVwQzhod01BMW5HUTRRa2VoeUNmbEZia0g2WXp6QUtNQUJtYl9BT0ZrMUhWckNrMXhXYXEzWEM2aC1rZDBTUko5WE5MWmpOYkE0NnhRU1JYMHM2WUxrSm8wcUhLa1A2WWNBbGc?oc=5"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYU1rMV9BTC1CQnYxcTZ6M1ZKOVdnTzJoNVlyNlpqZHVXUmp1bzdsY3lwV2FidTVMcHFfMzVGcVYzUi0wQW1hSVRvOTdfNkljeVZpVWVLa005ZTNPc3FSSU9kZ1J1R1B3NW5RUnA1TVctUWd2R0FpcnR2TDZEbW1jUTZwaHRjM2dldFZHQ09IeUtqUWNIbVZiajI0TVY?oc=5"
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
     }
    ]
   }
  ],
- "datum": "2026-12-13",
- "erstellt": "2026-12-13T06:42+01:00",
- "modus": "ki",
- "anzahl_meldungen": 72,
+ "datum": "2026-12-14",
+ "erstellt": "2026-12-14T06:41+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 71,
  "feeds": {
-  "The Decoder": "9 Meldungen",
+  "The Decoder": "7 Meldungen",
   "heise online": "5 Meldungen",
-  "t3n": "9 Meldungen",
-  "Golem": "2 Meldungen",
+  "t3n": "10 Meldungen",
+  "Golem": "3 Meldungen",
   "netzpolitik.org": "0 Meldungen",
   "tagesschau": "0 Meldungen",
-  "Google News (KI Deutschland)": "14 Meldungen",
-  "Google News (EU KI-Politik)": "7 Meldungen",
-  "Google News (Europe AI)": "25 Meldungen",
+  "Google News (KI Deutschland)": "30 Meldungen",
+  "Google News (EU KI-Politik)": "10 Meldungen",
+  "Google News (Europe AI)": "29 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
   "Sifted": "0 Meldungen",
-  "TechCrunch AI": "5 Meldungen",
-  "The Verge AI": "5 Meldungen",
-  "MIT Technology Review": "1 Meldungen",
+  "TechCrunch AI": "6 Meldungen",
+  "The Verge AI": "1 Meldungen",
+  "MIT Technology Review": "0 Meldungen",
   "Ars Technica AI": "0 Meldungen"
  }
 }
