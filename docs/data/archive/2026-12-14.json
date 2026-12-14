@@ -1,48 +1,16 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und einen guten Start in die Woche! Die Telekom bringt einen KI-Assistenten in Handytelefonate, und Ifo-Chef Fuest warnt, dass Deutschland die Energie für den KI-Ausbau fehlt. Außerdem will OpenAI trotz verfehlter Umsatzziele wohl schon Anfang 2027 an die Börse.",
  "deutschland": [
   {
-   "titel": "Montag: OpenAI-Börsengang 2027 trotz Umsatzbremse, Kiew-Strategiespiel per KI",
-   "zusammenfassung": "IPO des KI-Vorreiters wohl 2027 + Ukraine-Simulation mit Claude Code + WhatsApp-Bildqualität per Abo + Windows-Updates und -Probleme + Wikileaks wird 20 Jahre",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "titel": "AWS baut in Baruth: Wer am KI-Ausbau in Deutschland verdient - AktienCheck.de",
-   "zusammenfassung": "AWS baut in Baruth: Wer am KI-Ausbau in Deutschland verdient AktienCheck.de",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE1pRWJybkM5cURRYV9pLXNLTzNFdHprcFVXdHp1UkhEYVY0MDhqZkljbm1LLS1zVnk1cWpHSU1OZk94VjE3dHNoUFlTVGl0Zl9UUTFUczdpOFJybEVUT2ttdTg2clRPM2dJLXpvWUxxZ3ZoeDNOdzh3SjRwVGd1TWswSGk1bkEzNFFrUUZ6Q0hhZXZvYlM2ZnZNSkZIN1ZZd3hnbnRhQm5RZ3M?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Telekom schaltet KI-Assistenten in Handytelefonate - T-Online",
-   "zusammenfassung": "Telekom schaltet KI-Assistenten in Handytelefonate T-Online",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Telekom bringt KI-Assistenten in Handytelefonate",
+   "zusammenfassung": "Die Deutsche Telekom startet einen KI-Assistenten, der direkt in Handytelefonate eingebunden wird.",
+   "warum_wichtig": "Damit erreicht KI im Alltag Millionen Mobilfunkkunden in Deutschland, ohne dass sie eine eigene App brauchen.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXVLazJVcXhud2wzTHZ5NjlvTTBERHNsQXFpSlRRbFVUcV8tMWNDNXVKMjA1SExKTFoxSFJfSF95UV9makhsNnd0MzBCeWFUSy1FZ3hZTEdfZjNsaEZuOTZWRjF3aUtLSlhWRHhfQ1FyWUdmbmlDMm51OVFHNGFoaThia2pnUDR1RWZmVlFCbVBZYlp4Qkc0cE1vMVgzVS12ay1wQW1RMVNKeFBNd05SSXJvRmJQdw?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Telekom startet KI-Assistenten für Handytelefonate - Zeitungsverlag Waiblingen",
-   "zusammenfassung": "Telekom startet KI-Assistenten für Handytelefonate Zeitungsverlag Waiblingen",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+    },
     {
      "name": "Google News (KI Deutschland)",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWDY3VmpDMmJleUZHWTV3UmlXckxzYXVCQTBfS2Z4YlYyWm8zYXJ6R1lRby1WNF9NaXV3U1NKcm5NWm5wdkdiWHZ0S2Mxb1g3S3htNjFvTm1wR09uQzRNYm5XaFFwbGNoS1NMbU1WQ0thYzlnN3R2ZFJiaU5PZXRVTWxEMVhUUDBpQTB6YU1LYTVZal9KUm9wTDhha3Vla2R1LTVNc09QQTBmUzcxeFgwZHV6cXBCcXM?oc=5"
@@ -50,75 +18,99 @@
    ]
   },
   {
-   "titel": "Wer KI besitzen will, muss Rechenzentren bauen – doch wo und zu welchem Preis? - MDR.de",
-   "zusammenfassung": "Wer KI besitzen will, muss Rechenzentren bauen – doch wo und zu welchem Preis? MDR.de",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Ifo-Chef Fuest: Nicht genug Energie für KI",
+   "zusammenfassung": "Ifo-Chef Fuest warnt vor fehlender Energie und Rechenkapazität für den KI-Ausbau in Deutschland. Zugleich baut AWS in Baruth in Brandenburg.",
+   "warum_wichtig": "Ohne ausreichend Strom und Rechenzentren droht Deutschland beim KI-Ausbau zurückzufallen.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3pXVzRiekxkNmJhSTluUEpSd29zWWtCWHQ1Q1lkbWMzbWJ2anNRSlFYcDRZVThhWVlFcjJIbS1uV2pQSTVfLVR5VFZGOHF4TThGN2ZIR1UzZDlqbXpzUnBKX1dsSkRwZDFEalVQVXpxU3AxeVV2RVFnZ0Q2MGNCNkxUaFZIeUlUeG9OX3BhcFlHazgySEx3MGl4a3IxSFJsWjk5a1RNQQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXZXZWpZLWhRcHR6cGZtbHE4LURSZlM0R0o4SXd6Sk5Vd0VFRXJqa2UyOUxDYndaa1FrRW9mRVBvamxsNGxtLWtoYVNfVjJDTklqQXBYTnBjeEVSbGdtN3ZzaHo3ZHVmenhJZTlNTGh3MlpmYmZqamN4NVQ2dWRURjRoWWxrdXVZbnZveWhBQlF4ZnlXUjZOMEU4S2VuNFNab1RGQ1I5SHZ4NWNVNkdfeg?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6UmNWamxUcUJXclRENng0OEZVQ21vN3ZYZ2kzeE85Q0VMdjRLS3JGNTgxU3FKeHNSV1JvUUVoZGZzU1hXRUE?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0F6ZEIzVFVCTXZPcWRveDQyVmNjSFU0NDVWb3lFVS1tRzFWY1NaajJrb25Dcmplb0xsaE5yZ0JkdTFJbU5yWkxjVGRKaS1QSUtLdkd5aU05clFzc0lnLXJxci1fTjcxdV95UnllZDN2SXc3VGFDSGZILVlGTDdQcGpPcXpzR0g5YjMzYWtZYmNXRk5vZlhLdHRSZjZlUUtEQUdJ?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbE1pRWJybkM5cURRYV9pLXNLTzNFdHprcFVXdHp1UkhEYVY0MDhqZkljbm1LLS1zVnk1cWpHSU1OZk94VjE3dHNoUFlTVGl0Zl9UUTFUczdpOFJybEVUT2ttdTg2clRPM2dJLXpvWUxxZ3ZoeDNOdzh3SjRwVGd1TWswSGk1bkEzNFFrUUZ6Q0hhZXZvYlM2ZnZNSkZIN1ZZd3hnbnRhQm5RZ3M?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Bildungsexpertin wirft Schulen Stillstand bei KI vor",
+   "zusammenfassung": "Die Bildungsexpertin Müller wirft den Schulen in Deutschland Stillstand beim Thema KI vor.",
+   "warum_wichtig": "Schülerinnen und Schüler nutzen KI längst, die Schulen müssen den Umgang damit erst noch lernen.",
+   "kategorie": "Gesellschaft",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjc1NWFZeC1fOE5uQW1fdUZ3Y0N4S2tEZlZGZU1DczRKbG9YMmw3SjVMSGhteHJKZzdvVVE3cDlUcDMtZWY1UEMydzd1VjdnZWlOak5Cdklxai0xT0xkaU4tX2diMzNsMDF0d2JZRHZ0aV9KbXBpMjl2eEoydHoydzdjblBRUlNpUzhxdjBlZHdjRmptYWhIUE9n?oc=5"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "„Systematisch aussortiert“: Personalerinnen warnen vor Trend bei Bewerbungen - Frankfurter Rundschau",
-   "zusammenfassung": "„Systematisch aussortiert“: Personalerinnen warnen vor Trend bei Bewerbungen Frankfurter Rundschau",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Europäische KI-Tools bekommen trotz Souveränitätswunsch kaum eine Chance",
+   "zusammenfassung": "Der Wunsch nach digitaler Souveränität ist groß, doch europäische KI-Tools bekommen bisher kaum eine Chance. Ein Unternehmen zeigt laut t3n, wie eine DSGVO-konforme Alternative zu KI-Agenten wie Muse oder Instinct aussehen könnte.",
+   "warum_wichtig": "Für Firmen und Verbraucher in Europa geht es um Datenschutz und Unabhängigkeit von US-Anbietern.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZDZyS1o0TTE3OWFCTGZpRTNrdDFMOXNTOUEzNEp5MU5aMEFvMU43MXktM2V1VzAwdEhoWWYwUnRXbVFpa1FZMHJlaXBsQ0NEelA2SUNsNExoSFcxWTc3R1l5YmpWb2hkRzVQU0ZCLVJSOEhSWktQWC15Q08tNklrejFTWFFvMWg4WXFaZ2hfWmQ2V0lYaGhmTzZSM0NXMk1ubFlCUU5jLUZseE1JeVR3ZWFBOTM?oc=5"
+     "name": "t3n",
+     "url": "https://t3n.de/news/der-wunsch-nach-digitaler-souveraenitaet-ist-gross-trotzdem-bekommen-europaeische-ki-tools-bisher-kaum-eine-chance-1778422"
     }
    ]
   },
   {
-   "titel": "KI im Bewerbungsverfahren: Was Arbeitgeber schon heute und ab Dezember 2027 beachten müssen - Anwalt.de",
-   "zusammenfassung": "KI im Bewerbungsverfahren: Was Arbeitgeber schon heute und ab Dezember 2027 beachten müssen Anwalt.de",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Niederländische Datenschutzbehörde testet KI-Grundrechteprüfungen",
+   "zusammenfassung": "Die niederländische Datenschutzbehörde erprobt Prüfungen von KI-Systemen auf Grundrechte. Für zehn Plätze im Testlauf haben sich 25 Interessenten gemeldet.",
+   "warum_wichtig": "Das Pilotprojekt zeigt, wie Behörden in der EU die Kontrolle von KI-Systemen praktisch umsetzen könnten.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdVBEZXN1OUJ0eEJaZjlNTHB1eTAtRG9PY3hOampOTnVCcl9FWWtBV1lNYWdJcjRkZVVzbUNxOEFIMlhsVFRkZGdhV2tCUFpKbXNQMXhiNW9aN1BYaFp3STZDYXVkWG55M09IZ2FsQ3liU0k1WEFMalA1NnJ4ZUVKUWxKWXd3MEZLNEROVGphZ1NIdXlyTnhFOWh0cndpV3UxVlhYTGd3WTFkTWNualUtajZVVEEyNWdjM0VIVjBnal9TU2IwSzdtNThWcF9nS3l0NGVz?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Kalifornien: Was das geplante KI-Gesetz SB 27 vorsieht - NeoTeo",
-   "zusammenfassung": "Kalifornien: Was das geplante KI-Gesetz SB 27 vorsieht NeoTeo",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1VOUjFkdEowY1MxcnpOOFE1c002OUFkS1U0N3luX2s1Q1R5ZTF5ek9Vcmt4eGhxblJVdTdPblNoRjdNMWpEMlgzOXlEclZVSmFkLTAzNVZHOWduUUdtU3U2bFFYLXJZQkV4S3RQeW96c19oZlBrQ3k5S2cxdjhqTVJVUFpoRnNQMWtMVTZJUE9jRGR5NDJn?oc=5"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHJjeWZlV0RUbXFza3NsWkZXVS1yMUd4bDhlRXA3bElpdS13bjkySFpiVzZIWjFBRHJnWEVqcXR5X1ljVGJzT3lXSGt5UU41Rmw3aU9vd0xaek9JdlBINVRQc0ZwZDY2Sk9ubWpWU0hDaE1lNzBMcGtGR01xX0pTc0hkVnIwVjdacF95OE0tUWVsWWdz?oc=5"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "zusammenfassung": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "OpenAI will trotz verfehlter Ziele schnell an die Börse",
+   "zusammenfassung": "Laut US-Medien hat OpenAI seine internen Umsatzziele bisher verfehlt, plant aber dennoch einen baldigen Börsengang, möglicherweise schon Anfang 2027. Anlass könnte der Erfolg von Anthropic sein.",
+   "warum_wichtig": "Ein Börsengang von OpenAI wäre ein Gradmesser für die Stimmung am KI-Markt, auch für europäische Anleger.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/ipo-openai-koennte-anfang-2027-an-die-boerse-gehen-2612-216324.html"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "Claude users’ biggest request is AI safety",
-   "zusammenfassung": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Anthropic-Umfrage: Viele fürchten, das Denken zu verlernen",
+   "zusammenfassung": "Anthropic hat fast 500.000 Claude-Nutzer aus 180 Ländern befragt. Rund 215.000 sprachen von sich aus das Thema KI-Abhängigkeit an, und 62 Prozent davon haben eine zu starke Abhängigkeit bei sich oder anderen beobachtet.",
+   "warum_wichtig": "Die Sorge, durch KI eigene Fähigkeiten zu verlieren, betrifft Nutzerinnen und Nutzer weltweit, auch in Europa.",
+   "kategorie": "Gesellschaft",
    "quellen": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-umfrage-zeigt-ki-sorge-menschen-fuerchten-das-denken-zu-verlernen/"
+    },
     {
      "name": "TechCrunch AI",
      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
@@ -127,8 +119,8 @@
   }
  ],
  "datum": "2026-12-14",
- "erstellt": "2026-12-14T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-14T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 71,
  "feeds": {
   "The Decoder": "7 Meldungen",
