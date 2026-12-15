@@ -1,0 +1,38 @@
+{
+  "stand": "2026-12-15T05:41:43+00:00",
+  "lage": "Guten Morgen! Das ifo-Institut senkt seine Konjunkturprognose, sieht im KI-Boom aber eine Stütze für die deutsche Wirtschaft, während die Deutsche Bank schon Warnsignale für eine Blase erkennt. Bayerns Justiz setzt auf KI, und OpenAI baut ChatGPT standardmäßig zum Agenten um.",
+  "deutschland": [
+    {"titel": "ifo senkt Prognose, KI-Boom stützt deutsche Wirtschaft",
+     "zusammenfassung": "Das ifo-Institut senkt seine Konjunkturprognose, sieht im KI-Boom aber eine Stütze für die deutsche Wirtschaft. Die Deutsche Bank erkennt zugleich drei von fünf Warnsignalen für eine Technologieblase.",
+     "warum_wichtig": "Die deutsche Wirtschaft hängt zunehmend am KI-Boom und damit auch an dessen Risiken.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [79, 6]},
+    {"titel": "Bayerns Justiz setzt auf KI",
+     "zusammenfassung": "Die bayerische Justiz setzt KI ein, die 1.000 Seiten in Sekunden auswerten soll.",
+     "warum_wichtig": "KI könnte überlastete Gerichte entlasten und Verfahren beschleunigen.",
+     "kategorie": "Politik & Regulierung", "quellen": [68]},
+    {"titel": "Milliarden fließen in deutsche Robotik-Startups",
+     "zusammenfassung": "Derzeit fließen Milliarden in deutsche Robotik-Startups. Roboter kommen von der Industrie über Logistik und Bau bis zur Landwirtschaft zum Einsatz, KI liefert dabei den entscheidenden Schub.",
+     "warum_wichtig": "Robotik mit KI könnte eine Stärke des Industriestandorts Deutschland werden.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [91]}
+  ],
+  "eu": [
+    {"titel": "AI Act: Große KI-Modelle müssen binnen zwei Wochen gemeldet werden",
+     "zusammenfassung": "Anbieter von KI-Modellen ab 10^25 FLOP müssen die EU-Kommission binnen zwei Wochen informieren. Das AI Office prüft zudem die Antworten von OpenAI und Anthropic.",
+     "warum_wichtig": "Die EU zieht bei den größten KI-Modellen die Aufsicht an, was auch Nutzer in Deutschland betrifft.",
+     "kategorie": "Politik & Regulierung", "quellen": [34, 15]},
+    {"titel": "OpenAI versieht ChatGPT-Texte in der EU mit unsichtbarem Wasserzeichen",
+     "zusammenfassung": "OpenAI bringt bei ChatGPT und Codex in der EU ein unsichtbares Text-Wasserzeichen an.",
+     "warum_wichtig": "Damit reagiert OpenAI auf die Kennzeichnungspflichten des AI Act, die seit Dezember gelten.",
+     "kategorie": "Produkte & Modelle", "quellen": [8]}
+  ],
+  "welt": [
+    {"titel": "OpenAI macht ChatGPT standardmäßig zum Agenten",
+     "zusammenfassung": "OpenAI streicht die Trennung zwischen „Chat“ und „Work“ und integriert Agentenfunktionen direkt in ChatGPT-Gespräche. Mit Skydive steuert die macOS-App den Computer zudem schneller per laufendem Videosignal des Bildschirms.",
+     "warum_wichtig": "KI-Agenten, die selbstständig am Rechner arbeiten, werden auch für Nutzer in Europa Alltag.",
+     "kategorie": "Produkte & Modelle", "quellen": [35, 27, 26, 28]},
+    {"titel": "Character.AI insolvent: Chatverläufe sollen verkauft werden",
+     "zusammenfassung": "Millionen Menschen haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nun ist der Anbieter insolvent, und ein US-Gericht entscheidet über den Verkauf der Chatverläufe.",
+     "warum_wichtig": "Der Fall zeigt, wie wertvoll und heikel private Chatdaten sind, auch für Nutzer in Europa.",
+     "kategorie": "Gesellschaft", "quellen": [92]}
+  ]
+}
