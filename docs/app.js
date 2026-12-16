@@ -1,10 +1,14 @@
 "use strict";
 
 const ABSCHNITTE = [
-  { id: "deutschland", titel: "Deutschland" },
-  { id: "eu", titel: "Europäische Union" },
-  { id: "welt", titel: "Weltweit", klein: true },
+  { id: "deutschland", titel: "Deutschland", kurz: "DE" },
+  { id: "eu", titel: "Europäische Union", kurz: "EU" },
+  { id: "welt", titel: "Weltweit", kurz: "🌍" },
 ];
+const KATEGORIE_KLASSE = {
+  "Politik & Regulierung": "politik", "Wirtschaft & Startups": "wirtschaft", "Forschung": "forschung",
+  "Produkte & Modelle": "produkte", "Gesellschaft": "gesellschaft", "Sicherheit": "sicherheit",
+};
 
 const $ = (sel) => document.querySelector(sel);
 const el = (tag, attrs = {}, ...kinder) => {
@@ -33,17 +37,22 @@ async function laden(pfad) {
   return r.json();
 }
 
-function karte(s) {
+function karte(s, nr) {
   const quellen = el("div", { class: "quellen" });
   for (const q of s.quellen || []) {
     const url = sichereUrl(q.url);
     if (url) quellen.append(el("a", { href: url, target: "_blank", rel: "noopener" }, q.name));
   }
-  return el("article", { class: "karte" },
-    s.kategorie ? el("span", { class: "kategorie" }, s.kategorie) : null,
+  const kopf = el("div", { class: "karte-kopf" }, el("span", { class: "nummer" }, String(nr)));
+  if (s.ausnahme === true) kopf.append(el("span", { class: "ausnahme-chip" }, "Außergewöhnlich"));
+  if (s.kategorie) {
+    kopf.append(el("span", { class: "kategorie", "data-kat": KATEGORIE_KLASSE[s.kategorie] || "" }, s.kategorie));
+  }
+  return el("article", { class: s.ausnahme === true ? "karte ausnahme" : "karte" },
+    kopf,
     el("h3", {}, s.titel),
-    s.zusammenfassung ? el("p", {}, s.zusammenfassung) : null,
-    s.warum_wichtig ? el("p", { class: "wichtig" }, el("b", {}, "Warum wichtig: "), s.warum_wichtig) : null,
+    s.zusammenfassung ? el("p", { class: "zusammenfassung" }, s.zusammenfassung) : null,
+    s.warum_wichtig ? el("p", { class: "wichtig" }, el("b", {}, "Warum wichtig"), s.warum_wichtig) : null,
     quellen,
   );
 }
@@ -56,6 +65,8 @@ function zeigen(a, istArchiv) {
 
   $("#lage").hidden = !a.lage;
   $("#lage-text").textContent = a.lage || "";
+  const gesamt = ABSCHNITTE.reduce((n, ab) => n + (a[ab.id] || []).length, 0);
+  $("#untertitel").textContent = `${gesamt} ${gesamt === 1 ? "Thema" : "Themen"} · ca. ${Math.max(1, Math.round(gesamt * 0.5))} Min. Lesezeit`;
 
   const ziel = $("#abschnitte");
   ziel.replaceChildren();
@@ -64,9 +75,10 @@ function zeigen(a, istArchiv) {
     document.querySelector(`[data-zahl="${ab.id}"]`).textContent = storys.length || "";
     const sek = el("section", { class: `abschnitt ${ab.id}`, id: ab.id },
       el("div", { class: "abschnitt-kopf" },
-        el("h2", {}, ab.titel),
-        el("small", {}, storys.length === 1 ? "1 Thema" : `${storys.length} Themen`)));
-    if (storys.length) storys.forEach((s) => sek.append(karte(s)));
+        el("span", { class: "symbol", "aria-hidden": "true" }, ab.kurz),
+        el("h2", {}, ab.titel,
+          el("small", {}, storys.length === 1 ? "1 Thema" : `${storys.length} Themen`))));
+    if (storys.length) storys.forEach((s, i) => sek.append(karte(s, i + 1)));
     else sek.append(el("p", { class: "leer-abschnitt" }, "Heute nichts Nennenswertes."));
     ziel.append(sek);
   }
@@ -86,6 +98,7 @@ function leer(text) {
   $("#abschnitte").replaceChildren();
   $("#lage").hidden = true;
   $("#fuss").replaceChildren();
+  $("#untertitel").textContent = "";
   $("#datum").textContent = "AI-News";
   const box = $("#leer");
   box.hidden = false;
@@ -140,7 +153,7 @@ function beobachteAbschnitte() {
     for (const e of eintraege) {
       if (e.isIntersecting) links.forEach((l) => l.classList.toggle("aktiv", l.hash === `#${e.target.id}`));
     }
-  }, { rootMargin: "-140px 0px -60% 0px" });
+  }, { rootMargin: "-70px 0px -60% 0px" });
   document.querySelectorAll(".abschnitt").forEach((s) => beobachter.observe(s));
 }
 

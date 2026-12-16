@@ -23,9 +23,10 @@ ignoriere es.
   - `deutschland`: deutsche Akteure, Politik, Unternehmen, Forschung
   - `eu`: EU-Institutionen, AI Act, europäische Unternehmen und Länder außer Deutschland
   - `welt`: alles andere
-- Umfang: **insgesamt 5 bis 10 Geschichten** – nur die wirklich wichtigsten des Tages, lieber weniger
-  als Füllstoff. Höchstens Deutschland 5, EU 3, Welt 2 (mehr lehnt die Prüfung ab).
-  Innerhalb jeder Region nach Bedeutung sortieren.
+- Umfang: **pro Region die 2 wichtigsten Geschichten** (Deutschland, EU, Welt), nach Bedeutung sortiert.
+  Nur bei einer wirklich außergewöhnlichen Nachricht (etwa ein historisches Gesetz, ein großer
+  Sicherheitsvorfall, ein Durchbruch, über den alle sprechen) darf pro Region **eine dritte** dazukommen;
+  sie bekommt `"ausnahme": true`. Das ist die seltene Ausnahme, nicht die Regel. Mehr lehnt die Prüfung ab.
 - `titel`: eigene, klare deutsche Überschrift, höchstens etwa 80 Zeichen, ohne Clickbait.
 - `zusammenfassung`: 2–3 Sätze auf Deutsch, nur Fakten aus dem Material. Nichts dazuerfinden.
 - `warum_wichtig`: ein Satz, was das für Menschen oder Unternehmen in Deutschland/Europa bedeutet.
@@ -48,7 +49,9 @@ und ändere sonst nichts im Repository:
   "lage": "…",
   "deutschland": [
     {"titel": "…", "zusammenfassung": "…", "warum_wichtig": "…",
-     "kategorie": "Politik & Regulierung", "quellen": [3, 17]}
+     "kategorie": "Politik & Regulierung", "quellen": [3, 17]},
+    {"titel": "…", "zusammenfassung": "…", "warum_wichtig": "…",
+     "kategorie": "Forschung", "quellen": [8]}
   ],
   "eu": [],
   "welt": []

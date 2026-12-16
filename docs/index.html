@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>AI-News</title>
   <meta name="description" content="Täglicher KI-Überblick mit Fokus auf Deutschland und Europa">
-  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#1b1f4b" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151a3f" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="AI-News">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -17,37 +17,40 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="kopf">
-    <div class="kopf-innen">
-      <div>
+  <header class="held">
+    <div class="held-innen breite">
+      <div class="held-zeile">
         <p class="marke">AI-News</p>
-        <h1 id="datum">Lädt …</h1>
+        <div class="knoepfe">
+          <button id="btn-neu" class="icon-btn" aria-label="Aktualisieren">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg>
+          </button>
+          <button id="btn-archiv" class="icon-btn" aria-label="Frühere Ausgaben">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+          </button>
+        </div>
       </div>
-      <div class="knoepfe">
-        <button id="btn-neu" class="icon-btn" aria-label="Aktualisieren">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg>
-        </button>
-        <button id="btn-archiv" class="icon-btn" aria-label="Frühere Ausgaben">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
-        </button>
-      </div>
+      <h1 id="datum">Lädt …</h1>
+      <p id="untertitel" class="untertitel"></p>
+      <section id="lage" class="lage" hidden>
+        <p id="lage-text"></p>
+      </section>
     </div>
-    <nav class="reiter" aria-label="Abschnitte">
-      <a href="#deutschland">Deutschland <span data-zahl="deutschland"></span></a>
-      <a href="#eu">EU <span data-zahl="eu"></span></a>
-      <a href="#welt">Welt <span data-zahl="welt"></span></a>
-    </nav>
   </header>
 
-  <main id="inhalt">
+  <nav class="reiter-leiste" aria-label="Abschnitte">
+    <div class="reiter breite">
+      <a href="#deutschland" class="deutschland">Deutschland <span data-zahl="deutschland"></span></a>
+      <a href="#eu" class="eu">EU <span data-zahl="eu"></span></a>
+      <a href="#welt" class="welt">Welt <span data-zahl="welt"></span></a>
+    </div>
+  </nav>
+
+  <main id="inhalt" class="breite">
     <div id="hinweis-archiv" class="hinweis-archiv" hidden>
       <span>Ältere Ausgabe</span>
       <button id="btn-heute" class="link-btn">Zur aktuellen Ausgabe</button>
     </div>
-    <section id="lage" class="lage" hidden>
-      <h2>Die Lage</h2>
-      <p id="lage-text"></p>
-    </section>
     <div id="abschnitte"></div>
     <div id="leer" class="leer" hidden></div>
     <footer id="fuss" class="fuss"></footer>

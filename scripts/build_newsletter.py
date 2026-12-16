@@ -53,8 +53,11 @@ KI_LOCKER = re.compile(
 WOCHENTAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 KATEGORIEN = ["Politik & Regulierung", "Wirtschaft & Startups", "Forschung",
               "Produkte & Modelle", "Gesellschaft", "Sicherheit"]
-# Höchstzahl Geschichten pro Region (zusammen höchstens 10) – lieber wenige wichtige als viele.
-GRENZEN = {"deutschland": 5, "eu": 3, "welt": 2}
+# Pro Region die 2 wichtigsten Geschichten; eine dritte nur als markierte Ausnahme
+# ("ausnahme": true) für wirklich außergewöhnliche Nachrichten.
+REGEL = 2
+AUSNAHMEN = 1
+REGIONEN = ("deutschland", "eu", "welt")
 
 
 # --------------------------------------------------------------------------- Feeds
@@ -181,21 +184,27 @@ def pruefen(roh: object, anzahl: int) -> dict | None:
         liste = roh.get(region)
         if not isinstance(liste, list):
             return None
-        sauber = []
+        sauber, regel, ausnahmen = [], 0, 0
         for s in liste:
             if not isinstance(s, dict) or not isinstance(s.get("titel"), str) or not s["titel"].strip():
                 continue
             quellen = [i for i in s.get("quellen", []) if isinstance(i, int) and 0 <= i < anzahl]
             if not quellen:
                 continue
+            ausnahme = s.get("ausnahme") is True
+            if ausnahme and ausnahmen >= AUSNAHMEN or not ausnahme and regel >= REGEL:
+                continue  # nach Bedeutung sortiert: Überzählige fallen weg
+            ausnahmen += ausnahme
+            regel += not ausnahme
             sauber.append({
                 "titel": s["titel"].strip()[:200],
                 "zusammenfassung": str(s.get("zusammenfassung", "")).strip()[:1200],
                 "warum_wichtig": str(s.get("warum_wichtig", "")).strip()[:500],
                 "kategorie": s.get("kategorie") if s.get("kategorie") in KATEGORIEN else "",
                 "quellen": quellen,
+                "ausnahme": ausnahme,
             })
-        aus[region] = sauber[:GRENZEN[region]]  # nach Bedeutung sortiert: Überzählige fallen weg
+        aus[region] = sauber
     if not any(aus[r] for r in ("deutschland", "eu", "welt")):
         return None
     return aus
@@ -207,9 +216,9 @@ def ohne_claude(meldungen: list[dict], hinweis: str) -> dict:
     for i, m in enumerate(meldungen):
         region = ziel[m["region"]]
         liste = aus[region]
-        if len(liste) < GRENZEN[region]:
+        if len(liste) < REGEL:
             liste.append({"titel": m["titel"], "zusammenfassung": m["text"], "warum_wichtig": "",
-                          "kategorie": "", "quellen": [i]})
+                          "kategorie": "", "quellen": [i], "ausnahme": False})
     return aus
 
 
@@ -323,10 +332,14 @@ def pruefen_befehl() -> int:
     if not isinstance(a, dict) or a.get("stand") != m["stand"]:
         print("FEHLER: 'stand' fehlt oder passt nicht zu eingang/meldungen.json")
         return 1
-    zu_viele = [f"{r} {len(a[r])}/{g}" for r, g in GRENZEN.items()
-                if isinstance(a.get(r), list) and len(a[r]) > g]
+    zu_viele = []
+    for r in REGIONEN:
+        liste = [s for s in a.get(r) or [] if isinstance(s, dict)] if isinstance(a.get(r), list) else []
+        ausn = sum(s.get("ausnahme") is True for s in liste)
+        if len(liste) - ausn > REGEL or ausn > AUSNAHMEN:
+            zu_viele.append(f"{r}: {len(liste) - ausn} regulär/{REGEL}, {ausn} Ausnahme/{AUSNAHMEN}")
     if zu_viele:
-        print("FEHLER: zu viele Geschichten (" + ", ".join(zu_viele) + ") – nur die wichtigsten behalten")
+        print("FEHLER: zu viele Geschichten (" + "; ".join(zu_viele) + ") – nur die wichtigsten behalten")
         return 1
     geprueft = pruefen(a, len(m["meldungen"]))
     if geprueft is None:

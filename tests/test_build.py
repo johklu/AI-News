@@ -81,14 +81,27 @@ class PruefenTests(unittest.TestCase):
 
     def test_obergrenze_pro_region(self):
         roh = self.gueltig()
-        roh["deutschland"] = [dict(roh["deutschland"][0], titel=f"T{i}") for i in range(8)]
+        roh["deutschland"] = [dict(roh["deutschland"][0], titel=f"T{i}") for i in range(5)]
         aus = b.pruefen(roh, anzahl=2)
-        self.assertEqual([s["titel"] for s in aus["deutschland"]], ["T0", "T1", "T2", "T3", "T4"])
-        self.assertLessEqual(sum(b.GRENZEN.values()), 10)
+        self.assertEqual([s["titel"] for s in aus["deutschland"]], ["T0", "T1"])
+
+    def test_ausnahme_als_drittes_thema(self):
+        roh = self.gueltig()
+        s = roh["deutschland"][0]
+        roh["deutschland"] = [dict(s, titel="A"), dict(s, titel="B", ausnahme=True),
+                              dict(s, titel="C"), dict(s, titel="D"), dict(s, titel="E", ausnahme=True)]
+        aus = b.pruefen(roh, anzahl=2)
+        self.assertEqual([x["titel"] for x in aus["deutschland"]], ["A", "B", "C"])
+        self.assertEqual([x["ausnahme"] for x in aus["deutschland"]], [False, True, False])
+
+    def test_ausnahme_nur_bei_true(self):
+        roh = self.gueltig()
+        roh["deutschland"][0]["ausnahme"] = "ja"
+        self.assertFalse(b.pruefen(roh, anzahl=2)["deutschland"][0]["ausnahme"])
 
     def test_schlagzeilen_obergrenze(self):
         m = [{"titel": str(i), "text": "", "quelle": "Q", "link": "https://a", "region": "de"} for i in range(20)]
-        self.assertEqual(len(b.ohne_claude(m, "")["deutschland"]), b.GRENZEN["deutschland"])
+        self.assertEqual(len(b.ohne_claude(m, "")["deutschland"]), b.REGEL)
 
     def test_kaputte_ausgaben(self):
         self.assertIsNone(b.pruefen([], 2))

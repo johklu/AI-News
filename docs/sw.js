@@ -1,5 +1,5 @@
 // Offline-Unterstützung: App-Hülle aus dem Cache, Nachrichten zuerst aus dem Netz.
-const VERSION = "ainews-v1";
+const VERSION = "ainews-v2";
 const HUELLE = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest",
                 "icons/icon.svg", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 
