@@ -43,8 +43,10 @@ jobs:
         id: modus
         run: |
           heute_gesammelt=$(python -c "import json,datetime,zoneinfo as z; s=json.load(open('eingang/meldungen.json'))['stand']; b=z.ZoneInfo('Europe/Berlin'); print(int(datetime.datetime.fromisoformat(s).astimezone(b).date()==datetime.datetime.now(b).date()))" 2>/dev/null || echo 0)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$heute_gesammelt" = "1" ]; then
+          stunde=$(TZ=Europe/Berlin date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$heute_gesammelt" = "1" ] || [ "$stunde" -lt 4 ] || [ "$stunde" -ge 12 ]; }; then
             # GitHub startet den Zeitplan oft Stunden zu spät; die Redaktion hat dann längst gesammelt.
+            # Als Rückfall taugt er nur morgens – nachts würde er sonst schon den nächsten Tag anlegen.
             echo "schritt=nur-app" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" != "push" ]; then
             echo "schritt=sammeln" >> "$GITHUB_OUTPUT"
@@ -53,6 +55,15 @@ jobs:
           else
             echo "schritt=nur-app" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Auf neuesten Stand bringen
+        # Folgen zwei Pushes kurz aufeinander, liegt main schon weiter als dieser Checkout
+        # (inkl. Bot-Commit des vorigen Laufs). Auf dem neuesten Stand bauen statt später
+        # beim Rebase an docs/data zu scheitern.
+        if: steps.modus.outputs.schritt != 'nur-app'
+        run: |
+          git fetch -q origin main
+          git reset -q --hard origin/main
 
       - name: Meldungen sammeln
         if: steps.modus.outputs.schritt == 'sammeln'
@@ -66,8 +77,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add eingang docs/data
           git diff --cached --quiet || git commit -m "Ausgabe $(TZ=Europe/Berlin date +%F) (${{ steps.modus.outputs.schritt }})"
-          git pull --rebase -q origin main
-          git push
+          # Falls währenddessen doch noch jemand pusht: bei Konflikten in den erzeugten
+          # Dateien gewinnt dieser (neuere) Lauf.
+          for versuch in 1 2 3; do
+            git pull --rebase -q -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          exit 1
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
