@@ -1,11 +1,35 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen! Beim G20-Gipfel in Miami dominierten KI und Energie die Abschlusserklärung, und die Bundesregierung plant eigene KI-Modelle für Roboter. Die britische Wettbewerbsbehörde zwingt Meta, andere KI-Agenten in WhatsApp zuzulassen.",
  "deutschland": [
   {
-   "titel": "News, Wirtschaft: Bundesregierung plant eigene KI-Modelle für Roboter bis 2031 - tixio - Nachrichten",
-   "zusammenfassung": "News, Wirtschaft: Bundesregierung plant eigene KI-Modelle für Roboter bis 2031 tixio - Nachrichten",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "G20-Gipfel: KI und Energie bestimmen die Abschlusserklärung",
+   "zusammenfassung": "Beim G20-Gipfel in Miami waren sichere Energiequellen und der Umgang mit KI die beherrschenden Themen; Ukraine und Klima fehlen in der Abschlusserklärung. Kanzler Merz sprach über KI und die Ukraine, über globale KI-Regeln sind sich Trump, Xi und die Europäer aber uneins.",
+   "warum_wichtig": "Ohne gemeinsame globale Regeln bleibt der AI Act Europas wichtigstes Instrument.",
+   "kategorie": "Politik & Regulierung",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSU9wZTF2WTlaYm9QTjNGdFJzd3NKME5HV2pZamwtdktTdnM1QTVMRkw1dnppNC1Ka0RxdmdfRExQY21FMVdxQU5tVU5YY3lzVnZsbWl2cVJjT1pUUnNka0pfek1qQmp2NlZDS25pUnRuTFR1NHhmUUc0bWpCVUgwNFU5YW9vQW9lcThfZEFXTXgzX05LNzRmbTlYZlRDV29xbzUwUGcwaFU1Z3Z1RGQxVTRqWEYzZk9vQVVNTUNtNUtOOE01dkl5dVdoaHVjTkd3NkI1OTk0aXdoQkE3OHlabzFiYnJuMkhBRmpRMF9xN1RhNDRua0RTakFoSjBhcDF6VklGQlQwQkxFd2pXcUN4aURB?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlRPaDVULTh5ZmNDcTQ4ZW0xeG1aeG5rb2FMbE8tV3RfQTBCV0RtTkJTc3JmLTFCUnlYSjlsaXhiNkE4Q2pUaVNXb2FGY2RiZi1OcUlMY0N2clU1aWlkczdzdTB1Y1AwdS1OOEpmWkNNWDg0X3ZXdjV0a2NabnFEbWRKQm1UNVJyMGFGSWNUbzc2aGRwMEFGVXZNQkJTYzVMeWgzSDdqSlBsVm1KU1QzajI0bW4zQWJFZkdLYUJ0V2I?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Bundesregierung plant eigene KI-Modelle für Roboter bis 2031",
+   "zusammenfassung": "Die Bundesregierung plant, bis 2031 eigene KI-Modelle für Roboter zu entwickeln.",
+   "warum_wichtig": "Deutschland will in der Robotik-KI eigene Fähigkeiten aufbauen statt sich auf ausländische Modelle zu verlassen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
@@ -14,121 +38,93 @@
    ]
   },
   {
-   "titel": "OCBC-Tochter bringt KI-Tool für Aktien auf den Markt - MarketScreener Deutschland",
-   "zusammenfassung": "OCBC-Tochter bringt KI-Tool für Aktien auf den Markt MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Digitalministerium will „Gesundheits-KI Made in Germany“",
+   "zusammenfassung": "Robert Heinrich vom Digitalministerium sieht große Chancen für Gesundheits-KI. Er fordert besser nutzbare Daten und mehr Rechenleistung.",
+   "warum_wichtig": "Gesundheits-KI könnte Patientinnen und Patienten in Deutschland zugutekommen, braucht aber bessere Daten.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0lUaVJBNzh0QVpGUGtQT0tVMUZIWG5UTC1SWGJDWlpnRlA1SXNBSHlXdVZDVVg4dmFWMkJCRUF5Um5MZEE1ZG9yNGFETEswelVOT1lRTWxwSE55aWhmSDlkdFV5YUMwRkxKb1Z3MHVPRy1MTGk2UURaRzFoZmZyX0hWMHZGaEFtTFk0VGNUbTFRYzBrS0J5Y1ZPR3N5TUItMzhOSjA4OHN4c2syaDJXTU8wUHFreVdlZlBr?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Digital-Health-Digitalministerium-will-Gesundheits-KI-Made-in-Germany-11561437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   },
   {
-   "titel": "Deutsche Wirtschaft 2027: Strohfeuer oder Stärkephase? - Freie Presse",
-   "zusammenfassung": "Deutsche Wirtschaft 2027: Strohfeuer oder Stärkephase? Freie Presse",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KI-Chatbots schicken Wanderer auf gefährliche Routen",
+   "zusammenfassung": "Bergretter berichten von immer mehr Einsätzen nach Tourenplanung mit KI. Ein Wanderer hat sich nach Hilfe von ChatGPT lebensgefährlich verletzt.",
+   "warum_wichtig": "Wer in den Bergen unterwegs ist, sollte KI-Routen nicht ungeprüft übernehmen.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemhlSE5LNjAwQ1Y2U0NwaGdOcV9TenY0QVNuc0Nzd2JCb216Nk1acFZiN1JQU0ZKbXVmOGIxaXZwUTF3SmktUmlraVhJaktoTklzT2c0YU05V2ZKczVadmc3RGc2NTFoTWVLb0pYTmY2c0RDQ1VUNFNUMENFVXpldmRVaXRNdGdQblBmSkc2WEVUbk5FZ0E4QWxPc01PeFRpRjJ5U0NWTVotNTFORllGUWtfeWIwOWM3TTl3?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "News, Politik: Juli Zeh will Gesetz gegen KI-generierte Klageschriften - tixio - Nachrichten",
-   "zusammenfassung": "News, Politik: Juli Zeh will Gesetz gegen KI-generierte Klageschriften tixio - Nachrichten",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTTFMQWlBc25XTzNhOWd4SEl3amhEbmJ4Qnk5dWlWMWNmMDJzRjhmVEYtZkc4Y3BZdnAwT2xKMkY4VEJJWURWb1o3NlgtRkxZbmZ4TVdiWk9yMnV3ZGJfeENQYTU0QTVRZjVfMGdDTHJ2b29kUEhDTlNQczQ2LWh6WW9WNHpwbURyYmdhVi1BZXlSZ28?oc=5"
-    }
-   ]
-  },
-  {
-   "titel": "Trump, Xi und die Europäer uneins über globale KI-Regeln - MarketScreener Deutschland",
-   "zusammenfassung": "Trump, Xi und die Europäer uneins über globale KI-Regeln MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSU9wZTF2WTlaYm9QTjNGdFJzd3NKME5HV2pZamwtdktTdnM1QTVMRkw1dnppNC1Ka0RxdmdfRExQY21FMVdxQU5tVU5YY3lzVnZsbWl2cVJjT1pUUnNka0pfek1qQmp2NlZDS25pUnRuTFR1NHhmUUc0bWpCVUgwNFU5YW9vQW9lcThfZEFXTXgzX05LNzRmbTlYZlRDV29xbzUwUGcwaFU1Z3Z1RGQxVTRqWEYzZk9vQVVNTUNtNUtOOE01dkl5dVdoaHVjTkd3NkI1OTk0aXdoQkE3OHlabzFiYnJuMkhBRmpRMF9xN1RhNDRua0RTakFoSjBhcDF6VklGQlQwQkxFd2pXcUN4aURB?oc=5"
+     "name": "Golem",
+     "url": "https://www.golem.de/news/outdoor-ki-chatbots-schicken-wanderer-auf-gefaehrliche-routen-2612-216410.html"
     }
    ]
   }
  ],
  "eu": [
   {
-   "titel": "House passes CREATE AI Act to make the US AI research resource permanent - MLQ.ai",
-   "zusammenfassung": "House passes CREATE AI Act to make the US AI research resource permanent MLQ.ai",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Britische Behörde zwingt Meta, andere KI-Agenten in WhatsApp zuzulassen",
+   "zusammenfassung": "Die britische Wettbewerbsbehörde CMA hat Meta angewiesen, konkurrierende KI-Agenten in WhatsApp zuzulassen, solange ihre Untersuchung läuft. Zuvor hatte Meta den Agenten Instinct blockiert.",
+   "warum_wichtig": "Der Fall könnte Vorbild für Wettbewerbshüter in der EU sein.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEMzNThqZ0FrblBocTA3SUtYQWFHdnRkNUJtcWp1azVkMS1IWnEzY19XQkw5a2xQck5GWHlzaE8wVmpXRWNYSmJhMEh1cGdfV29tUFNteWVVZlJqT1J0NnVzSUFnX1VpLVBoZktsSXdIamhMWjJPcWJacGlMYzJlTW9TX09zMjRaV0dLU0ktZzdKMWhyRjBINQ?oc=5"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
     }
    ]
   },
   {
-   "titel": "The DeepMind ethos reshaping London's tech scene",
-   "zusammenfassung": "",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Anthropic verweigert britischem Parlament erneut Sicherheitsbericht",
+   "zusammenfassung": "Anthropic verweigert dem britischen Parlament zum zweiten Mal die ungeschwärzte Fassung des METR-Sicherheitsberichts. Selbst eine vertrauliche Einsicht lehnt das Unternehmen ab und bietet stattdessen ein Gespräch an.",
+   "warum_wichtig": "Der Streit zeigt, wie schwer sich Parlamente in Europa mit der Kontrolle von KI-Laboren tun.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "Sifted",
-     "url": "https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/"
-    }
-   ]
-  },
-  {
-   "titel": "House passes CREATE AI Act for research access - CASRAI",
-   "zusammenfassung": "House passes CREATE AI Act for research access CASRAI",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmlnempIU1M2dmktc3JQWVFXOFliNjhZRFJJQnVIX0lRZ0RtcTBaMURHZS10cjdTMldXT2lnNzQ5OGdzMHlabGZYWTNnRlZScWlnMUdPRUV0Vmpib3BWZ2lhNlppN292bDVSdFFvTHhJck1wcGxIS3Q5cTM1NWlpUi1OUQ?oc=5"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/britisches-parlament-blitzt-zum-zweiten-mal-ab-anthropic-gibt-ungeschwaerzten-sicherheitsbericht-nicht-heraus/"
     }
    ]
   }
  ],
  "welt": [
   {
-   "titel": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "zusammenfassung": "Muse app will be available only on iOS in India at launch",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Nvidia stoppt zugelassene Chip-Lieferungen nach China",
+   "zusammenfassung": "Nvidia setzt die Lieferung mehrerer KI-Chips nach China aus, obwohl diese den geltenden US-Exportregeln entsprechen.",
+   "warum_wichtig": "Die Entscheidung verschärft den Chip-Konflikt zwischen den USA und China, der auch europäische Lieferketten betrifft.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/nvidia-setzt-china-lieferungen-fuer-zugelassene-ki-chips-aus/"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
     }
    ]
   },
   {
-   "titel": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "zusammenfassung": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Meta soll 20 Millionen Bücher fürs KI-Training gescannt und zerstört haben",
+   "zusammenfassung": "Internen Dokumenten zufolge hat Meta binnen weniger Monate 20 Millionen Bücher gekauft, eingescannt und offenbar zerstört, um seine KI zu trainieren.",
+   "warum_wichtig": "Der Fall befeuert die Debatte über Urheberrecht und KI-Training, auch in Europa.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+     "name": "Golem",
+     "url": "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Meta-Projekt-fuers-KI-Training-20-Millionen-Buecher-scannen-und-zerstoeren-11560975.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ]
   }
  ],
  "datum": "2026-12-16",
- "erstellt": "2026-12-16T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-16T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
