@@ -1,28 +1,28 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen! Der Digitalminister will beim Bau von Rechenzentren Tempo machen, und Finnlands Präsident warnt vor einer KI-Katastrophe. In den USA muss Google eine Milliarde Dollar Strafe zahlen, und vier Bundesstaaten verklagen große KI-Konzerne.",
  "deutschland": [
   {
-   "titel": "Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher",
-   "zusammenfassung": "Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Digitalminister will mehr Rechenzentren in Deutschland",
+   "zusammenfassung": "Der Digitalminister fordert, beim Bau von Rechenzentren in Deutschland jetzt Tempo zu machen.",
+   "warum_wichtig": "Ohne mehr Rechenzentren kann Deutschland beim KI-Ausbau kaum mithalten.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV092RXVjVXpjOVVsZ0Zad0NaOTVwQVlJY2w2Z2QtSXJpXzk2Yl9yVWtKbkRRWnRhVUZpbjJlY1owWXBnWXp5THNoUDlfQXpIcTBoX2VJeWV2YmV3eTFZYzNfTTdsSFFxTlN0VE1wU2k0UHI1VmFaWS1rSG1sLWhISEJPRUxhRWNud2pER3dkbzZ5Yy1od3ZES1J2M28tNUJoN0FaOEVSYmtIaERaVGZScDVLM05ZR2RwOHk2ZUEyU2k2RmlaTTRhRl8wM3NLNGlsaF9GY1dB?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "#heiseshow: Digitaler Führerschein, Bücherzerstörung und KI, Jahresrückblick",
-   "zusammenfassung": "In der #heiseshow: Was taugt der digitale Führerschein, warum zerstört Meta Bücher für KI und was waren unsere persönlichen Highlights 2026?",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Deutsche Digitale Bibliothek bekommt vier Millionen Euro für KI-Suche",
+   "zusammenfassung": "Die Deutsche Digitale Bibliothek erhält vier Millionen Euro, um eine KI-gestützte Suche aufzubauen.",
+   "warum_wichtig": "Kulturgut aus deutschen Archiven und Museen könnte damit leichter auffindbar werden.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/heiseshow-Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-11563633.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jQmJXN2xvOUlRNVZPVkNOOHY4Wlc3V0EzMWZqQy1MUXFKNU05T3VneF9xQmFZMkRyZjFqLXFyZVFXVjVpa2pfNk9pQlBldnFsajFKWVBJUjRWajA0bnU2QXIyT09mUUFfMTJLTV9LVm1kMFl4aVV2ZDJlNjRlUQ?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,27 +30,27 @@
  ],
  "eu": [
   {
-   "titel": "KI-Freigaben – was die IT entscheiden sollte (und was nicht) - CIO DE",
-   "zusammenfassung": "KI-Freigaben – was die IT entscheiden sollte (und was nicht) CIO DE",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Finnlands Präsident warnt vor einer KI-Katastrophe",
+   "zusammenfassung": "Finnlands Präsident Alexander Stubb sagt voraus, dass es innerhalb der nächsten sechs Monate eine KI-Katastrophe geben wird. t3n hält das für übertrieben, aber nützlich.",
+   "warum_wichtig": "Die Warnung eines europäischen Staatschefs dürfte die Debatte über KI-Sicherheit in der EU befeuern.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXRaVnNHdWxFSW9aYXd2dVdCUzVSUU9kVFpsbVRqdlRCZ1pSd2RmQTAwNVFUelpYWXJaaVlSNXJRdFBGd1hTNEdVZnF3SWQ0amY5ZFFUaHFlRnpiaVpFdkhyS3VqQTU2WGZMcTZhRWMxNlZLRDBPMjFrVmtfY3lVVnUtOEhoRmVwRjJvbmFNdUFVMm9rQzR5WlR1cnM?oc=5"
+     "name": "t3n",
+     "url": "https://t3n.de/news/finnlands-praesident-warnt-vor-einer-ki-katastrophe-das-ist-uebertrieben-aber-nuetzlich-1778944"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn",
-   "zusammenfassung": "",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "RTR soll Aufsicht nach KI-Durchführungsgesetz übernehmen",
+   "zusammenfassung": "Laut Kleiner Zeitung soll die Behörde RTR die Aufsicht nach dem geplanten KI-Durchführungsgesetz übernehmen.",
+   "warum_wichtig": "Die EU-Staaten legen gerade fest, wer den AI Act bei ihnen überwacht.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Sifted",
-     "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPclZPbHNCVWw1a3dncUdLSnR1TXhUV2gzVGV3LWdnbXJTT01tMF9FQW5kTnpLcW1TbmI2QmpEOVplb1JwajBSUzJncDlQVk5QTDFJM0RHNTdVajkzeVNjWklTdnVVc1p6N1VmSF8wOVpaZVFSUFM0UVFSS1M0YnJpd0JhVVhZVDBVNEU2djRDbnpKTWRGeG1jMWFpZm5GNk15RXR1dTRjQ3lVUQ?oc=5"
     }
    ],
    "ausnahme": false
@@ -58,35 +58,55 @@
  ],
  "welt": [
   {
-   "titel": "How Higgsfield built a fast-growing business around AI video",
-   "zusammenfassung": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Google zahlt eine Milliarde Dollar, weil es Kindern KI aufzwang",
+   "zusammenfassung": "Google hat Kindern ungefragt KI in der Suche und im Chatbot Gemini zugeschoben und zahlt dafür eine Milliarde Dollar, die bislang höchste US-Strafe nach Kinderdatenschutz. Im Vergleich mit der FTC erlaubt Google Schulen nun, KI in der Suche abzuschalten.",
+   "warum_wichtig": "Der Fall zeigt, dass KI-Funktionen nicht ungefragt in Produkte für Kinder gehören, auch in Europa.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "Ars Technica AI",
+     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcE4wQllvc0ZCQUhoaFRCU0tkN2VaQnBYX3JXM3d5a2d6T3ZtU3hQX1k4Ykh5dEg2SHlad1dsbnhKaG9Rd1NRM0NyTTBmbTA3dHZVaWw2MTRKdDk0bWZ6R3dsdzJtV3RrN0RFNDhwNEs0WkJ1eTlhNHJIdTFPZmZDdUVHRjJhRHI1Uzd3ZUhvNk00ZDA3cDJWZ0t4MldUSHBh?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "zusammenfassung": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Vier US-Bundesstaaten verklagen KI-Konzerne",
+   "zusammenfassung": "Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp für riskante KI erwirken, unter anderem gegen OpenAI, Anthropic, Google, Meta und SpaceX. Sie führen dabei die Warnungen der KI-Chefs selbst gegen deren Unternehmen ins Feld.",
+   "warum_wichtig": "Gerichte könnten in den USA schneller Grenzen setzen als neue Gesetze.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     }
    ],
    "ausnahme": false
   }
  ],
  "datum": "2026-12-17",
- "erstellt": "2026-12-17T06:42+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-17T06:43+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
