@@ -1,0 +1,108 @@
+{
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "deutschland": [
+  {
+   "titel": "Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher",
+   "zusammenfassung": "Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "#heiseshow: Digitaler Führerschein, Bücherzerstörung und KI, Jahresrückblick",
+   "zusammenfassung": "In der #heiseshow: Was taugt der digitale Führerschein, warum zerstört Meta Bücher für KI und was waren unsere persönlichen Highlights 2026?",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/heiseshow-Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-11563633.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "eu": [
+  {
+   "titel": "KI-Freigaben – was die IT entscheiden sollte (und was nicht) - CIO DE",
+   "zusammenfassung": "KI-Freigaben – was die IT entscheiden sollte (und was nicht) CIO DE",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXRaVnNHdWxFSW9aYXd2dVdCUzVSUU9kVFpsbVRqdlRCZ1pSd2RmQTAwNVFUelpYWXJaaVlSNXJRdFBGd1hTNEdVZnF3SWQ0amY5ZFFUaHFlRnpiaVpFdkhyS3VqQTU2WGZMcTZhRWMxNlZLRDBPMjFrVmtfY3lVVnUtOEhoRmVwRjJvbmFNdUFVMm9rQzR5WlR1cnM?oc=5"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn",
+   "zusammenfassung": "",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Sifted",
+     "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "welt": [
+  {
+   "titel": "How Higgsfield built a fast-growing business around AI video",
+   "zusammenfassung": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "zusammenfassung": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "datum": "2026-12-17",
+ "erstellt": "2026-12-17T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 100,
+ "feeds": {
+  "The Decoder": "10 Meldungen",
+  "heise online": "20 Meldungen",
+  "t3n": "10 Meldungen",
+  "Golem": "8 Meldungen",
+  "netzpolitik.org": "1 Meldungen",
+  "tagesschau": "4 Meldungen",
+  "Google News (KI Deutschland)": "70 Meldungen",
+  "Google News (EU KI-Politik)": "36 Meldungen",
+  "Google News (Europe AI)": "32 Meldungen",
+  "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
+  "Sifted": "3 Meldungen",
+  "TechCrunch AI": "20 Meldungen",
+  "The Verge AI": "9 Meldungen",
+  "MIT Technology Review": "3 Meldungen",
+  "Ars Technica AI": "5 Meldungen"
+ }
+}
