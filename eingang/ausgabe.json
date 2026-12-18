@@ -1,0 +1,34 @@
+{
+  "stand": "2026-12-18T05:42:16+00:00",
+  "lage": "Guten Morgen und schönes Wochenende! Der Bundesgerichtshof legt dem EuGH die Frage vor, ob KI-Training geschützte Werke nutzen darf, und Mistral bringt zwei neue offene Modelle. In den USA soll Handelsminister Lutnick zufolge geschmuggelte KI-Chips künftig per Software unbrauchbar gemacht werden.",
+  "deutschland": [
+    {"titel": "BGH legt EuGH Urheberrechtsfrage zum KI-Training vor",
+     "zusammenfassung": "Darf KI-Training urheberrechtlich geschützte Werke nutzen? Der Bundesgerichtshof hat dem Europäischen Gerichtshof einen Rechtsstreit um den Laion-Datensatz zur Klärung vorgelegt.",
+     "warum_wichtig": "Das Urteil des EuGH wird für alle KI-Anbieter und Kreativen in der EU maßgeblich sein.",
+     "kategorie": "Politik & Regulierung", "quellen": [53]},
+    {"titel": "Deutschland führt in Europa bei KI-Patenten für die Medizin",
+     "zusammenfassung": "Laut einer Studie des Europäischen Patentamts ist Deutschland bei KI-Patentanmeldungen in der Medizin Europas wichtigstes Herkunftsland.",
+     "warum_wichtig": "Bei medizinischer KI hat Deutschland eine Stärke, auf der Forschung und Firmen aufbauen können.",
+     "kategorie": "Forschung", "quellen": [51]}
+  ],
+  "eu": [
+    {"titel": "Mistral bringt zwei neue offene KI-Modelle",
+     "zusammenfassung": "Das französische KI-Start-up Mistral hat mit Mistral 5 Nano und Flash zwei kleinere offene Modelle veröffentlicht, die bei Leistung und Effizienz mit chinesischen Konkurrenten mithalten sollen. Sie verarbeiten bis zu eine Million Token Kontext.",
+     "warum_wichtig": "Starke offene Modelle aus Europa machen Firmen unabhängiger von Anbietern aus den USA und China.",
+     "kategorie": "Produkte & Modelle", "quellen": [43, 23, 12]},
+    {"titel": "Burnham setzt in Zehnjahresplan auf KI-Souveränität für Großbritannien",
+     "zusammenfassung": "Burnham treibt in einem Zehnjahresplan für Großbritannien die KI-Souveränität voran.",
+     "warum_wichtig": "Auch außerhalb der EU wollen europäische Länder bei KI unabhängiger werden.",
+     "kategorie": "Politik & Regulierung", "quellen": [65]}
+  ],
+  "welt": [
+    {"titel": "Lutnick will geschmuggelte KI-Chips per Software unbrauchbar machen",
+     "zusammenfassung": "US-Handelsminister Howard Lutnick will Chiphersteller verpflichten, exportbeschränkte Chips mit Software auszustatten, die sie an verbotenen Orten unbrauchbar macht. Bei seiner Anhörung zum Nvidia-Skandal im Senat stellte er sich hinter Nvidia-Chef Jensen Huang; der Nvidia-Vorstand soll im nächsten Jahr öffentlich aussagen.",
+     "warum_wichtig": "Solche Vorgaben könnten auch Chips betreffen, die in Europa gekauft und betrieben werden.",
+     "kategorie": "Politik & Regulierung", "quellen": [30, 28, 50, 91]},
+    {"titel": "Signal-Chefin warnt: KI könnte private Nachrichten beenden",
+     "zusammenfassung": "Meredith Whittaker, Präsidentin der Signal Foundation, warnt, dass KI private Kommunikation innerhalb von zwei Jahren beenden könnte.",
+     "warum_wichtig": "Die Warnung betrifft alle, die verschlüsselte Messenger nutzen, auch in Europa.",
+     "kategorie": "Sicherheit", "quellen": [38]}
+  ]
+}
