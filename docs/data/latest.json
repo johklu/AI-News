@@ -1,28 +1,28 @@
 {
- "lage": "Guten Morgen! Der Digitalminister will beim Bau von Rechenzentren Tempo machen, und Finnlands Präsident warnt vor einer KI-Katastrophe. In den USA muss Google eine Milliarde Dollar Strafe zahlen, und vier Bundesstaaten verklagen große KI-Konzerne.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Digitalminister will mehr Rechenzentren in Deutschland",
-   "zusammenfassung": "Der Digitalminister fordert, beim Bau von Rechenzentren in Deutschland jetzt Tempo zu machen.",
-   "warum_wichtig": "Ohne mehr Rechenzentren kann Deutschland beim KI-Ausbau kaum mithalten.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
+   "zusammenfassung": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV092RXVjVXpjOVVsZ0Zad0NaOTVwQVlJY2w2Z2QtSXJpXzk2Yl9yVWtKbkRRWnRhVUZpbjJlY1owWXBnWXp5THNoUDlfQXpIcTBoX2VJeWV2YmV3eTFZYzNfTTdsSFFxTlN0VE1wU2k0UHI1VmFaWS1rSG1sLWhISEJPRUxhRWNud2pER3dkbzZ5Yy1od3ZES1J2M28tNUJoN0FaOEVSYmtIaERaVGZScDVLM05ZR2RwOHk2ZUEyU2k2RmlaTTRhRl8wM3NLNGlsaF9GY1dB?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Deutsche Digitale Bibliothek bekommt vier Millionen Euro für KI-Suche",
-   "zusammenfassung": "Die Deutsche Digitale Bibliothek erhält vier Millionen Euro, um eine KI-gestützte Suche aufzubauen.",
-   "warum_wichtig": "Kulturgut aus deutschen Archiven und Museen könnte damit leichter auffindbar werden.",
-   "kategorie": "Gesellschaft",
+   "titel": "Deutsche Telekom Aktie: KI-Assistent geht in die Beta! - Börse Express",
+   "zusammenfassung": "Deutsche Telekom Aktie: KI-Assistent geht in die Beta! Börse Express",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jQmJXN2xvOUlRNVZPVkNOOHY4Wlc3V0EzMWZqQy1MUXFKNU05T3VneF9xQmFZMkRyZjFqLXFyZVFXVjVpa2pfNk9pQlBldnFsajFKWVBJUjRWajA0bnU2QXIyT09mUUFfMTJLTV9LVm1kMFl4aVV2ZDJlNjRlUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEh1dmQwd2VtejlWWXNZOHpNTGZnM0FTaC1ESUhWd2VwMFdCOXlLSHVBU3FTWGljOTBNYnNmczhaSjA3RGU0VWFnUENJR1l5cmlnMGZxOUx3LUlxVnNpQ1YyRVcxMklMTVdsUUFUOHBWcXpKY1VSVFlpRnZWMW1vbHRZeE1MNTlPVUNjMGJtdmVCaFVhS1c1NnV6ZXk5ai1pekJuc1J2MA?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,27 +30,27 @@
  ],
  "eu": [
   {
-   "titel": "Finnlands Präsident warnt vor einer KI-Katastrophe",
-   "zusammenfassung": "Finnlands Präsident Alexander Stubb sagt voraus, dass es innerhalb der nächsten sechs Monate eine KI-Katastrophe geben wird. t3n hält das für übertrieben, aber nützlich.",
-   "warum_wichtig": "Die Warnung eines europäischen Staatschefs dürfte die Debatte über KI-Sicherheit in der EU befeuern.",
-   "kategorie": "Sicherheit",
+   "titel": "Koa Decisions: Salesforce führt KI-Entscheidungsindex mit 80,64 Punkten an - AD HOC NEWS",
+   "zusammenfassung": "Koa Decisions: Salesforce führt KI-Entscheidungsindex mit 80,64 Punkten an AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "t3n",
-     "url": "https://t3n.de/news/finnlands-praesident-warnt-vor-einer-ki-katastrophe-das-ist-uebertrieben-aber-nuetzlich-1778944"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1R3QVZoTzFERE4xbHVHTjVfSlB5Q09sU29pZlZfWDhPekFZUThwQjZMWHMzaWFmUmZBVGdPQ1M0REZSdHJxZW1iYmNYZEhwM25CNEljbG53UW0zSVV1bm1maDBJaDhzVG5JYi12S0R3X0dhaUZOdTQtSlJ0LXdkWjNRb3VtelRxQTNXQlpjNzZVNFJqSHN0NTBDV2NRbXY2QmVSNlNoR3doaTMtZ1ZrMVZXb0VpQzBTY0M0SndvNTk?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "RTR soll Aufsicht nach KI-Durchführungsgesetz übernehmen",
-   "zusammenfassung": "Laut Kleiner Zeitung soll die Behörde RTR die Aufsicht nach dem geplanten KI-Durchführungsgesetz übernehmen.",
-   "warum_wichtig": "Die EU-Staaten legen gerade fest, wer den AI Act bei ihnen überwacht.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Utilities Used to Be Safe in a Sell-Off. AI Changed That. Here's What Income Investors Should Know. - Nasdaq",
+   "zusammenfassung": "Utilities Used to Be Safe in a Sell-Off. AI Changed That. Here's What Income Investors Should Know. Nasdaq",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPclZPbHNCVWw1a3dncUdLSnR1TXhUV2gzVGV3LWdnbXJTT01tMF9FQW5kTnpLcW1TbmI2QmpEOVplb1JwajBSUzJncDlQVk5QTDFJM0RHNTdVajkzeVNjWklTdnVVc1p6N1VmSF8wOVpaZVFSUFM0UVFSS1M0YnJpd0JhVVhZVDBVNEU2djRDbnpKTWRGeG1jMWFpZm5GNk15RXR1dTRjQ3lVUQ?oc=5"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckhHcFkxNGNYVnVWSWRPbW92RTVyZGo0eWVCVTNjaXlkb3UyYkVhS24zcEdCOTJ4MXhxMk9EWmdTZlhvc1BZYV9iRnY1NGNGbENqZXU0bmdyWnlGVnI2eWNJMllnTElTQ0Z2UV9sNXVYVkl4Y09XaTFWUHFJTWxLS19nZU9VZUNRcmhYWkQzZGJGcVRITE5MUy1XcXFHWmJSUFMxUkFXYTYyU0EzaW0w?oc=5"
     }
    ],
    "ausnahme": false
@@ -58,71 +58,51 @@
  ],
  "welt": [
   {
-   "titel": "Google zahlt eine Milliarde Dollar, weil es Kindern KI aufzwang",
-   "zusammenfassung": "Google hat Kindern ungefragt KI in der Suche und im Chatbot Gemini zugeschoben und zahlt dafür eine Milliarde Dollar, die bislang höchste US-Strafe nach Kinderdatenschutz. Im Vergleich mit der FTC erlaubt Google Schulen nun, KI in der Suche abzuschalten.",
-   "warum_wichtig": "Der Fall zeigt, dass KI-Funktionen nicht ungefragt in Produkte für Kinder gehören, auch in Europa.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "zusammenfassung": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "name": "Ars Technica AI",
-     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-    },
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcE4wQllvc0ZCQUhoaFRCU0tkN2VaQnBYX3JXM3d5a2d6T3ZtU3hQX1k4Ykh5dEg2SHlad1dsbnhKaG9Rd1NRM0NyTTBmbTA3dHZVaWw2MTRKdDk0bWZ6R3dsdzJtV3RrN0RFNDhwNEs0WkJ1eTlhNHJIdTFPZmZDdUVHRjJhRHI1Uzd3ZUhvNk00ZDA3cDJWZ0t4MldUSHBh?oc=5"
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Vier US-Bundesstaaten verklagen KI-Konzerne",
-   "zusammenfassung": "Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp für riskante KI erwirken, unter anderem gegen OpenAI, Anthropic, Google, Meta und SpaceX. Sie führen dabei die Warnungen der KI-Chefs selbst gegen deren Unternehmen ins Feld.",
-   "warum_wichtig": "Gerichte könnten in den USA schneller Grenzen setzen als neue Gesetze.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "zusammenfassung": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-    },
-    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
     }
    ],
    "ausnahme": false
   }
  ],
- "datum": "2026-12-17",
- "erstellt": "2026-12-17T06:43+01:00",
- "modus": "ki",
+ "datum": "2026-12-18",
+ "erstellt": "2026-12-18T06:42+01:00",
+ "modus": "einfach",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
   "heise online": "20 Meldungen",
   "t3n": "10 Meldungen",
-  "Golem": "8 Meldungen",
+  "Golem": "9 Meldungen",
   "netzpolitik.org": "1 Meldungen",
   "tagesschau": "4 Meldungen",
-  "Google News (KI Deutschland)": "70 Meldungen",
-  "Google News (EU KI-Politik)": "36 Meldungen",
-  "Google News (Europe AI)": "32 Meldungen",
+  "Google News (KI Deutschland)": "40 Meldungen",
+  "Google News (EU KI-Politik)": "27 Meldungen",
+  "Google News (Europe AI)": "27 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
-  "Sifted": "3 Meldungen",
+  "Sifted": "2 Meldungen",
   "TechCrunch AI": "20 Meldungen",
   "The Verge AI": "9 Meldungen",
-  "MIT Technology Review": "3 Meldungen",
+  "MIT Technology Review": "1 Meldungen",
   "Ars Technica AI": "5 Meldungen"
  }
 }

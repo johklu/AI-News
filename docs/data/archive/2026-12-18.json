@@ -1,0 +1,108 @@
+{
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "deutschland": [
+  {
+   "titel": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
+   "zusammenfassung": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Deutsche Telekom Aktie: KI-Assistent geht in die Beta! - Börse Express",
+   "zusammenfassung": "Deutsche Telekom Aktie: KI-Assistent geht in die Beta! Börse Express",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEh1dmQwd2VtejlWWXNZOHpNTGZnM0FTaC1ESUhWd2VwMFdCOXlLSHVBU3FTWGljOTBNYnNmczhaSjA3RGU0VWFnUENJR1l5cmlnMGZxOUx3LUlxVnNpQ1YyRVcxMklMTVdsUUFUOHBWcXpKY1VSVFlpRnZWMW1vbHRZeE1MNTlPVUNjMGJtdmVCaFVhS1c1NnV6ZXk5ai1pekJuc1J2MA?oc=5"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "eu": [
+  {
+   "titel": "Koa Decisions: Salesforce führt KI-Entscheidungsindex mit 80,64 Punkten an - AD HOC NEWS",
+   "zusammenfassung": "Koa Decisions: Salesforce führt KI-Entscheidungsindex mit 80,64 Punkten an AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1R3QVZoTzFERE4xbHVHTjVfSlB5Q09sU29pZlZfWDhPekFZUThwQjZMWHMzaWFmUmZBVGdPQ1M0REZSdHJxZW1iYmNYZEhwM25CNEljbG53UW0zSVV1bm1maDBJaDhzVG5JYi12S0R3X0dhaUZOdTQtSlJ0LXdkWjNRb3VtelRxQTNXQlpjNzZVNFJqSHN0NTBDV2NRbXY2QmVSNlNoR3doaTMtZ1ZrMVZXb0VpQzBTY0M0SndvNTk?oc=5"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Utilities Used to Be Safe in a Sell-Off. AI Changed That. Here's What Income Investors Should Know. - Nasdaq",
+   "zusammenfassung": "Utilities Used to Be Safe in a Sell-Off. AI Changed That. Here's What Income Investors Should Know. Nasdaq",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckhHcFkxNGNYVnVWSWRPbW92RTVyZGo0eWVCVTNjaXlkb3UyYkVhS24zcEdCOTJ4MXhxMk9EWmdTZlhvc1BZYV9iRnY1NGNGbENqZXU0bmdyWnlGVnI2eWNJMllnTElTQ0Z2UV9sNXVYVkl4Y09XaTFWUHFJTWxLS19nZU9VZUNRcmhYWkQzZGJGcVRITE5MUy1XcXFHWmJSUFMxUkFXYTYyU0EzaW0w?oc=5"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "welt": [
+  {
+   "titel": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "zusammenfassung": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "zusammenfassung": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "datum": "2026-12-18",
+ "erstellt": "2026-12-18T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 100,
+ "feeds": {
+  "The Decoder": "10 Meldungen",
+  "heise online": "20 Meldungen",
+  "t3n": "10 Meldungen",
+  "Golem": "9 Meldungen",
+  "netzpolitik.org": "1 Meldungen",
+  "tagesschau": "4 Meldungen",
+  "Google News (KI Deutschland)": "40 Meldungen",
+  "Google News (EU KI-Politik)": "27 Meldungen",
+  "Google News (Europe AI)": "27 Meldungen",
+  "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
+  "Sifted": "2 Meldungen",
+  "TechCrunch AI": "20 Meldungen",
+  "The Verge AI": "9 Meldungen",
+  "MIT Technology Review": "1 Meldungen",
+  "Ars Technica AI": "5 Meldungen"
+ }
+}
