@@ -1,28 +1,28 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und schönes Wochenende! Der Bundesgerichtshof legt dem EuGH die Frage vor, ob KI-Training geschützte Werke nutzen darf, und Mistral bringt zwei neue offene Modelle. In den USA soll Handelsminister Lutnick zufolge geschmuggelte KI-Chips künftig per Software unbrauchbar gemacht werden.",
  "deutschland": [
   {
-   "titel": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
-   "zusammenfassung": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "BGH legt EuGH Urheberrechtsfrage zum KI-Training vor",
+   "zusammenfassung": "Darf KI-Training urheberrechtlich geschützte Werke nutzen? Der Bundesgerichtshof hat dem Europäischen Gerichtshof einen Rechtsstreit um den Laion-Datensatz zur Klärung vorgelegt.",
+   "warum_wichtig": "Das Urteil des EuGH wird für alle KI-Anbieter und Kreativen in der EU maßgeblich sein.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "heise online",
-     "url": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "url": "https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Deutsche Telekom Aktie: KI-Assistent geht in die Beta! - Börse Express",
-   "zusammenfassung": "Deutsche Telekom Aktie: KI-Assistent geht in die Beta! Börse Express",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Deutschland führt in Europa bei KI-Patenten für die Medizin",
+   "zusammenfassung": "Laut einer Studie des Europäischen Patentamts ist Deutschland bei KI-Patentanmeldungen in der Medizin Europas wichtigstes Herkunftsland.",
+   "warum_wichtig": "Bei medizinischer KI hat Deutschland eine Stärke, auf der Forschung und Firmen aufbauen können.",
+   "kategorie": "Forschung",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEh1dmQwd2VtejlWWXNZOHpNTGZnM0FTaC1ESUhWd2VwMFdCOXlLSHVBU3FTWGljOTBNYnNmczhaSjA3RGU0VWFnUENJR1l5cmlnMGZxOUx3LUlxVnNpQ1YyRVcxMklMTVdsUUFUOHBWcXpKY1VSVFlpRnZWMW1vbHRZeE1MNTlPVUNjMGJtdmVCaFVhS1c1NnV6ZXk5ai1pekJuc1J2MA?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ],
    "ausnahme": false
@@ -30,27 +30,35 @@
  ],
  "eu": [
   {
-   "titel": "Koa Decisions: Salesforce führt KI-Entscheidungsindex mit 80,64 Punkten an - AD HOC NEWS",
-   "zusammenfassung": "Koa Decisions: Salesforce führt KI-Entscheidungsindex mit 80,64 Punkten an AD HOC NEWS",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Mistral bringt zwei neue offene KI-Modelle",
+   "zusammenfassung": "Das französische KI-Start-up Mistral hat mit Mistral 5 Nano und Flash zwei kleinere offene Modelle veröffentlicht, die bei Leistung und Effizienz mit chinesischen Konkurrenten mithalten sollen. Sie verarbeiten bis zu eine Million Token Kontext.",
+   "warum_wichtig": "Starke offene Modelle aus Europa machen Firmen unabhängiger von Anbietern aus den USA und China.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN1R3QVZoTzFERE4xbHVHTjVfSlB5Q09sU29pZlZfWDhPekFZUThwQjZMWHMzaWFmUmZBVGdPQ1M0REZSdHJxZW1iYmNYZEhwM25CNEljbG53UW0zSVV1bm1maDBJaDhzVG5JYi12S0R3X0dhaUZOdTQtSlJ0LXdkWjNRb3VtelRxQTNXQlpjNzZVNFJqSHN0NTBDV2NRbXY2QmVSNlNoR3doaTMtZ1ZrMVZXb0VpQzBTY0M0SndvNTk?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVlkwUHcxNmVwSmhTalotblVXbFZsd3ZtVkZ4QjFnOTlMSzJIZWVSSTRIWmNaTjBVUE1FRW5SMnVPNWdlMFg1b1gzWUJsRDN1T1dtem1YV2tqN2R5TUFZN3UxNTEwb2MzZGJDSlZuemktMXpPOWxaRUo0UGItbTF0MlJkTlJEa19GWG1uQVBENmQxbzMtYm1iQnN0MVRJZ2puc1lJQ3J5b0VjUFJlelhqTFZDQlluQUhlek1UdVNWdw?oc=5"
+    },
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaFMweTZpUUphcllsS3ItUUw4ZFVGNFF4WXJJVi1ZY2JpUUV4ZTkzVDJhbUYzOTdTWDdQYW95RzNzWjdSUThzQ0lHci1kUVZwdmZoSUs1SzJSakVGS0hZS0hrT1VNUjRXcTc0bVAzMU5NakNRY0o1YXJ3WUlwMEl6TFN3WXJub0RTeS1KWXBVNVMtX3V2ektlMEhGeWhoSFFTUVlBX0xYM3JCWnZSeHc0OTBBMTF1T0NxTG12el83QVZicXpnT3Nkal9YaHM1dGtwY2c?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Utilities Used to Be Safe in a Sell-Off. AI Changed That. Here's What Income Investors Should Know. - Nasdaq",
-   "zusammenfassung": "Utilities Used to Be Safe in a Sell-Off. AI Changed That. Here's What Income Investors Should Know. Nasdaq",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Burnham setzt in Zehnjahresplan auf KI-Souveränität für Großbritannien",
+   "zusammenfassung": "Burnham treibt in einem Zehnjahresplan für Großbritannien die KI-Souveränität voran.",
+   "warum_wichtig": "Auch außerhalb der EU wollen europäische Länder bei KI unabhängiger werden.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckhHcFkxNGNYVnVWSWRPbW92RTVyZGo0eWVCVTNjaXlkb3UyYkVhS24zcEdCOTJ4MXhxMk9EWmdTZlhvc1BZYV9iRnY1NGNGbENqZXU0bmdyWnlGVnI2eWNJMllnTElTQ0Z2UV9sNXVYVkl4Y09XaTFWUHFJTWxLS19nZU9VZUNRcmhYWkQzZGJGcVRITE5MUy1XcXFHWmJSUFMxUkFXYTYyU0EzaW0w?oc=5"
+     "name": "Sifted",
+     "url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/"
     }
    ],
    "ausnahme": false
@@ -58,35 +66,47 @@
  ],
  "welt": [
   {
-   "titel": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "zusammenfassung": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Lutnick will geschmuggelte KI-Chips per Software unbrauchbar machen",
+   "zusammenfassung": "US-Handelsminister Howard Lutnick will Chiphersteller verpflichten, exportbeschränkte Chips mit Software auszustatten, die sie an verbotenen Orten unbrauchbar macht. Bei seiner Anhörung zum Nvidia-Skandal im Senat stellte er sich hinter Nvidia-Chef Jensen Huang; der Nvidia-Vorstand soll im nächsten Jahr öffentlich aussagen.",
+   "warum_wichtig": "Solche Vorgaben könnten auch Chips betreffen, die in Europa gekauft und betrieben werden.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+    },
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "zusammenfassung": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Signal-Chefin warnt: KI könnte private Nachrichten beenden",
+   "zusammenfassung": "Meredith Whittaker, Präsidentin der Signal Foundation, warnt, dass KI private Kommunikation innerhalb von zwei Jahren beenden könnte.",
+   "warum_wichtig": "Die Warnung betrifft alle, die verschlüsselte Messenger nutzen, auch in Europa.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
     }
    ],
    "ausnahme": false
   }
  ],
  "datum": "2026-12-18",
- "erstellt": "2026-12-18T06:42+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-18T06:43+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
