@@ -1,28 +1,28 @@
 {
- "lage": "Guten Morgen und schönes Wochenende! Der Bundesgerichtshof legt dem EuGH die Frage vor, ob KI-Training geschützte Werke nutzen darf, und Mistral bringt zwei neue offene Modelle. In den USA soll Handelsminister Lutnick zufolge geschmuggelte KI-Chips künftig per Software unbrauchbar gemacht werden.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "BGH legt EuGH Urheberrechtsfrage zum KI-Training vor",
-   "zusammenfassung": "Darf KI-Training urheberrechtlich geschützte Werke nutzen? Der Bundesgerichtshof hat dem Europäischen Gerichtshof einen Rechtsstreit um den Laion-Datensatz zur Klärung vorgelegt.",
-   "warum_wichtig": "Das Urteil des EuGH wird für alle KI-Anbieter und Kreativen in der EU maßgeblich sein.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Eurostat: KI-Nutzung steigt in Deutschland, der Einsatz im Beruf bleibt dahinter zurück - businessportal24",
+   "zusammenfassung": "Eurostat: KI-Nutzung steigt in Deutschland, der Einsatz im Beruf bleibt dahinter zurück businessportal24",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUUprTkNIZ3A0R2M0cnVRcTA0RDN1OHhQenZOTVJmc0RiSkxCZFFkY1NNemhZY1dYTW1rQnRjSjNqSDBPZWtLZDJPZng5eWFsX1NXYXNjdDNrUThjbmNlalBOWnRYbVNlcGJiSElma3hZQ283SnRQLUdBMi05Uzh1bEU3RlM3YldUSm5ReEd3c1ZqcWRIYTFoYllrZkRUN3hnZTBlc2FybERRRTlZYzA0QmlmMlQxNE5jMEZ1MjZoT1ZYVlJPT0cxS1NJNA?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Deutschland führt in Europa bei KI-Patenten für die Medizin",
-   "zusammenfassung": "Laut einer Studie des Europäischen Patentamts ist Deutschland bei KI-Patentanmeldungen in der Medizin Europas wichtigstes Herkunftsland.",
-   "warum_wichtig": "Bei medizinischer KI hat Deutschland eine Stärke, auf der Forschung und Firmen aufbauen können.",
-   "kategorie": "Forschung",
+   "titel": "Morningstar: KI-Trade steht 2027 vor Monetarisierungsprobe - MarketScreener Deutschland",
+   "zusammenfassung": "Morningstar: KI-Trade steht 2027 vor Monetarisierungsprobe MarketScreener Deutschland",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTNMZ29aanF1UDY0Um95NmFYREItR0picGpFSnBVenJudnhtUHg2RUNaX0R5YzJPZjluZmZxczlnQlhycXozalFIZnY4LTAxbm9IUnhHUFo2MlhoV1ZLeUMyc2hNclVtTUlMeEtPak04VmlKcHd2OGg2SUE3RFluM294MGh4Xy1GbnZsZ21GdkFmaWNDYVY5bnlyT3RIMWVWb2hCTDdraFBKVmRkUjdUQ0kyU0tOU2RtMG12OHVZVkk?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,35 +30,27 @@
  ],
  "eu": [
   {
-   "titel": "Mistral bringt zwei neue offene KI-Modelle",
-   "zusammenfassung": "Das französische KI-Start-up Mistral hat mit Mistral 5 Nano und Flash zwei kleinere offene Modelle veröffentlicht, die bei Leistung und Effizienz mit chinesischen Konkurrenten mithalten sollen. Sie verarbeiten bis zu eine Million Token Kontext.",
-   "warum_wichtig": "Starke offene Modelle aus Europa machen Firmen unabhängiger von Anbietern aus den USA und China.",
-   "kategorie": "Produkte & Modelle",
+   "titel": "NexTron auf AMD-Instinct-GPUs: Bis zu 7,08-fach schneller als Megatron - BornCity",
+   "zusammenfassung": "NexTron auf AMD-Instinct-GPUs: Bis zu 7,08-fach schneller als Megatron BornCity",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
-    },
-    {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVlkwUHcxNmVwSmhTalotblVXbFZsd3ZtVkZ4QjFnOTlMSzJIZWVSSTRIWmNaTjBVUE1FRW5SMnVPNWdlMFg1b1gzWUJsRDN1T1dtem1YV2tqN2R5TUFZN3UxNTEwb2MzZGJDSlZuemktMXpPOWxaRUo0UGItbTF0MlJkTlJEa19GWG1uQVBENmQxbzMtYm1iQnN0MVRJZ2puc1lJQ3J5b0VjUFJlelhqTFZDQlluQUhlek1UdVNWdw?oc=5"
-    },
-    {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaFMweTZpUUphcllsS3ItUUw4ZFVGNFF4WXJJVi1ZY2JpUUV4ZTkzVDJhbUYzOTdTWDdQYW95RzNzWjdSUThzQ0lHci1kUVZwdmZoSUs1SzJSakVGS0hZS0hrT1VNUjRXcTc0bVAzMU5NakNRY0o1YXJ3WUlwMEl6TFN3WXJub0RTeS1KWXBVNVMtX3V2ektlMEhGeWhoSFFTUVlBX0xYM3JCWnZSeHc0OTBBMTF1T0NxTG12el83QVZicXpnT3Nkal9YaHM1dGtwY2c?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN1lUNjRtb2VrUVpPU21UVVljWktVYjM3Q2pRZ3FkTUN3QzIzQzV5Rm5nNENzVnZIVU9JUkgwNnNxc1hETFg4YUlpQVBLbzRab19LdFVveHVhTDc5WWV6REtRS0JjNVpUVXMyaWNhRmJweElPakIyb1dWd1ZOdXNDa1g0aVdDSm1taURFYXlGOG4weTAtVEhfWHg1QQ?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Burnham setzt in Zehnjahresplan auf KI-Souveränität für Großbritannien",
-   "zusammenfassung": "Burnham treibt in einem Zehnjahresplan für Großbritannien die KI-Souveränität voran.",
-   "warum_wichtig": "Auch außerhalb der EU wollen europäische Länder bei KI unabhängiger werden.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet. - The Globe and Mail",
+   "zusammenfassung": "Not Robotaxis. Not Energy. The Business Elon Musk Says Will Be 80% of Tesla's Revenue Doesn't Have a Single Paying Customer Yet. The Globe and Mail",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Sifted",
-     "url": "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNeUx4MFRQQkFfLW5PZk9ZQUdqdEVWUW1ydGcySGdkZUhkZkZfYzBmRHJTTF9FSnNGVV9mREZ0UDJ5VlBlY3lMa2NjcGFIVV9neFBCa2ZESUpMSV9CamkzTXNoNFZnMXJmR2hTVkpRb0docF9VZE1DSHBfa1lzUW1kSzhFd0gwS1BLdS1kcHFrWG5YZUMybzUxRDBFR3JBVkNaVXY4ME9SZDh1azZIbWlscVp5WTk0Tms0eFMtMWlWMnN0cl91V0llaUpGbzRsTU1OWDlueGxJcDlFOWdOLUhUQzhjS0RWbFBwUEN3WnEtZFliM3pPOFdxUmZxaldWWUpyMm94Z3hVT0dFdVJiUHhFMVRaX0NLSUFYbTdiTnY4cWtyM2JXYUt6aW9XRWtXQmFaTnV6ZXNn?oc=5"
     }
    ],
    "ausnahme": false
@@ -66,63 +58,51 @@
  ],
  "welt": [
   {
-   "titel": "Lutnick will geschmuggelte KI-Chips per Software unbrauchbar machen",
-   "zusammenfassung": "US-Handelsminister Howard Lutnick will Chiphersteller verpflichten, exportbeschränkte Chips mit Software auszustatten, die sie an verbotenen Orten unbrauchbar macht. Bei seiner Anhörung zum Nvidia-Skandal im Senat stellte er sich hinter Nvidia-Chef Jensen Huang; der Nvidia-Vorstand soll im nächsten Jahr öffentlich aussagen.",
-   "warum_wichtig": "Solche Vorgaben könnten auch Chips betreffen, die in Europa gekauft und betrieben werden.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "zusammenfassung": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-    },
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-    },
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-    },
-    {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html"
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Signal-Chefin warnt: KI könnte private Nachrichten beenden",
-   "zusammenfassung": "Meredith Whittaker, Präsidentin der Signal Foundation, warnt, dass KI private Kommunikation innerhalb von zwei Jahren beenden könnte.",
-   "warum_wichtig": "Die Warnung betrifft alle, die verschlüsselte Messenger nutzen, auch in Europa.",
-   "kategorie": "Sicherheit",
+   "titel": "ChatGPT’s Skydive voice control is now on Windows",
+   "zusammenfassung": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     }
    ],
    "ausnahme": false
   }
  ],
- "datum": "2026-12-18",
- "erstellt": "2026-12-18T06:43+01:00",
- "modus": "ki",
+ "datum": "2026-12-19",
+ "erstellt": "2026-12-19T06:42+01:00",
+ "modus": "einfach",
  "anzahl_meldungen": 100,
  "feeds": {
   "The Decoder": "10 Meldungen",
-  "heise online": "20 Meldungen",
-  "t3n": "10 Meldungen",
-  "Golem": "9 Meldungen",
-  "netzpolitik.org": "1 Meldungen",
-  "tagesschau": "4 Meldungen",
-  "Google News (KI Deutschland)": "40 Meldungen",
-  "Google News (EU KI-Politik)": "27 Meldungen",
-  "Google News (Europe AI)": "27 Meldungen",
+  "heise online": "12 Meldungen",
+  "t3n": "7 Meldungen",
+  "Golem": "11 Meldungen",
+  "netzpolitik.org": "0 Meldungen",
+  "tagesschau": "0 Meldungen",
+  "Google News (KI Deutschland)": "42 Meldungen",
+  "Google News (EU KI-Politik)": "37 Meldungen",
+  "Google News (Europe AI)": "20 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
-  "Sifted": "2 Meldungen",
-  "TechCrunch AI": "20 Meldungen",
-  "The Verge AI": "9 Meldungen",
-  "MIT Technology Review": "1 Meldungen",
-  "Ars Technica AI": "5 Meldungen"
+  "Sifted": "0 Meldungen",
+  "TechCrunch AI": "16 Meldungen",
+  "The Verge AI": "8 Meldungen",
+  "MIT Technology Review": "0 Meldungen",
+  "Ars Technica AI": "6 Meldungen"
  }
 }
