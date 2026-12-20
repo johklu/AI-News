@@ -1,0 +1,108 @@
+{
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "deutschland": [
+  {
+   "titel": "Klage wegen fahrlässiger Tötung: „SpaceX hat mir den Vater meiner Kinder genommen“",
+   "zusammenfassung": "Grok hat schon mehrfach für Skandale gesorgt. Jetzt steht der Chatbot im Verdacht, einen Nutzer zu Spielwetten animiert zu haben. Der daraus resultierende Schuldenberg sei „unüberwindbar“ für ihn gewesen.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
+   "zusammenfassung": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. ( iOS , Apple )",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "eu": [
+  {
+   "titel": "NVIDIA RTX 60: Vorstellung auf der CES 2027 bleibt unbestätigt - AD HOC NEWS",
+   "zusammenfassung": "NVIDIA RTX 60: Vorstellung auf der CES 2027 bleibt unbestätigt AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3RTZUJnSHdzRFF6R2xvVjd2d0JFY1FuYUNZT3Q0aV91eUNTa3NUUjBfYzk2OUFka25Lc0lXRkpmVzJ4bHJlMjVWbmc1VlJVSDJjZkNfMm5aREVPU1d0eDFya2E2Q3p6SzlMTUNRbEVXV1R2Z05JT2Q1U0hJbEFRTFM4MWZqdlVLMTRpWkNPUTFKWHZpT1QwSnRxcl9HUkZJV3RkaG16ZThPejhlRHFiNg?oc=5"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era - BigGo Finance",
+   "zusammenfassung": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era BigGo Finance",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "welt": [
+  {
+   "titel": "The year AI got better, and the backlash got worse",
+   "zusammenfassung": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "zusammenfassung": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "datum": "2026-12-20",
+ "erstellt": "2026-12-20T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 84,
+ "feeds": {
+  "The Decoder": "10 Meldungen",
+  "heise online": "6 Meldungen",
+  "t3n": "8 Meldungen",
+  "Golem": "6 Meldungen",
+  "netzpolitik.org": "0 Meldungen",
+  "tagesschau": "1 Meldungen",
+  "Google News (KI Deutschland)": "12 Meldungen",
+  "Google News (EU KI-Politik)": "28 Meldungen",
+  "Google News (Europe AI)": "22 Meldungen",
+  "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
+  "Sifted": "0 Meldungen",
+  "TechCrunch AI": "5 Meldungen",
+  "The Verge AI": "5 Meldungen",
+  "MIT Technology Review": "0 Meldungen",
+  "Ars Technica AI": "2 Meldungen"
+ }
+}

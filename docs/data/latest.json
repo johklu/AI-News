@@ -1,28 +1,28 @@
 {
- "lage": "Guten Morgen und schönes Wochenende! Laut Eurostat nutzen immer mehr Menschen in Deutschland KI, im Beruf aber noch zurückhaltend. EU-Experten fordern ein globales Abkommen gegen sich selbst verbessernde KI, und ChatGPT kann jetzt live sehen, hören und sprechen.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Eurostat: KI-Nutzung in Deutschland steigt, im Beruf weniger",
-   "zusammenfassung": "Laut Eurostat steigt die KI-Nutzung in Deutschland. Der Einsatz im Beruf bleibt aber dahinter zurück.",
-   "warum_wichtig": "Unternehmen in Deutschland schöpfen das Potenzial von KI am Arbeitsplatz noch kaum aus.",
-   "kategorie": "Gesellschaft",
+   "titel": "Klage wegen fahrlässiger Tötung: „SpaceX hat mir den Vater meiner Kinder genommen“",
+   "zusammenfassung": "Grok hat schon mehrfach für Skandale gesorgt. Jetzt steht der Chatbot im Verdacht, einen Nutzer zu Spielwetten animiert zu haben. Der daraus resultierende Schuldenberg sei „unüberwindbar“ für ihn gewesen.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUUprTkNIZ3A0R2M0cnVRcTA0RDN1OHhQenZOTVJmc0RiSkxCZFFkY1NNemhZY1dYTW1rQnRjSjNqSDBPZWtLZDJPZng5eWFsX1NXYXNjdDNrUThjbmNlalBOWnRYbVNlcGJiSElma3hZQ283SnRQLUdBMi05Uzh1bEU3RlM3YldUSm5ReEd3c1ZqcWRIYTFoYllrZkRUN3hnZTBlc2FybERRRTlZYzA0QmlmMlQxNE5jMEZ1MjZoT1ZYVlJPT0cxS1NJNA?oc=5"
+     "name": "t3n",
+     "url": "https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Ohne Zeiss-Optiken aus Deutschland läuft kein KI-Rechenzentrum",
-   "zusammenfassung": "Laut Sächsischer Zeitung läuft ohne die Zeiss-Optiken aus Deutschland kein KI-Rechenzentrum.",
-   "warum_wichtig": "Deutsche Hightech-Zulieferer profitieren direkt vom weltweiten KI-Boom.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
+   "zusammenfassung": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. ( iOS , Apple )",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVUx6QWM1N1NPS2Fyci00YlBKaDNiS2RTajJJdzVhaElRdUYwdVFRcVNXdTU4NGYzQmRBa1lsRHN5X2paMTlzZzlFT0x0cmpxVGtNOTZiUTJYUm50aTQtMUk1bFBNekxRZmJLZm82Z3pZMlN3bmFHT2lIcnZtZGxvLVJ5WVVQS1hEdnd3ZDFuT241SkFNLWNINlVZdk1rSTZGMGg2c2hHT0hTU3JGYVBwY1gyaTdpcXNPeEFlV2Rybk1xRDlROFUtQ0p3VHNkd3pVTm95Y0VMZUNZZjVpQnluSHFsN2tDZUNHYnfSAYYCQVVfeXFMUE5CSzh4ek1Bc0NVWUlyR0pLVzhUbkt1YXdpY2ZMZUZMOFRJNi1NNGVRbDNVcGNNc21LdjdLWm1IXzhCTGhwamVOdEdTNE5CdWtOODBkOTRzOWV4bmtUa0J3cy1ZeVB6MW1qYVN0Z3Y4S1ZfU0p0X0tudVJjREk2cTktUEVHQjZNNFRob1VQWkFsdm05a0tvSkI3X0JjbldNV2xBRHIxRk1vaFhJZlV5NEdDSlRuNE9tVGtUV0dqUzdUQmF6TllWUWtBZ3pwTUlmS0NKYThzTWFoYnA1SFZDYVMyTld6N05JMVFiekFWQnVtb0NMQU9OQ0Rvb1REaFM0dGk3QWFUQQ?oc=5"
+     "name": "Golem",
+     "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html"
     }
    ],
    "ausnahme": false
@@ -30,18 +30,27 @@
  ],
  "eu": [
   {
-   "titel": "EU-Experten fordern globales Abkommen gegen sich selbst verbessernde KI",
-   "zusammenfassung": "Ein Expertengremium der EU fordert ein weltweites Abkommen, um KI zu verhindern, die sich selbst rekursiv verbessert.",
-   "warum_wichtig": "Die EU könnte damit international eine Vorreiterrolle bei der Begrenzung riskanter KI einnehmen.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "NVIDIA RTX 60: Vorstellung auf der CES 2027 bleibt unbestätigt - AD HOC NEWS",
+   "zusammenfassung": "NVIDIA RTX 60: Vorstellung auf der CES 2027 bleibt unbestätigt AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3RTZUJnSHdzRFF6R2xvVjd2d0JFY1FuYUNZT3Q0aV91eUNTa3NUUjBfYzk2OUFka25Lc0lXRkpmVzJ4bHJlMjVWbmc1VlJVSDJjZkNfMm5aREVPU1d0eDFya2E2Q3p6SzlMTUNRbEVXV1R2Z05JT2Q1U0hJbEFRTFM4MWZqdlVLMTRpWkNPUTFKWHZpT1QwSnRxcl9HUkZJV3RkaG16ZThPejhlRHFiNg?oc=5"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era - BigGo Finance",
+   "zusammenfassung": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era BigGo Finance",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZi15Zm5IV25DRUtkcGdnc2lIZGkyM1luS0sxMWNWd1c4Q0VGRzRfcFpfTjZnbFV5NDFualp6RnNUM2FxTVJIT2I5dVBxcWdTS1lsVlhfM3pIS01PZWREYXZ6Ti1TTFd6TzB3eUg0c3ZqWHFScnFsR0Zvb1czN0RwYkdIZTdhZXNDclM1WHNWNUZSM2FfTHNEdFNEV2lOWXc2eHdNdTh3cDdOLUR2MGhPSldCeU9EX3JXWXkzc0o2c1pIZ1RGZGdUYkZfNENxSm1YLUhBMjJFV0VCT3VraURtSmlyTUY2bG52cUU5dnJn?oc=5"
-    },
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFNtSFgzQlAyZ0NiTlJEWHNoY1VxNUlMWk1MMWZTb0NhQTZBRTIxVU5IOU1yMXBmU0t3NGNLdVQxd2RyUlJyQmtQREJYdE9CVUVHb2sxaW8wRlo0R3dNVHhFa2UzcWpnWE9OQV9CTEV3ZEprWTdnOEttQi0zUnNZb1FNWmVsS2ZMTlE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5"
     }
    ],
    "ausnahme": false
@@ -49,59 +58,51 @@
  ],
  "welt": [
   {
-   "titel": "ChatGPT kann jetzt live sehen, hören und sprechen",
-   "zusammenfassung": "OpenAI ersetzt den eingestellten Advanced Voice Mode durch GPT-Live-1.2, ein Sprachmodell mit Live-Video-Verarbeitung. ChatGPT reagiert damit in Echtzeit auf Bilder von Handykamera und Bildschirm.",
-   "warum_wichtig": "Damit wird der Chatbot zum ständigen Begleiter im Alltag, mit neuen Fragen zum Datenschutz auch in Europa.",
-   "kategorie": "Produkte & Modelle",
+   "titel": "The year AI got better, and the backlash got worse",
+   "zusammenfassung": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/openai-bringt-chatgpt-gleichzeitiges-sehen-hoeren-und-sprechen-bei/"
-    },
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Microsoft zieht quantensichere Verschlüsselung auf Ende 2027 vor",
-   "zusammenfassung": "Microsoft stellt seine kritischen Produkte und Dienste schon bis Ende 2027 statt 2029 auf quantensichere Verschlüsselung um. Grund sind Erkenntnisse, wonach KI neue Angriffe auf heutige Verschlüsselung finden kann.",
-   "warum_wichtig": "Die Umstellung betrifft Millionen Firmen und Behörden in Europa, die Microsoft-Produkte nutzen.",
-   "kategorie": "Sicherheit",
+   "titel": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "zusammenfassung": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/wegen-ki-risiken-microsoft-zieht-umstellung-auf-quantensichere-verschluesselung-auf-ende-2027-vor/"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYzlwRklpY1ZfTWNkdkpfY2NfbFUwY1p5M0FnWWticGw5b09BMVdBcFA4WU8xSWZrN0J1QnFmWGpVa1dnVEZxUHVFQVJkSkxhRmJ0ekxxbzRqTHMzVjUyak12SHFkMUNrVjhBbWVJbWxuZzNBaGdBcU5aUVdjMW1MSks4Ui1YTUk0OEp3TjVabmNnelFHWUd0MkdJZzduTXcxR0NFTWZKTE0wTGZSazFLRkhsR1czd1B6aGtqZmpmMXAtTmdJR0hsWEhaQTFZTzY4S19QUkJLSEtxM2ZJ?oc=5"
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
     }
    ],
    "ausnahme": false
   }
  ],
- "datum": "2026-12-19",
- "erstellt": "2026-12-19T06:44+01:00",
- "modus": "ki",
- "anzahl_meldungen": 100,
+ "datum": "2026-12-20",
+ "erstellt": "2026-12-20T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 84,
  "feeds": {
   "The Decoder": "10 Meldungen",
-  "heise online": "12 Meldungen",
-  "t3n": "7 Meldungen",
-  "Golem": "11 Meldungen",
+  "heise online": "6 Meldungen",
+  "t3n": "8 Meldungen",
+  "Golem": "6 Meldungen",
   "netzpolitik.org": "0 Meldungen",
-  "tagesschau": "0 Meldungen",
-  "Google News (KI Deutschland)": "42 Meldungen",
-  "Google News (EU KI-Politik)": "37 Meldungen",
-  "Google News (Europe AI)": "20 Meldungen",
+  "tagesschau": "1 Meldungen",
+  "Google News (KI Deutschland)": "12 Meldungen",
+  "Google News (EU KI-Politik)": "28 Meldungen",
+  "Google News (Europe AI)": "22 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
   "Sifted": "0 Meldungen",
-  "TechCrunch AI": "16 Meldungen",
-  "The Verge AI": "8 Meldungen",
+  "TechCrunch AI": "5 Meldungen",
+  "The Verge AI": "5 Meldungen",
   "MIT Technology Review": "0 Meldungen",
-  "Ars Technica AI": "6 Meldungen"
+  "Ars Technica AI": "2 Meldungen"
  }
 }
