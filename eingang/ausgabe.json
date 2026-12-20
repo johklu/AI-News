@@ -1,0 +1,34 @@
+{
+  "stand": "2026-12-20T05:42:12+00:00",
+  "lage": "Guten Morgen und einen schönen vierten Advent! Deutschland öffnet mit der Geheimdienstreform die Tür für ausländische Anbieter von Gesichtserkennung, und Hamburg veröffentlicht den Quellcode einer KI-Anwendung. Die EU-Kommission legt eine Vorlage zur Grundrechte-Folgenabschätzung nach dem AI Act vor.",
+  "deutschland": [
+    {"titel": "Geheimdienstreform öffnet Tür für ausländische Gesichtserkennung",
+     "zusammenfassung": "Mit der Reform der Nachrichtendienste öffnet Deutschland die Tür für ausländische Anbieter von Gesichtserkennung.",
+     "warum_wichtig": "Der Einsatz von KI-Gesichtserkennung durch Sicherheitsbehörden berührt die Grundrechte aller Menschen in Deutschland.",
+     "kategorie": "Politik & Regulierung", "quellen": [6]},
+    {"titel": "Hamburg veröffentlicht KI-Quellcode auf OpenCode",
+     "zusammenfassung": "Hamburg hat den Quellcode seiner KI-Anwendung DIPAS_analytics auf der Plattform OpenCode veröffentlicht.",
+     "warum_wichtig": "Offener Code macht KI in der Verwaltung nachvollziehbar und für andere Kommunen nutzbar.",
+     "kategorie": "Politik & Regulierung", "quellen": [51]}
+  ],
+  "eu": [
+    {"titel": "EU-Kommission legt Vorlage für Grundrechte-Folgenabschätzung vor",
+     "zusammenfassung": "Die EU-Kommission hat den Entwurf einer Vorlage für die Grundrechte-Folgenabschätzung (FRIA) nach dem AI Act veröffentlicht.",
+     "warum_wichtig": "Wer Hochrisiko-KI einsetzt, bekommt damit eine konkrete Hilfe für die Pflichten des AI Act.",
+     "kategorie": "Politik & Regulierung", "quellen": [17]},
+    {"titel": "OVHcloud-Techniker streiken wegen Hitze und Personalmangel",
+     "zusammenfassung": "Techniker in Rechenzentren von OVHcloud streiken an drei französischen Standorten. Sie fordern 200 Euro mehr Monatslohn und einen Hitzezuschlag.",
+     "warum_wichtig": "Der KI-Boom erhöht den Druck auf die Beschäftigten in Europas Rechenzentren.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [46]}
+  ],
+  "welt": [
+    {"titel": "Deepmind-Sicherheitsforscher tritt zurück und warnt vor Kontrollverlust",
+     "zusammenfassung": "Neel Nanda, bisher Leiter des Interpretierbarkeitsteams bei Google Deepmind, ist zurückgetreten und warnt vor einem Kontrollverlust über KI. Die Überwachung von Gedankenketten schütze nur noch drei bis zwölf Monate.",
+     "warum_wichtig": "Die Warnung aus einem der führenden Labore stärkt die Forderungen nach strenger KI-Aufsicht, auch in Europa.",
+     "kategorie": "Sicherheit", "quellen": [50]},
+    {"titel": "US-Flugsicherung plant umfassenden KI-Einsatz",
+     "zusammenfassung": "Die FAA will in der Flugsicherung umfangreich KI einsetzen, Menschen sollen nur noch in Notfällen eingreifen. Ein Fluglotse berichtet, die hastige Einführung des Systems SMART habe Kollegen verwirrt und frustriert.",
+     "warum_wichtig": "Wie die USA KI in sicherheitskritischen Bereichen einführen, dürfte auch Europas Flugsicherung beobachten.",
+     "kategorie": "Sicherheit", "quellen": [40, 7]}
+  ]
+}
