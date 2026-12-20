@@ -1,28 +1,28 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und einen schönen vierten Advent! Deutschland öffnet mit der Geheimdienstreform die Tür für ausländische Anbieter von Gesichtserkennung, und Hamburg veröffentlicht den Quellcode einer KI-Anwendung. Die EU-Kommission legt eine Vorlage zur Grundrechte-Folgenabschätzung nach dem AI Act vor.",
  "deutschland": [
   {
-   "titel": "Klage wegen fahrlässiger Tötung: „SpaceX hat mir den Vater meiner Kinder genommen“",
-   "zusammenfassung": "Grok hat schon mehrfach für Skandale gesorgt. Jetzt steht der Chatbot im Verdacht, einen Nutzer zu Spielwetten animiert zu haben. Der daraus resultierende Schuldenberg sei „unüberwindbar“ für ihn gewesen.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Geheimdienstreform öffnet Tür für ausländische Gesichtserkennung",
+   "zusammenfassung": "Mit der Reform der Nachrichtendienste öffnet Deutschland die Tür für ausländische Anbieter von Gesichtserkennung.",
+   "warum_wichtig": "Der Einsatz von KI-Gesichtserkennung durch Sicherheitsbehörden berührt die Grundrechte aller Menschen in Deutschland.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "t3n",
-     "url": "https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbkFBc3VkUk1KaEVFZ2k0RWxNRnhnUktpT2k5WWZNekdZc2daazQ0MnM5RUlpUkx2a2p6MmFYWmdZZjd3Q25qcEFHZDVabWk0NXNtcE44R1g4akZ4X2pzeExGdjB5QnFES3NyTDZmMUpUY3E5WTRIZDJVeDI5MUtaMER1TzExWXBPV0RwZkEtcDQ1aDMzLXBXdGVoV0FwRjNWN0ZOWGNqRGNtSDJWNVVfNjN5dFZLYUJTekNOV2gwUTVSUQ?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
-   "zusammenfassung": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. ( iOS , Apple )",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Hamburg veröffentlicht KI-Quellcode auf OpenCode",
+   "zusammenfassung": "Hamburg hat den Quellcode seiner KI-Anwendung DIPAS_analytics auf der Plattform OpenCode veröffentlicht.",
+   "warum_wichtig": "Offener Code macht KI in der Verwaltung nachvollziehbar und für andere Kommunen nutzbar.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenVzMHVQczlLMXV1N1U0V3FkdXRjbzk5bFRCek9ORzVrb1pUWDFsSzNIeEtOdzNhZ2dsYjR0UU4zOEJ5NWdSSWhuWTdGV0JUNTZDNUdoQVZLT3Y0S0hDcmxhckhrdHZGNmg4UG9oeHExZ3lwT0dBekZKUUs5emlueFd0WWR4RDBTTTVSMFRZSHZHeU81R2ljVTNYQVRMZGVLVVBsZzFjWmRHeWZXZDdTeFFSX2NRYlBHVlE?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,27 +30,27 @@
  ],
  "eu": [
   {
-   "titel": "NVIDIA RTX 60: Vorstellung auf der CES 2027 bleibt unbestätigt - AD HOC NEWS",
-   "zusammenfassung": "NVIDIA RTX 60: Vorstellung auf der CES 2027 bleibt unbestätigt AD HOC NEWS",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "EU-Kommission legt Vorlage für Grundrechte-Folgenabschätzung vor",
+   "zusammenfassung": "Die EU-Kommission hat den Entwurf einer Vorlage für die Grundrechte-Folgenabschätzung (FRIA) nach dem AI Act veröffentlicht.",
+   "warum_wichtig": "Wer Hochrisiko-KI einsetzt, bekommt damit eine konkrete Hilfe für die Pflichten des AI Act.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3RTZUJnSHdzRFF6R2xvVjd2d0JFY1FuYUNZT3Q0aV91eUNTa3NUUjBfYzk2OUFka25Lc0lXRkpmVzJ4bHJlMjVWbmc1VlJVSDJjZkNfMm5aREVPU1d0eDFya2E2Q3p6SzlMTUNRbEVXV1R2Z05JT2Q1U0hJbEFRTFM4MWZqdlVLMTRpWkNPUTFKWHZpT1QwSnRxcl9HUkZJV3RkaG16ZThPejhlRHFiNg?oc=5"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2ZtZ3BGZUJlYXhpM2E1eDBjVzNKUlFIUVpFc3d0M3JNQTRra0JMN1A3cDRIV2NRSm9vUFhJTzc0U2V4ZDZpZjMxVkZaa3NQMXFXSlhZZVp3YVllVldncDh2RzlRQkF2X09QNncwNUNvTk5WaEJzN2pHdXc2cncxaXU4Yi1zSFZRVWNhM3FqdzA0RDhlY0NnWVRVUzJFQ2JMRWctcldjSkpUeTI0cTJ1YmFrdVhRZFhKMHlOUXk0UUI4TDM4WUd6YlVB?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era - BigGo Finance",
-   "zusammenfassung": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era BigGo Finance",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "OVHcloud-Techniker streiken wegen Hitze und Personalmangel",
+   "zusammenfassung": "Techniker in Rechenzentren von OVHcloud streiken an drei französischen Standorten. Sie fordern 200 Euro mehr Monatslohn und einen Hitzezuschlag.",
+   "warum_wichtig": "Der KI-Boom erhöht den Druck auf die Beschäftigten in Europas Rechenzentren.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5"
+     "name": "Golem",
+     "url": "https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html"
     }
    ],
    "ausnahme": false
@@ -58,24 +58,28 @@
  ],
  "welt": [
   {
-   "titel": "The year AI got better, and the backlash got worse",
-   "zusammenfassung": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Deepmind-Sicherheitsforscher tritt zurück und warnt vor Kontrollverlust",
+   "zusammenfassung": "Neel Nanda, bisher Leiter des Interpretierbarkeitsteams bei Google Deepmind, ist zurückgetreten und warnt vor einem Kontrollverlust über KI. Die Überwachung von Gedankenketten schütze nur noch drei bis zwölf Monate.",
+   "warum_wichtig": "Die Warnung aus einem der führenden Labore stärkt die Forderungen nach strenger KI-Aufsicht, auch in Europa.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "zusammenfassung": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "US-Flugsicherung plant umfassenden KI-Einsatz",
+   "zusammenfassung": "Die FAA will in der Flugsicherung umfangreich KI einsetzen, Menschen sollen nur noch in Notfällen eingreifen. Ein Fluglotse berichtet, die hastige Einführung des Systems SMART habe Kollegen verwirrt und frustriert.",
+   "warum_wichtig": "Wie die USA KI in sicherheitskritischen Bereichen einführen, dürfte auch Europas Flugsicherung beobachten.",
+   "kategorie": "Sicherheit",
    "quellen": [
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html"
+    },
     {
      "name": "TechCrunch AI",
      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
@@ -85,8 +89,8 @@
   }
  ],
  "datum": "2026-12-20",
- "erstellt": "2026-12-20T06:42+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-20T06:43+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 84,
  "feeds": {
   "The Decoder": "10 Meldungen",
