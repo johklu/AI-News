@@ -2,33 +2,70 @@
   "stand": "2026-12-22T05:41:56+00:00",
   "lage": "Guten Morgen! Die Deutsche Telekom will in Bayern ihre erste KI-Gigafactory bauen, und die EU-Kommission prüft Nvidias Übernahme von Hugging Face. Der US-Kongress hat einstimmig strengere Exportverbote für KI-Chips beschlossen, wogegen EU und China protestieren.",
   "deutschland": [
-    {"titel": "Telekom plant erste KI-Gigafactory in Bayern",
-     "zusammenfassung": "Die Deutsche Telekom will in Bayern ihre erste „KI-Gigafactory“ errichten, um unabhängiger vom Ausland zu werden. Der Merkur sieht in dem Milliarden-Plan allerdings ein Klumpenrisiko.",
-     "warum_wichtig": "Ein großes KI-Rechenzentrum in Deutschland würde Firmen und Forschung eigene Rechenleistung verschaffen.",
-     "kategorie": "Wirtschaft & Startups", "quellen": [79, 41, 22, 45]},
-    {"titel": "Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen",
-     "zusammenfassung": "Das emiratische Unternehmen Khazna will ein KI-Rechenzentrum bei Berlin bauen und bis zu fünf Milliarden Euro investieren. Über den Bau soll auf Bundesebene verhandelt werden.",
-     "warum_wichtig": "Die Region Berlin-Brandenburg wird zu einem der wichtigsten Standorte für KI-Rechenzentren in Deutschland.",
-     "kategorie": "Wirtschaft & Startups", "quellen": [89]}
+    {
+      "titel": "Telekom plant erste KI-Gigafactory in Bayern",
+      "zusammenfassung": "Die Deutsche Telekom will in Bayern ihre erste „KI-Gigafactory“ errichten, um unabhängiger vom Ausland zu werden. Der Merkur sieht in dem Milliarden-Plan allerdings ein Klumpenrisiko.",
+      "warum_wichtig": "Ein großes KI-Rechenzentrum in Deutschland würde Firmen und Forschung eigene Rechenleistung verschaffen.",
+      "kategorie": "Wirtschaft & Startups",
+      "quellen": [
+        79,
+        41,
+        22,
+        45
+      ]
+    },
+    {
+      "titel": "Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen",
+      "zusammenfassung": "Das emiratische Unternehmen Khazna will ein KI-Rechenzentrum bei Berlin bauen und bis zu fünf Milliarden Euro investieren. Über den Bau soll auf Bundesebene verhandelt werden.",
+      "warum_wichtig": "Ausländische Investoren setzen beim KI-Ausbau zunehmend auf Deutschland.",
+      "kategorie": "Wirtschaft & Startups",
+      "quellen": [
+        89
+      ]
+    }
   ],
   "eu": [
-    {"titel": "EU-Kommission prüft Nvidias Übernahme von Hugging Face",
-     "zusammenfassung": "Die EU-Kommission prüft Nvidias milliardenschwere Übernahme der KI-Plattform Hugging Face, auf Wunsch des Chipkonzerns selbst.",
-     "warum_wichtig": "Hugging Face ist eine zentrale Plattform für offene KI-Modelle, die auch europäische Entwickler nutzen.",
-     "kategorie": "Politik & Regulierung", "quellen": [69]},
-    {"titel": "Aleph Alpha öffnet Modell Bienenelfe 1.1 per API für Europas Entwickler",
-     "zusammenfassung": "Aleph Alpha stellt sein Modell Bienenelfe 1.1 allen Entwicklern in Europa über einen API-Schlüssel zur Verfügung.",
-     "warum_wichtig": "Europäische Entwickler bekommen damit leichter Zugang zu einem Modell aus Europa.",
-     "kategorie": "Produkte & Modelle", "quellen": [46]}
+    {
+      "titel": "EU-Kommission prüft Nvidias Übernahme von Hugging Face",
+      "zusammenfassung": "Die EU-Kommission prüft Nvidias milliardenschwere Übernahme der KI-Plattform Hugging Face, auf Wunsch des Chipkonzerns selbst.",
+      "warum_wichtig": "Hugging Face ist eine zentrale Plattform für offene KI-Modelle, die auch europäische Entwickler nutzen.",
+      "kategorie": "Politik & Regulierung",
+      "quellen": [
+        69
+      ]
+    },
+    {
+      "titel": "Aleph Alpha öffnet Modell Bienenelfe 1.1 per API für Europas Entwickler",
+      "zusammenfassung": "Aleph Alpha stellt sein Modell Bienenelfe 1.1 allen Entwicklern in Europa über einen API-Schlüssel zur Verfügung.",
+      "warum_wichtig": "Europäische Entwickler bekommen damit leichter Zugang zu einem Modell aus Europa.",
+      "kategorie": "Produkte & Modelle",
+      "quellen": [
+        46
+      ]
+    }
   ],
   "welt": [
-    {"titel": "US-Kongress verschärft Exportverbote für KI-Chips einstimmig",
-     "zusammenfassung": "Im Zuge des Nvidia-Skandals hat der US-Kongress drei Gesetze zu Chip-Exportkontrollen ohne Gegenstimme verabschiedet, sie liegen nun bei Präsident Trump. Vor allem China soll der Zugang zu den modernsten Chips erschwert werden; EU und China protestieren.",
-     "warum_wichtig": "Die neuen Regeln könnten auch die Chip-Versorgung Europas betreffen, daher der Protest aus Brüssel.",
-     "kategorie": "Politik & Regulierung", "quellen": [8, 13, 17]},
-    {"titel": "OpenAI macht Spitzen-KI zum exklusiven Geschäft",
-     "zusammenfassung": "Mit dem Programm Voyager gibt OpenAI nur ausgewählten Partnern Zugang zu unveröffentlichten Modellen, angefangen mit GPT-Ada. Laut Axios verhandeln OpenAI und Anthropic über exklusive Zugänge, teils im neunstelligen Dollarbereich.",
-     "warum_wichtig": "Die besten KI-Modelle könnten künftig nur noch zahlungskräftigen Großkunden zur Verfügung stehen, kleinere Firmen in Europa blieben außen vor.",
-     "kategorie": "Wirtschaft & Startups", "quellen": [44, 56, 59]}
+    {
+      "titel": "US-Kongress verschärft Exportverbote für KI-Chips einstimmig",
+      "zusammenfassung": "Im Zuge des Nvidia-Skandals hat der US-Kongress drei Gesetze zu Chip-Exportkontrollen ohne Gegenstimme verabschiedet, sie liegen nun bei Präsident Trump. Vor allem China soll der Zugang zu den modernsten Chips erschwert werden; EU und China protestieren.",
+      "warum_wichtig": "Strengere US-Exportregeln können auch die Chip-Versorgung in Europa betreffen.",
+      "kategorie": "Politik & Regulierung",
+      "quellen": [
+        8,
+        13,
+        17
+      ]
+    },
+    {
+      "titel": "OpenAI macht Spitzen-KI zum exklusiven Geschäft",
+      "zusammenfassung": "Mit dem Programm Voyager gibt OpenAI nur ausgewählten Partnern Zugang zu unveröffentlichten Modellen, angefangen mit GPT-Ada. Laut Axios verhandeln OpenAI und Anthropic über exklusive Zugänge, teils im neunstelligen Dollarbereich.",
+      "warum_wichtig": "Die besten KI-Modelle könnten künftig nur noch zahlungskräftigen Großkunden zur Verfügung stehen, kleinere Firmen in Europa blieben außen vor.",
+      "kategorie": "Wirtschaft & Startups",
+      "quellen": [
+        44,
+        56,
+        59
+      ]
+    }
   ]
 }
