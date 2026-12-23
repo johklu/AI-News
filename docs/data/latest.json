@@ -1,28 +1,44 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen, kurz vor Weihnachten! SAP will die KI-Planungsplattform Pigment für rund drei Milliarden Dollar kaufen, und KI-gestützte Cyberangriffe treffen den DAAD, während Signal Iduna vorsorglich Systeme abschaltet. Die EZB warnt Bankkunden vor häufigeren Ausfällen.",
  "deutschland": [
   {
-   "titel": "MORNING BID EUROPA - Das Gute, das Schlechte und die KI - MarketScreener Deutschland",
-   "zusammenfassung": "MORNING BID EUROPA - Das Gute, das Schlechte und die KI MarketScreener Deutschland",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "SAP will KI-Plattform Pigment für rund drei Milliarden Dollar kaufen",
+   "zusammenfassung": "SAP will die KI-Planungsplattform Pigment übernehmen, laut Sifted für rund drei Milliarden Dollar. Pigment führt per KI-Agenten und MCP-Server Daten auch außerhalb der SAP-Welt zusammen.",
+   "warum_wichtig": "SAP baut damit sein Angebot an KI-Agenten für Unternehmen deutlich aus.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html"
+    },
+    {
+     "name": "Sifted",
+     "url": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/"
+    },
+    {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGlrWHBnOVJKcl9MWlVNaktsREo5TWlnNXNKMWdxbUFGVEdFb1BMeU9KOFM3ZU02dWt6aVkyODZCNHpESlhGMkZ1ckhUckxPaU9OSDFnUUhwTUhISDVRazhmX0t5M0VXNkpsbVdkX2I1ZmdwakNBVmc5T0NQdVZ5eVBlSEFOeFRjOEpadF9MVEpyajNJS3ByTWhDeE03YlRwYzEzTGNqY1lYQ05CU2J4Q1NNQ2FqOGxsYkE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMlJEVzgxal9rLTJZX1l3UFU1UjhVbFBfd0xVU1N2ODY2MWx2akpUcGoyaDJaRkY1XzZmR3NPSHFzQUdIaWIwWDRhNzIyaEtGWkdvY0dMSjd0NmRtY2VjLTlad1JTS1hkbGV6bmotcGpsZFVXa2Z2blpFOE12RDlMb3lDSWc0dndXb2RSUy1udjRZejQ1MG1BQlNMQkRYWklrYlZ3S1NCWFNOZHBxRTROX1dieHp4SWNjWm9YUWdtRnIzWEZ3Y0xnM3U3UThLYlAxNU1sSXBxUkQya1d5VUE?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Mittwoch: Datenraub gefährdet Journalisten, historischer Erfolg für Starship",
-   "zusammenfassung": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KI-Angriff auf den DAAD, Signal Iduna schaltet vorsorglich ab",
+   "zusammenfassung": "Beim Cyberangriff auf den Deutschen Akademischen Austauschdienst in Bonn wurde offenbar KI eingesetzt. Die Versicherung Signal Iduna nimmt aus Sorge vor KI-Angriffen über den Jahreswechsel vorsorglich Systeme offline.",
+   "warum_wichtig": "KI-gestützte Angriffe erreichen deutsche Einrichtungen und zwingen Firmen zu drastischen Schutzmaßnahmen.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUWd1YXVac1NCWVM2RkhPNFhXS1FZMVdoZUlWUWkyNHNPcDFfQm5JZXdOeHhidkJEQUhFNDlEQkRyMnhlVEdLZk5TX2htclM4cDVTck96ZEFwQ1lka1VrV0l1NGZhUmFOUS1hbkx6TlJ0aWU5RG9XbEF1djdBbnRBU0V2ZFpTOU1jTTZydE1aUHc3dUdBUC1GX3pJUWZZMTEwLTQ2Qld6Undfem84RndDRFlwcUJTRUUtbEtjazBhVnpub0Y5NFlJ?oc=5"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html"
+    },
+    {
      "name": "heise online",
-     "url": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ],
    "ausnahme": false
@@ -30,27 +46,31 @@
  ],
  "eu": [
   {
-   "titel": "Europe bets on factory know-how in AI robot race against US, China - Kansas City Star",
-   "zusammenfassung": "Europe bets on factory know-how in AI robot race against US, China Kansas City Star",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "EZB warnt Bankkunden vor häufigeren Ausfällen",
+   "zusammenfassung": "Die Zahl gemeldeter Cybervorfälle bei Banken hat sich 2026 auf 90 verdoppelt. EZB-Bankenaufseherin Anneli Tuominen warnt vor häufigeren Ausfällen und fordert eine spezialisierte EU-Behörde für systemische Cyberangriffe; Verbraucher sollten laut t3n für den Notfall Bargeld zu Hause haben.",
+   "warum_wichtig": "Auch Bankkunden in Deutschland müssen sich auf mögliche Störungen einstellen.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9meUlNZnJnZVJUYlRhbFVmNGJfX2JQam1QMlVlT2JRVDNxWW55V3IxSGVia21pNWpVVDlHUkcxd1hpRW40OVdudDNJSTRrZUZCVGpPWEY0V0RlanhZb1ZSLUNlTGYyWV84SW9KVUhLdw?oc=5"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/ezb-meldet-deutlichen-anstieg-gemeldeter-banken-cybervorfaelle-seit-april-2026/"
+    },
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/ezb-aufseherin-warnt-bankkunden-muessen-mit-ausfaellen-rechnen-1779682"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "5 Stocks I'm Most Excited to Own in 2027 - The Globe and Mail",
-   "zusammenfassung": "5 Stocks I'm Most Excited to Own in 2027 The Globe and Mail",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Österreich reguliert KI mit vielen Behörden",
+   "zusammenfassung": "Österreich hat seine Umsetzung der KI-Regulierung vorgelegt. Die als „effizient“ bezeichnete Behördenstruktur verteilt die Aufsicht auf viele Stellen.",
+   "warum_wichtig": "Die EU-Staaten setzen den AI Act unterschiedlich um, was für Firmen in mehreren Ländern zusätzlichen Aufwand bedeuten kann.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUZ5N0lmSlY2a1ZEUmZUeWxxanFGY0VTUDFHOU12ajRGVDJmbkVFUUtOTnNHUTdRZVhlb21kTDBwSDNFSnVwZUsxQzcwWm5VSXhYUmJGMXlXUjFHRmFCQWhfa0pnNDZlX09ydk8wbFl0NC1oZ19ucW1kelZTOUNZWmZkNXZVZ3JfenVjNEdiMDI2elp6NFlwZi1JeWFPcW53UC1CX01xOHBXbEhrYUlwbC1zbmZUMy05dUlYdzEtWEs5NzBP?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ],
    "ausnahme": false
@@ -58,27 +78,39 @@
  ],
  "welt": [
   {
-   "titel": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "zusammenfassung": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Google räumt ein: KI-Suche bringt weit weniger Besucher auf Websites",
+   "zusammenfassung": "In einem inzwischen gelöschten Blogbeitrag hat Google eingeräumt, dass KI-Suchfunktionen den Verkehr zu den Websites deutlich verringern, aus denen sie ihre Informationen beziehen. Google spricht inzwischen von einem redaktionellen Versehen.",
+   "warum_wichtig": "Für Verlage und Websites in Europa geht damit ein großer Teil ihrer Leserschaft verloren.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "zusammenfassung": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6",
+   "zusammenfassung": "Anthropic hat die Modelle Claude Opus 5.6 und Sonnet 5.6 zu unveränderten Preisen veröffentlicht. Sie bringen mehr Leistung, aber umstrittene Einschränkungen bei der KI-Forschung.",
+   "warum_wichtig": "Unternehmen in Europa bekommen leistungsfähigere Modelle zum gleichen Preis.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ],
    "ausnahme": false
@@ -86,7 +118,7 @@
  ],
  "datum": "2026-12-23",
  "erstellt": "2026-12-23T06:42+01:00",
- "modus": "einfach",
+ "modus": "ki",
  "anzahl_meldungen": 95,
  "feeds": {
   "The Decoder": "10 Meldungen",
