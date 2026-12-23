@@ -1,0 +1,108 @@
+{
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "deutschland": [
+  {
+   "titel": "MORNING BID EUROPA - Das Gute, das Schlechte und die KI - MarketScreener Deutschland",
+   "zusammenfassung": "MORNING BID EUROPA - Das Gute, das Schlechte und die KI MarketScreener Deutschland",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGlrWHBnOVJKcl9MWlVNaktsREo5TWlnNXNKMWdxbUFGVEdFb1BMeU9KOFM3ZU02dWt6aVkyODZCNHpESlhGMkZ1ckhUckxPaU9OSDFnUUhwTUhISDVRazhmX0t5M0VXNkpsbVdkX2I1ZmdwakNBVmc5T0NQdVZ5eVBlSEFOeFRjOEpadF9MVEpyajNJS3ByTWhDeE03YlRwYzEzTGNqY1lYQ05CU2J4Q1NNQ2FqOGxsYkE?oc=5"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Mittwoch: Datenraub gefährdet Journalisten, historischer Erfolg für Starship",
+   "zusammenfassung": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "eu": [
+  {
+   "titel": "Europe bets on factory know-how in AI robot race against US, China - Kansas City Star",
+   "zusammenfassung": "Europe bets on factory know-how in AI robot race against US, China Kansas City Star",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9meUlNZnJnZVJUYlRhbFVmNGJfX2JQam1QMlVlT2JRVDNxWW55V3IxSGVia21pNWpVVDlHUkcxd1hpRW40OVdudDNJSTRrZUZCVGpPWEY0V0RlanhZb1ZSLUNlTGYyWV84SW9KVUhLdw?oc=5"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "5 Stocks I'm Most Excited to Own in 2027 - The Globe and Mail",
+   "zusammenfassung": "5 Stocks I'm Most Excited to Own in 2027 The Globe and Mail",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUZ5N0lmSlY2a1ZEUmZUeWxxanFGY0VTUDFHOU12ajRGVDJmbkVFUUtOTnNHUTdRZVhlb21kTDBwSDNFSnVwZUsxQzcwWm5VSXhYUmJGMXlXUjFHRmFCQWhfa0pnNDZlX09ydk8wbFl0NC1oZ19ucW1kelZTOUNZWmZkNXZVZ3JfenVjNEdiMDI2elp6NFlwZi1JeWFPcW53UC1CX01xOHBXbEhrYUlwbC1zbmZUMy05dUlYdzEtWEs5NzBP?oc=5"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "welt": [
+  {
+   "titel": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "zusammenfassung": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "zusammenfassung": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "datum": "2026-12-23",
+ "erstellt": "2026-12-23T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 95,
+ "feeds": {
+  "The Decoder": "10 Meldungen",
+  "heise online": "14 Meldungen",
+  "t3n": "10 Meldungen",
+  "Golem": "4 Meldungen",
+  "netzpolitik.org": "0 Meldungen",
+  "tagesschau": "1 Meldungen",
+  "Google News (KI Deutschland)": "43 Meldungen",
+  "Google News (EU KI-Politik)": "HTTPError: HTTP Error 429: Too Many Requests",
+  "Google News (Europe AI)": "22 Meldungen",
+  "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
+  "Sifted": "2 Meldungen",
+  "TechCrunch AI": "13 Meldungen",
+  "The Verge AI": "6 Meldungen",
+  "MIT Technology Review": "2 Meldungen",
+  "Ars Technica AI": "4 Meldungen"
+ }
+}
