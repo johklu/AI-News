@@ -1,44 +1,28 @@
 {
- "lage": "Guten Morgen, kurz vor Weihnachten! SAP will die KI-Planungsplattform Pigment für rund drei Milliarden Dollar kaufen, und KI-gestützte Cyberangriffe treffen den DAAD, während Signal Iduna vorsorglich Systeme abschaltet. Die EZB warnt Bankkunden vor häufigeren Ausfällen.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "SAP will KI-Plattform Pigment für rund drei Milliarden Dollar kaufen",
-   "zusammenfassung": "SAP will die KI-Planungsplattform Pigment übernehmen, laut Sifted für rund drei Milliarden Dollar. Pigment führt per KI-Agenten und MCP-Server Daten auch außerhalb der SAP-Welt zusammen.",
-   "warum_wichtig": "SAP baut damit sein Angebot an KI-Agenten für Unternehmen deutlich aus.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "Kernfusion und KI als Ausweg: Sprind-Chef Laguna gegen deutsche Nörgelei - NZZ",
+   "zusammenfassung": "Kernfusion und KI als Ausweg: Sprind-Chef Laguna gegen deutsche Nörgelei NZZ",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html"
-    },
-    {
-     "name": "Sifted",
-     "url": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/"
-    },
-    {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMlJEVzgxal9rLTJZX1l3UFU1UjhVbFBfd0xVU1N2ODY2MWx2akpUcGoyaDJaRkY1XzZmR3NPSHFzQUdIaWIwWDRhNzIyaEtGWkdvY0dMSjd0NmRtY2VjLTlad1JTS1hkbGV6bmotcGpsZFVXa2Z2blpFOE12RDlMb3lDSWc0dndXb2RSUy1udjRZejQ1MG1BQlNMQkRYWklrYlZ3S1NCWFNOZHBxRTROX1dieHp4SWNjWm9YUWdtRnIzWEZ3Y0xnM3U3UThLYlAxNU1sSXBxUkQya1d5VUE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON09xUmdMc1p2bWZod2Y2SFVxUzBzcDctTlNsSW1idWlGeG9LNkxVQXNtbmNTQjV4RENrVFJ5alBsZzN1R1pqdEhoYjROMHVOTWtLamttMXhLbFZ1QnNRWmtiS0tTbUZYajZmTEJMUVRqejg5aE1tUldNMkR3Ujl2VFR1TVRfa1JNOUZXU1RoU1NfRU1PenowVm9ZYktDdkU3N2l1LUx0akZmTGwxSFZySUhlUFlGY2VJTjNpS0VhUHViTDA?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "KI-Angriff auf den DAAD, Signal Iduna schaltet vorsorglich ab",
-   "zusammenfassung": "Beim Cyberangriff auf den Deutschen Akademischen Austauschdienst in Bonn wurde offenbar KI eingesetzt. Die Versicherung Signal Iduna nimmt aus Sorge vor KI-Angriffen über den Jahreswechsel vorsorglich Systeme offline.",
-   "warum_wichtig": "KI-gestützte Angriffe erreichen deutsche Einrichtungen und zwingen Firmen zu drastischen Schutzmaßnahmen.",
-   "kategorie": "Sicherheit",
+   "titel": "Drei SoftBank-Unternehmen starten KI-Projekt für offene Innovation - MarketScreener Deutschland",
+   "zusammenfassung": "Drei SoftBank-Unternehmen starten KI-Projekt für offene Innovation MarketScreener Deutschland",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUWd1YXVac1NCWVM2RkhPNFhXS1FZMVdoZUlWUWkyNHNPcDFfQm5JZXdOeHhidkJEQUhFNDlEQkRyMnhlVEdLZk5TX2htclM4cDVTck96ZEFwQ1lka1VrV0l1NGZhUmFOUS1hbkx6TlJ0aWU5RG9XbEF1djdBbnRBU0V2ZFpTOU1jTTZydE1aUHc3dUdBUC1GX3pJUWZZMTEwLTQ2Qld6Undfem84RndDRFlwcUJTRUUtbEtjazBhVnpub0Y5NFlJ?oc=5"
-    },
-    {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html"
-    },
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYmtmdzlFUWNveWhTZ0FnYlYtU05VYUJHZlVOcFkwYWY2RUpNbC1FazU3ZXBCdGdkYVdhRWJfTkFOS21zbkdaM0NLeGFfWGd5REU0WWd3dGlocy1MSDFrUXFzX2pLeVhjT19ERE1GVWFYeFJpbjhBYVRWODZBVjAzdG5NbVJjci0xdXk0eWxsSkNnZ3BGLWRscnByU1IyM2dBcjlHVURPRFFZek1EYklSVTVkU3FfMU5oeWNweGEwRGRIdzREb3NxT2FjaU8wUQ?oc=5"
     }
    ],
    "ausnahme": false
@@ -46,31 +30,27 @@
  ],
  "eu": [
   {
-   "titel": "EZB warnt Bankkunden vor häufigeren Ausfällen",
-   "zusammenfassung": "Die Zahl gemeldeter Cybervorfälle bei Banken hat sich 2026 auf 90 verdoppelt. EZB-Bankenaufseherin Anneli Tuominen warnt vor häufigeren Ausfällen und fordert eine spezialisierte EU-Behörde für systemische Cyberangriffe; Verbraucher sollten laut t3n für den Notfall Bargeld zu Hause haben.",
-   "warum_wichtig": "Auch Bankkunden in Deutschland müssen sich auf mögliche Störungen einstellen.",
-   "kategorie": "Sicherheit",
+   "titel": "AMD EPYC 9006: Serienfertigung für SP8 startet mit bis zu 128 Kernen - BornCity",
+   "zusammenfassung": "AMD EPYC 9006: Serienfertigung für SP8 startet mit bis zu 128 Kernen BornCity",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/ezb-meldet-deutlichen-anstieg-gemeldeter-banken-cybervorfaelle-seit-april-2026/"
-    },
-    {
-     "name": "t3n",
-     "url": "https://t3n.de/news/ezb-aufseherin-warnt-bankkunden-muessen-mit-ausfaellen-rechnen-1779682"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObmEtTlBkVGRCQWZzZGZsR2tVUkFkOXYweTRSZEFaOXd3VmdhbWNEaWJSZklnaVRlX0Y5Z0RVdElfejBiYlZabnBmWlpvM3BKZ243R0dtc1IwSWV3amhsQUlmTDlPaWNMU2oxMVpqZFg2VnUxRGNPVGZOakxQMWxacmxucVUyQVZyZUlYT0JhZTM2aE1JSWFjSG5YZw?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Österreich reguliert KI mit vielen Behörden",
-   "zusammenfassung": "Österreich hat seine Umsetzung der KI-Regulierung vorgelegt. Die als „effizient“ bezeichnete Behördenstruktur verteilt die Aufsicht auf viele Stellen.",
-   "warum_wichtig": "Die EU-Staaten setzen den AI Act unterschiedlich um, was für Firmen in mehreren Ländern zusätzlichen Aufwand bedeuten kann.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "Hugging Face startet Local LLM Leaderboard: 12.000 GPU-Stunden im Einsatz - AD HOC NEWS",
+   "zusammenfassung": "Hugging Face startet Local LLM Leaderboard: 12.000 GPU-Stunden im Einsatz AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT3dRQU12b2tGV2pQRkJ4cGRNTlRLcTVQLW13X0g1bmZqenB0RU5rQ3VwN1JuVWdvanl5OWZ1elVpSVFEN25rdFlVQjJ4RExCYVZoZWdCTjE3NV9JLU5yQ2ItdkZLclJ1WlhPRnpMUzhKNmI1MlJKdi1aRG5aWklVM1lKdlhqRUNJVmlfcGctbkdKWVFwZ0NIVDBaRjNUZURpSE91VlhzSHBTSGRHRlpOOGRKZ2cweF8zV2N4WHdn?oc=5"
     }
    ],
    "ausnahme": false
@@ -78,63 +58,51 @@
  ],
  "welt": [
   {
-   "titel": "Google räumt ein: KI-Suche bringt weit weniger Besucher auf Websites",
-   "zusammenfassung": "In einem inzwischen gelöschten Blogbeitrag hat Google eingeräumt, dass KI-Suchfunktionen den Verkehr zu den Websites deutlich verringern, aus denen sie ihre Informationen beziehen. Google spricht inzwischen von einem redaktionellen Versehen.",
-   "warum_wichtig": "Für Verlage und Websites in Europa geht damit ein großer Teil ihrer Leserschaft verloren.",
-   "kategorie": "Gesellschaft",
+   "titel": "No human in the loop",
+   "zusammenfassung": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-    },
-    {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+     "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Anthropic bringt Claude Opus 5.6 und Sonnet 5.6",
-   "zusammenfassung": "Anthropic hat die Modelle Claude Opus 5.6 und Sonnet 5.6 zu unveränderten Preisen veröffentlicht. Sie bringen mehr Leistung, aber umstrittene Einschränkungen bei der KI-Forschung.",
-   "warum_wichtig": "Unternehmen in Europa bekommen leistungsfähigere Modelle zum gleichen Preis.",
-   "kategorie": "Produkte & Modelle",
+   "titel": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "zusammenfassung": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-    },
-    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-    },
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     }
    ],
    "ausnahme": false
   }
  ],
- "datum": "2026-12-23",
- "erstellt": "2026-12-23T06:42+01:00",
- "modus": "ki",
- "anzahl_meldungen": 95,
+ "datum": "2026-12-24",
+ "erstellt": "2026-12-24T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 100,
  "feeds": {
-  "The Decoder": "10 Meldungen",
-  "heise online": "14 Meldungen",
+  "The Decoder": "8 Meldungen",
+  "heise online": "10 Meldungen",
   "t3n": "10 Meldungen",
-  "Golem": "4 Meldungen",
-  "netzpolitik.org": "0 Meldungen",
+  "Golem": "8 Meldungen",
+  "netzpolitik.org": "1 Meldungen",
   "tagesschau": "1 Meldungen",
-  "Google News (KI Deutschland)": "43 Meldungen",
-  "Google News (EU KI-Politik)": "HTTPError: HTTP Error 429: Too Many Requests",
-  "Google News (Europe AI)": "22 Meldungen",
+  "Google News (KI Deutschland)": "32 Meldungen",
+  "Google News (EU KI-Politik)": "41 Meldungen",
+  "Google News (Europe AI)": "23 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
-  "Sifted": "2 Meldungen",
-  "TechCrunch AI": "13 Meldungen",
-  "The Verge AI": "6 Meldungen",
+  "Sifted": "1 Meldungen",
+  "TechCrunch AI": "6 Meldungen",
+  "The Verge AI": "8 Meldungen",
   "MIT Technology Review": "2 Meldungen",
-  "Ars Technica AI": "4 Meldungen"
+  "Ars Technica AI": "3 Meldungen"
  }
 }
