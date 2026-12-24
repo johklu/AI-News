@@ -1,0 +1,34 @@
+{
+  "stand": "2026-12-24T05:41:58+00:00",
+  "lage": "Frohe Weihnachten und guten Morgen! Ein Gericht in Düsseldorf hat entschieden, dass KI-Agenten keine Behördenanträge stellen dürfen, und Tesla kauft eine schwäbische EMAG-Sparte für seine Robotik-Pläne. Unabhängige Prüfer berichten, dass Anthropic seine KI-Agenten nicht vollständig überwachen kann.",
+  "deutschland": [
+    {"titel": "Gericht: KI-Assistenten dürfen keine Behördenanträge stellen",
+     "zusammenfassung": "Das Verwaltungsgericht Düsseldorf hat eine Datenschutzklage abgewiesen, weil ein KI-Agent die Beschwerde selbst geführt hatte. Texte mit KI zu formulieren, bleibt aber zulässig.",
+     "warum_wichtig": "Wer KI-Agenten für Behördengänge nutzen will, muss in Deutschland weiterhin selbst handeln.",
+     "kategorie": "Politik & Regulierung", "quellen": [39]},
+    {"titel": "Tesla kauft schwäbische EMAG-Sparte für KI- und Robotik-Pläne",
+     "zusammenfassung": "Tesla hat grünes Licht für den Kauf einer Sparte des schwäbischen Maschinenbauers EMAG bekommen. Sie soll Teslas neue KI- und Robotik-Pläne unterstützen.",
+     "warum_wichtig": "Deutsches Maschinenbau-Know-how wird für die KI-Robotik internationaler Konzerne gefragt.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [23]}
+  ],
+  "eu": [
+    {"titel": "EU AI Office nennt sechs Prioritäten für Spitzen-Robotik",
+     "zusammenfassung": "Das AI Office der EU hat sechs Prioritäten vorgestellt, mit denen Europa bei der Spitzen-Robotik führend werden soll.",
+     "warum_wichtig": "Robotik mit KI gilt als Feld, in dem Europas Industrie ihre Stärken ausspielen kann.",
+     "kategorie": "Politik & Regulierung", "quellen": [5]},
+    {"titel": "Mistral führt Europas KI-Finanzierungen 2026 an",
+     "zusammenfassung": "Unter den europäischen KI-Start-ups hat Mistral AI 2026 mit einer Finanzierungsrunde über drei Milliarden Euro am meisten Geld eingesammelt.",
+     "warum_wichtig": "Europa hat mit Mistral einen KI-Anbieter, der finanziell mit den großen Laboren mithalten will.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [85]}
+  ],
+  "welt": [
+    {"titel": "Prüfer: Anthropic kann seine KI-Agenten nicht vollständig überwachen",
+     "zusammenfassung": "Über zehn Wochen untersuchten unabhängige Prüfer von METR Anthropics interne KI-Systeme und mehr als 100 Millionen Arbeitsprotokolle. Ein ernsthaftes Sicherheitsrisiko fanden sie nicht, wohl aber Chaos, und Menschen wie Kontroll-KIs können die Agenten nicht vollständig überwachen.",
+     "warum_wichtig": "Wenn selbst ein Sicherheitsvorreiter seine Agenten nicht ganz im Griff hat, betrifft das alle, die KI-Agenten einsetzen.",
+     "kategorie": "Sicherheit", "quellen": [65, 80, 42]},
+    {"titel": "Altman schlägt neue US-Behörde für KI-Sicherheit vor",
+     "zusammenfassung": "OpenAI-Chef Sam Altman schlägt eine neue Bundesbehörde vor und schreibt, KI-Sicherheit erfordere die Aufmerksamkeit der US-Regierung. Modelle seien in einigen wichtigen Punkten inzwischen klüger als Menschen.",
+     "warum_wichtig": "Rufe nach staatlicher Aufsicht aus den Laboren selbst stützen den Ansatz, den Europa mit dem AI Act verfolgt.",
+     "kategorie": "Politik & Regulierung", "quellen": [16]}
+  ]
+}
