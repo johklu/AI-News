@@ -1,11 +1,11 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und schöne Feiertage! Bei der Polizei NRW ersetzt Celonis die Software von Palantir, und eine Prognose sieht 800.000 Jobs durch KI verdrängt. Papst Leo XIV. und König Charles III. sprachen in ihren Weihnachtsbotschaften über KI.",
  "deutschland": [
   {
-   "titel": "Celonis ersetzt Palantir bei der Polizei NRW – und streitet mit SAP - NZZ",
-   "zusammenfassung": "Celonis ersetzt Palantir bei der Polizei NRW – und streitet mit SAP NZZ",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Celonis ersetzt Palantir bei der Polizei NRW",
+   "zusammenfassung": "Bei der Polizei in Nordrhein-Westfalen ersetzt Celonis die Software von Palantir. Laut NZZ streitet Celonis zugleich mit SAP.",
+   "warum_wichtig": "Wer die Daten der Polizei auswertet, ist eine Frage von Datenschutz und Unabhängigkeit.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
@@ -15,14 +15,14 @@
    "ausnahme": false
   },
   {
-   "titel": "Industrie: Lage spitzt sich zu - Produktion geht zurück - Aachener Zeitung",
-   "zusammenfassung": "Industrie: Lage spitzt sich zu - Produktion geht zurück Aachener Zeitung",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Prognose: 800.000 Jobs durch KI verdrängt, Fachkräfte fehlen trotzdem",
+   "zusammenfassung": "Laut einer Prognose von Nahles werden 800.000 Jobs durch KI verdrängt. Fachkräfte fehlen demnach trotzdem.",
+   "warum_wichtig": "KI verändert den deutschen Arbeitsmarkt, ohne den Fachkräftemangel zu lösen.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOalpib2FLRFpXZVJGb29LMWhTZEN3bWJ5NFNCbU9jR2oxcHhKU210M0tPcm1jdTBmdV9taVdHdjRnVm5oNTNFWEpkVlhocEZleXV2MXM1VFBXUDJfbnVqbFdsNE1BR0JUaDJkcGdaS2szeG55T01LejRxT2wzcXZEN0kzYXV1VmJwYmRKbDFYcDBrRDc0dU1heG8xWnVXWlYzV1RIUWlYY0Y0bTZXeUw4cw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZU5FN1RldXJ1eDdiOVMwZkVuNERNZXVnY182M3R4aVBFUlVCTThCaWp3X25Wa250aTE4NEdZdmM5Y1ItN0RRLWJIMWFEd3pPS3hkOFdPbHRCZmVaSWJtcXhrWGo4bXlBYk5DWVpNZVlYOWxqLW1UTzNuMWt3Z1J6MVFRMnlUUXdJN1ROdU1RRjNpR2thMm9TRElfaWNpMG9qd2RrN1B3ZFZDSU0?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,10 +30,23 @@
  ],
  "eu": [
   {
-   "titel": "„Schauen alle gleich aus“: KI-Plakate überfluten Südtirol - südtirol.ORF.at",
-   "zusammenfassung": "„Schauen alle gleich aus“: KI-Plakate überfluten Südtirol südtirol.ORF.at",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "König Charles spricht in Weihnachtsansprache über KI",
+   "zusammenfassung": "In seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit und über Entfremdung.",
+   "warum_wichtig": "KI ist so sehr im Alltag angekommen, dass sie selbst in Weihnachtsansprachen ein Thema ist.",
+   "kategorie": "Gesellschaft",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "KI-Plakate überfluten Südtirol",
+   "zusammenfassung": "In Südtirol tauchen immer mehr KI-generierte Plakate auf, die laut ORF alle gleich aussehen.",
+   "warum_wichtig": "KI-Werbung wird alltäglich, was Fragen nach Kennzeichnung und Vielfalt aufwirft.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "Google News (EU KI-Politik)",
@@ -41,44 +54,35 @@
     }
    ],
    "ausnahme": false
-  },
-  {
-   "titel": "EU AI Act high-risk deadline 2027 - Startup Fortune",
-   "zusammenfassung": "EU AI Act high-risk deadline 2027 Startup Fortune",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcFF4Skxfb0J2TWpQQUR3QURLdkY4Y0ZKQ3RRcUJHTzdJdGdBUVJDY1JveFF4cnM5VGwyaGtRdmhCdG0zU3NuZDFaRm9Ua2RCd2JFOTZfSDdOSnFVNnpjaWtuMnNfYTI3elBLc0YyZ2d1NW8?oc=5"
-    }
-   ],
-   "ausnahme": false
   }
  ],
  "welt": [
   {
-   "titel": "Jensen Huang and the dark side of the founder myth",
-   "zusammenfassung": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Trump will KI-Chip-Exportgesetz unterzeichnen, China droht",
+   "zusammenfassung": "Trotz eigener Warnungen will US-Präsident Trump das Gesetz zur Einschränkung von KI-Chip-Exporten unterzeichnen; China droht mit Gegenmaßnahmen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
+   "warum_wichtig": "Der Chip-Konflikt zwischen den USA und China trifft über ASML auch die europäische Industrie.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "2026 was the year AI pace-quitting became a thing",
-   "zusammenfassung": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Papst warnt in Weihnachtspredigt vor Gefahren der KI",
+   "zusammenfassung": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht, aber auch durch Gefahren von KI bedroht. Er forderte, Menschlichkeit als Maßstab zu nutzen und nicht Effizienz.",
+   "warum_wichtig": "Die Kirche mischt sich zunehmend in die ethische Debatte über KI ein.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
     }
    ],
    "ausnahme": false
@@ -86,7 +90,7 @@
  ],
  "datum": "2026-12-26",
  "erstellt": "2026-12-26T06:42+01:00",
- "modus": "einfach",
+ "modus": "ki",
  "anzahl_meldungen": 69,
  "feeds": {
   "The Decoder": "7 Meldungen",
