@@ -1,0 +1,34 @@
+{
+  "stand": "2026-12-26T05:42:03+00:00",
+  "lage": "Guten Morgen und schöne Feiertage! Bei der Polizei NRW ersetzt Celonis die Software von Palantir, und eine Prognose sieht 800.000 Jobs durch KI verdrängt. Papst Leo XIV. und König Charles III. sprachen in ihren Weihnachtsbotschaften über KI.",
+  "deutschland": [
+    {"titel": "Celonis ersetzt Palantir bei der Polizei NRW",
+     "zusammenfassung": "Bei der Polizei in Nordrhein-Westfalen ersetzt Celonis die Software von Palantir. Laut NZZ streitet Celonis zugleich mit SAP.",
+     "warum_wichtig": "Die Polizei setzt bei der Datenanalyse künftig auf einen Anbieter aus Deutschland statt aus den USA.",
+     "kategorie": "Politik & Regulierung", "quellen": [1]},
+    {"titel": "Prognose: 800.000 Jobs durch KI verdrängt, Fachkräfte fehlen trotzdem",
+     "zusammenfassung": "Laut einer Prognose von Nahles werden 800.000 Jobs durch KI verdrängt. Fachkräfte fehlen demnach trotzdem.",
+     "warum_wichtig": "KI verändert den deutschen Arbeitsmarkt, ohne den Fachkräftemangel zu lösen.",
+     "kategorie": "Gesellschaft", "quellen": [42]}
+  ],
+  "eu": [
+    {"titel": "König Charles spricht in Weihnachtsansprache über KI",
+     "zusammenfassung": "In seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit und über Entfremdung.",
+     "warum_wichtig": "KI ist so sehr im Alltag angekommen, dass sie selbst in Weihnachtsansprachen ein Thema ist.",
+     "kategorie": "Gesellschaft", "quellen": [20]},
+    {"titel": "KI-Plakate überfluten Südtirol",
+     "zusammenfassung": "In Südtirol tauchen immer mehr KI-generierte Plakate auf, die laut ORF alle gleich aussehen.",
+     "warum_wichtig": "KI-Werbung wird alltäglich, was Fragen nach Kennzeichnung und Vielfalt aufwirft.",
+     "kategorie": "Gesellschaft", "quellen": [0]}
+  ],
+  "welt": [
+    {"titel": "Trump will KI-Chip-Exportgesetz unterzeichnen, China droht",
+     "zusammenfassung": "Trotz eigener Warnungen will US-Präsident Trump das Gesetz zur Einschränkung von KI-Chip-Exporten unterzeichnen; China droht mit Gegenmaßnahmen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
+     "warum_wichtig": "Der Chip-Konflikt zwischen den USA und China trifft über ASML auch die europäische Industrie.",
+     "kategorie": "Politik & Regulierung", "quellen": [35, 56]},
+    {"titel": "Papst warnt in Weihnachtspredigt vor Gefahren der KI",
+     "zusammenfassung": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht, aber auch durch Gefahren von KI bedroht. Er forderte, Menschlichkeit als Maßstab zu nutzen und nicht Effizienz.",
+     "warum_wichtig": "Die Kirche mischt sich zunehmend in die ethische Debatte über KI ein.",
+     "kategorie": "Gesellschaft", "quellen": [46]}
+  ]
+}
