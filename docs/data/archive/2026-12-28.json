@@ -1,0 +1,108 @@
+{
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "deutschland": [
+  {
+   "titel": "US-Präsident Trump will Gesetz zu Chip-Exporten nicht unterzeichnen",
+   "zusammenfassung": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren und hat dafür ein entsprechendes Gesetz verabschiedet. Präsident Trump kündigte nun an, dieses nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Zusammenbruch des Internets: Wie man sich auf eine KI-Katastrophe vorbereiten kann - Lausitzer Rundschau",
+   "zusammenfassung": "Zusammenbruch des Internets: Wie man sich auf eine KI-Katastrophe vorbereiten kann Lausitzer Rundschau",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWU1XR2dqYzdJT2NDc2FNVWNicFlJRkV2QlpGck1MQXQ4bTQzVHY5aGg2WVl2a0k1dDhVc2w4MUJxMG5OTDR3MUYzbTNoSHdwYlpBV19SQXdyR0lZa2ZCTmVZUy1LcWEyYy1lTmk0Tl93RTV6MDI1NFRSenBUUGJmdGQyTFExRUlwMUhTdldHcUVIZ1VJZWFRU1lCNGI3UDd6SDlIa0xDMWh6WFN1MWJKT1F5SFJHbzZ6aGpoN05qMmhIOEM2NGhOTWtSZWdDUzVBbEZScUZQako?oc=5"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "eu": [
+  {
+   "titel": "France’s Mistral AI says it was hit by cyberattack in November - The Edge Malaysia",
+   "zusammenfassung": "France’s Mistral AI says it was hit by cyberattack in November The Edge Malaysia",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MeE1VRTRRZzdPUzZycGNuZHlKM1ViRFVobE5uOXU4aDVORGsxU0Q3czhteVlnUzlGOTFnNzNacGZ5RU5UaHVqQmlnWTVuaHhH?oc=5"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Regtech News – AML, KYB & Compliance Technology - FF News",
+   "zusammenfassung": "Regtech News – AML, KYB & Compliance Technology FF News",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAzblZZTFJEQ0IzWlJtNnFuTjBKNGtxSEM5MXdvZlRUZGNiX3dCVnQwcEh5ZTRyWWE0bW1BaVNRYw?oc=5"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "welt": [
+  {
+   "titel": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "zusammenfassung": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "zusammenfassung": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ],
+   "ausnahme": false
+  }
+ ],
+ "datum": "2026-12-28",
+ "erstellt": "2026-12-28T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 76,
+ "feeds": {
+  "The Decoder": "7 Meldungen",
+  "heise online": "3 Meldungen",
+  "t3n": "7 Meldungen",
+  "Golem": "7 Meldungen",
+  "netzpolitik.org": "0 Meldungen",
+  "tagesschau": "2 Meldungen",
+  "Google News (KI Deutschland)": "21 Meldungen",
+  "Google News (EU KI-Politik)": "21 Meldungen",
+  "Google News (Europe AI)": "25 Meldungen",
+  "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
+  "Sifted": "0 Meldungen",
+  "TechCrunch AI": "5 Meldungen",
+  "The Verge AI": "0 Meldungen",
+  "MIT Technology Review": "0 Meldungen",
+  "Ars Technica AI": "0 Meldungen"
+ }
+}
