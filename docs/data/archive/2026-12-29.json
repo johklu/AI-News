@@ -1,28 +1,40 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen! Die Verbraucherzentrale mahnt Meta wegen seines KI-Agenten Muse ab, und das Vertrauen in KI schrumpft weltweit, auch in Deutschland. In den USA wird das strengere Chip-Exportgesetz ohne Trumps Unterschrift Gesetz.",
  "deutschland": [
   {
-   "titel": "KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen - inFranken.de",
-   "zusammenfassung": "KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen inFranken.de",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
+   "zusammenfassung": "Klauseln in den Nutzungsbedingungen von Metas KI-Agent Muse benachteiligen Anwender laut Verbraucherschützern unangemessen. Auch beim Datenschutz hapere es, zudem fehle ein Impressum.",
+   "warum_wichtig": "Verbraucherschützer setzen in Deutschland Grenzen für KI-Agenten, die im Namen der Nutzer handeln.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUxSNS1lSmRTLTZISEpVaEp4S1psbXJwck5udmdJMGJpeXZEODZyVGZLaVVjT185Rm5fU1ZuTTVPNUxxOHdYNGk2Vi1KLW1fXzVEQnptdHZ4M0ZlYV9EeFNPM1IwcEE2bjJ1V1RDeGFTZjBWWUNNY2t3T2FKTmtYb2g5aEtKdGU5VXlheFZRbkFLR201WlVDZ0czY3ZlaUc2b0ZCeWxvNENTZUE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXVyS0hEeElsVHVTZHY4UURlT3Zkb1RSaE5zY3VYdC1BSTU4d2JQblBpRTlLN2lrVndOalFrNGxwQllpcnRHMjA3ODU0M2d0cWlJdXVCbkU0MXRLMTU1VkotdGU4M2lURzZsT3ltd2ZzZ0x1UmQzcmpFMzBNQ24tQk5JNXozLUF0STNOQjJkaklHVGxnOWdMWkhNOTdiV2U2cE5vM1JVVUE0OG1tXy02UjBrMUtOZVI0Z2c?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Vertrauen in KI weltweit rückläufig - Hasepost",
-   "zusammenfassung": "Vertrauen in KI weltweit rückläufig Hasepost",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Vertrauen in KI schrumpft weltweit, auch in Deutschland",
+   "zusammenfassung": "Laut einer Studie nimmt das Vertrauen in KI weltweit ab, auch in Deutschland. Einer Bosch-Studie zufolge fühlen sich nur 41 Prozent der Deutschen bereit für KI.",
+   "warum_wichtig": "Ohne Vertrauen der Menschen dürfte sich KI im Alltag und am Arbeitsplatz langsamer durchsetzen.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUctd1NzSG9saW5WRE5BWjRqNjNIMlV4amJnbE8yZDEzT01qU1I2Y0Vsam05akVoVkFJV1FEXzljSDdHSnpma0dURjR4S3NzT2VCS2QtVzMwV3dmd3Ywdjd3bEk2WUhjMGEyMGRJcVd1RUgtZjE2Mnc0TC0yZjdZclo2Q3lxVUxQMUtVQ0NjLVdXeG95c192OE5YVkhlNG5DaV9ubVlDN3lMNXNfTzNZazAyaERBQXVjNHVFSU5mckg2UGFKd0tnYVVKM2x3Q3c?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbDk2YWVKUGhELV8ySmVlRlBMUVZNb2N5YWhHTWIzSTRqelJENlA1YlNodnZOQXFPbkswcF9mQjhRWGVzSzFEdlg4TVVLS2pNOTdIcVdlTEZrdmJVWHZiRVpUOTV5R0N1MVlSejJ0M0U1SHM?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmRKaHJ4YWZrbXV6SFA2Y3c2UDlBNUVHUEZzbFgtaDItRUlZbFZmTnlveXNaVEp4Rl9BVGNwZUhjOHlkaXpSSmIycmlpbzdEZUR6aE5NdVpsWlZ4MVJoWGh0LTIxVmZCQnFTLWFadmtQb1c0eENJclVXaU93dnZyNnF5ZW5fRjNJMFBoWEt1VmEta3RQNmlRaUZUOFFSQW5wVmVZMW81NFlDOVVJ?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,11 +42,15 @@
  ],
  "eu": [
   {
-   "titel": "Grok Bot: 27 Updates bringen proaktive Aufgaben und neue Slack-Funktionen - AD HOC NEWS",
-   "zusammenfassung": "Grok Bot: 27 Updates bringen proaktive Aufgaben und neue Slack-Funktionen AD HOC NEWS",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Hackerangriff auf Kunden-Sandboxes bei Mistral",
+   "zusammenfassung": "Bei Mistral AI gab es einen Sicherheitsvorfall, bei dem Angreifer auf Sandboxes von Kunden zugriffen. Welche Daten kopiert wurden, kann das Unternehmen nicht genau feststellen.",
+   "warum_wichtig": "Firmen, die europäische KI-Dienste nutzen, sollten prüfen, welche Daten sie dort ablegen.",
+   "kategorie": "Sicherheit",
    "quellen": [
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html"
+    },
     {
      "name": "Google News (EU KI-Politik)",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONl8zb2ozVzRQeW0wQUh6UVpGX2xQbS01ZXdyMjdtV3RaNlJ2WlpfRWM2NG9yNU1pSnJ3UTdwQVZFWFB0OGlaWS03NllITTFrM0Q4OUxfOE5LUzlpWEJJalMteUJNRlZqd1Jhend5U0J2alhUazhXSkRPX19pVG43Y3FKMGZuZnI2NWhTcmN3QUpseVlRRWhoTTM4Y3JYdHNoXzljM1dFZnF5eS1aQzVGaVlNTVhlM2NvVFlEcXhR?oc=5"
@@ -43,14 +59,14 @@
    "ausnahme": false
   },
   {
-   "titel": "Zenni Agents: ASUS zeigt zur CES 2027 KI-Assistenten für mehrere Geräte - AD HOC NEWS",
-   "zusammenfassung": "Zenni Agents: ASUS zeigt zur CES 2027 KI-Assistenten für mehrere Geräte AD HOC NEWS",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Französische Stadt geht gegen KI-Plakate vor",
+   "zusammenfassung": "Vereine im südfranzösischen Sète können KI-generierte Plakate nicht mehr kostenlos von der städtischen Druckerei anfertigen lassen.",
+   "warum_wichtig": "Erste Kommunen in Europa setzen Grenzen gegen die Flut von KI-Inhalten.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMzZsY0g5b1lISGlCMUU0cDVYYk1IdlF6RXRmc0t1UUhMSW9LdjVsSjBwWElVaWVWUXJYVW9OV2xfSmhCRExuUEROa1BabWk4SUdSTGUweWMxVnlPSW04WnZEVGVKTDcxRDhidHA0SjZMMTRYOF9rR3gxRTNBZmJTd3hYMVJERFpIU2l4Q2xVSktpNTREckNHNkhxMkx2MnJ0a2hjYkhhNlpPdEl1Nm55RUlXOEpMZlBrWWpObG9B?oc=5"
+     "name": "Golem",
+     "url": "https://www.golem.de/news/ai-slop-franzoesische-stadt-geht-gegen-ki-plakate-vor-2612-216781.html"
     }
    ],
    "ausnahme": false
@@ -58,27 +74,43 @@
  ],
  "welt": [
   {
-   "titel": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "zusammenfassung": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Chip-Exportgesetz wird ohne Trumps Unterschrift Gesetz",
+   "zusammenfassung": "US-Präsident Trump unterschreibt das Gesetz für strengere KI-Chip-Exportkontrollen nach China nicht, legt aber auch kein Veto ein, sodass es in Kraft tritt. Zuvor hatte er vor einem Konflikt mit China und einer Gefahr für Taiwan gewarnt.",
+   "warum_wichtig": "Die strengeren Regeln können auch die Chip-Versorgung in Europa betreffen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
+    },
+    {
+     "name": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/streit-um-strengere-us-chipregeln-trump-warnt-vor-konflikt-mit-china-und-gefahr-fuer-taiwan/"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Can a word-guessing game keep AI under control?",
-   "zusammenfassung": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Anthropic in der Kritik wegen verstecktem Prüfmodul in Claude Desktop",
+   "zusammenfassung": "Anthropic hat einen Test zur Geräteüberprüfung in Claude Desktop abgeschaltet, nachdem ein Nutzer das Modul beschrieben hatte, das unter anderem Systemabfragen ausführte. Das Unternehmen räumt ein, dass die Datei Informationen senden konnte, und spricht von einem Test.",
+   "warum_wichtig": "Auch Nutzer in Europa sollten wissen, welche Daten KI-Apps auf ihren Rechnern erfassen.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
+    },
+    {
+     "name": "Golem",
+     "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html"
     }
    ],
    "ausnahme": false
@@ -86,7 +118,7 @@
  ],
  "datum": "2026-12-29",
  "erstellt": "2026-12-29T06:42+01:00",
- "modus": "einfach",
+ "modus": "ki",
  "anzahl_meldungen": 88,
  "feeds": {
   "The Decoder": "8 Meldungen",
