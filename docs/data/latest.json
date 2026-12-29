@@ -1,28 +1,28 @@
 {
- "lage": "Guten Morgen! In Bayern scheitert ein großes KI-Rechenzentrum vorerst am Netzanschluss, und KI schickt immer mehr Menschen zum Giftnotruf. Mistral meldet einen Cyberangriff, und Trump will das Gesetz zu Chip-Exporten nun doch nicht unterzeichnen.",
+ "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
  "deutschland": [
   {
-   "titel": "Dorf in Bayern wehrt sich gegen KI-Rechenzentrum",
-   "zusammenfassung": "Das 300-Megawatt-Rechenzentrum in Wenzenbach scheitert vorerst am Netzanschluss. Auch andernorts in Deutschland wächst der Widerstand gegen solche Projekte.",
-   "warum_wichtig": "Stromnetze und Akzeptanz vor Ort entscheiden mit darüber, wie schnell Deutschland KI-Rechenzentren baut.",
-   "kategorie": "Wirtschaft & Startups",
+   "titel": "KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen - inFranken.de",
+   "zusammenfassung": "KI-Boom festigt US-Dominanz bei den wertvollsten Konzernen inFranken.de",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Golem",
-     "url": "https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUxSNS1lSmRTLTZISEpVaEp4S1psbXJwck5udmdJMGJpeXZEODZyVGZLaVVjT185Rm5fU1ZuTTVPNUxxOHdYNGk2Vi1KLW1fXzVEQnptdHZ4M0ZlYV9EeFNPM1IwcEE2bjJ1V1RDeGFTZjBWWUNNY2t3T2FKTmtYb2g5aEtKdGU5VXlheFZRbkFLR201WlVDZ0czY3ZlaUc2b0ZCeWxvNENTZUE?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "KI schickt immer mehr Menschen zum Giftnotruf",
-   "zusammenfassung": "Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf.",
-   "warum_wichtig": "Bei Vergiftungsverdacht bleibt der Giftnotruf die verlässliche Anlaufstelle, nicht der Chatbot.",
-   "kategorie": "Gesellschaft",
+   "titel": "Vertrauen in KI weltweit rückläufig - Hasepost",
+   "zusammenfassung": "Vertrauen in KI weltweit rückläufig Hasepost",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbDk2YWVKUGhELV8ySmVlRlBMUVZNb2N5YWhHTWIzSTRqelJENlA1YlNodnZOQXFPbkswcF9mQjhRWGVzSzFEdlg4TVVLS2pNOTdIcVdlTEZrdmJVWHZiRVpUOTV5R0N1MVlSejJ0M0U1SHM?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,14 +30,27 @@
  ],
  "eu": [
   {
-   "titel": "Mistral AI meldet Cyberangriff im November",
-   "zusammenfassung": "Das französische KI-Unternehmen Mistral AI hat mitgeteilt, dass es im November Ziel eines Cyberangriffs war.",
-   "warum_wichtig": "Auch europäische KI-Anbieter geraten ins Visier von Angreifern.",
-   "kategorie": "Sicherheit",
+   "titel": "Grok Bot: 27 Updates bringen proaktive Aufgaben und neue Slack-Funktionen - AD HOC NEWS",
+   "zusammenfassung": "Grok Bot: 27 Updates bringen proaktive Aufgaben und neue Slack-Funktionen AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MeE1VRTRRZzdPUzZycGNuZHlKM1ViRFVobE5uOXU4aDVORGsxU0Q3czhteVlnUzlGOTFnNzNacGZ5RU5UaHVqQmlnWTVuaHhH?oc=5"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONl8zb2ozVzRQeW0wQUh6UVpGX2xQbS01ZXdyMjdtV3RaNlJ2WlpfRWM2NG9yNU1pSnJ3UTdwQVZFWFB0OGlaWS03NllITTFrM0Q4OUxfOE5LUzlpWEJJalMteUJNRlZqd1Jhend5U0J2alhUazhXSkRPX19pVG43Y3FKMGZuZnI2NWhTcmN3QUpseVlRRWhoTTM4Y3JYdHNoXzljM1dFZnF5eS1aQzVGaVlNTVhlM2NvVFlEcXhR?oc=5"
+    }
+   ],
+   "ausnahme": false
+  },
+  {
+   "titel": "Zenni Agents: ASUS zeigt zur CES 2027 KI-Assistenten für mehrere Geräte - AD HOC NEWS",
+   "zusammenfassung": "Zenni Agents: ASUS zeigt zur CES 2027 KI-Assistenten für mehrere Geräte AD HOC NEWS",
+   "warum_wichtig": "",
+   "kategorie": "",
+   "quellen": [
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMzZsY0g5b1lISGlCMUU0cDVYYk1IdlF6RXRmc0t1UUhMSW9LdjVsSjBwWElVaWVWUXJYVW9OV2xfSmhCRExuUEROa1BabWk4SUdSTGUweWMxVnlPSW04WnZEVGVKTDcxRDhidHA0SjZMMTRYOF9rR3gxRTNBZmJTd3hYMVJERFpIU2l4Q2xVSktpNTREckNHNkhxMkx2MnJ0a2hjYkhhNlpPdEl1Nm55RUlXOEpMZlBrWWpObG9B?oc=5"
     }
    ],
    "ausnahme": false
@@ -45,63 +58,51 @@
  ],
  "welt": [
   {
-   "titel": "Trump will Chip-Exportgesetz nun doch nicht unterzeichnen",
-   "zusammenfassung": "US-Präsident Trump hat angekündigt, das vom Kongress beschlossene Gesetz zu strengeren KI-Chip-Exportkontrollen nicht zu unterzeichnen, stoppen will er es aber nicht. In einer Nachricht an Republikaner warnte er, die Kontrollen könnten einen Angriff auf Taiwan unausweichlich machen.",
-   "warum_wichtig": "Das Hin und Her in Washington sorgt auch in Europa für Unsicherheit über die Chip-Versorgung.",
-   "kategorie": "Politik & Regulierung",
+   "titel": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "zusammenfassung": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
-    },
-    {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdU40aG9NSXNwdktBbjZ0cXc2aEtHNTZmdXJ6emJ6ZTZwR1k0Mlhfa3A2NHZjV3lJYmIwN0NnRzFoalE5NWlwTFJKR1pkSjc5bDdfQW9vaXRzTWxjbTRmOThrbjlYeGgwQkFOSUZMbS1HcWx0TDZNMUZubGplbXhYVEszX0NicDFiWWpHTU9DdU0yeXhYS1UtUWh1WWliN3UzaTM2M1BLTGs4UQ?oc=5"
-    },
-    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Google sperrt Gemini für Angriffe auf Verschlüsselung",
-   "zusammenfassung": "Google Deepmind führt für seine neuesten Gemini-Modelle Carbon und Neon Sperren gegen Kryptoanalyse-Angriffe ein.",
-   "warum_wichtig": "Immer mehr KI-Anbieter schränken ihre Modelle ein, um die Internet-Verschlüsselung zu schützen.",
-   "kategorie": "Sicherheit",
+   "titel": "Can a word-guessing game keep AI under control?",
+   "zusammenfassung": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "warum_wichtig": "",
+   "kategorie": "",
    "quellen": [
     {
-     "name": "The Decoder",
-     "url": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/"
-    },
-    {
      "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
     }
    ],
    "ausnahme": false
   }
  ],
- "datum": "2026-12-28",
- "erstellt": "2026-12-28T06:42+01:00",
- "modus": "ki",
- "anzahl_meldungen": 76,
+ "datum": "2026-12-29",
+ "erstellt": "2026-12-29T06:42+01:00",
+ "modus": "einfach",
+ "anzahl_meldungen": 88,
  "feeds": {
-  "The Decoder": "7 Meldungen",
-  "heise online": "3 Meldungen",
-  "t3n": "7 Meldungen",
-  "Golem": "7 Meldungen",
+  "The Decoder": "8 Meldungen",
+  "heise online": "7 Meldungen",
+  "t3n": "10 Meldungen",
+  "Golem": "9 Meldungen",
   "netzpolitik.org": "0 Meldungen",
   "tagesschau": "2 Meldungen",
-  "Google News (KI Deutschland)": "21 Meldungen",
-  "Google News (EU KI-Politik)": "21 Meldungen",
-  "Google News (Europe AI)": "25 Meldungen",
+  "Google News (KI Deutschland)": "36 Meldungen",
+  "Google News (EU KI-Politik)": "27 Meldungen",
+  "Google News (Europe AI)": "31 Meldungen",
   "Euractiv Tech": "HTTPError: HTTP Error 403: Forbidden",
   "Sifted": "0 Meldungen",
   "TechCrunch AI": "5 Meldungen",
-  "The Verge AI": "0 Meldungen",
+  "The Verge AI": "2 Meldungen",
   "MIT Technology Review": "0 Meldungen",
-  "Ars Technica AI": "0 Meldungen"
+  "Ars Technica AI": "1 Meldungen"
  }
 }
