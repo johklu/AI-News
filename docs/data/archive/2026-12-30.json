@@ -1,24 +1,28 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen! Der KI-Boom festigt die Dominanz der US-Konzerne, nur noch drei deutsche Firmen schaffen es in die Top 100 der wertvollsten Unternehmen. Immer mehr europäische Firmen wenden sich von US-KI ab, und bei Google hat ein Angreifer Code von Gemini-Modellen erbeutet.",
  "deutschland": [
   {
-   "titel": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
-   "zusammenfassung": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KI-Boom: Deutschland fällt bei den wertvollsten Konzernen zurück",
+   "zusammenfassung": "Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA, getrieben vom KI-Boom. Europas Konzerne verlieren an Wert, und nur noch drei deutsche Firmen schaffen es in die Top 100.",
+   "warum_wichtig": "Der Vorsprung der US-Konzerne bei KI wirkt sich direkt auf Wohlstand und Börsenwerte in Deutschland aus.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "heise online",
-     "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+     "name": "tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
+    },
+    {
+     "name": "t3n",
+     "url": "https://t3n.de/news/nur-noch-3-deutsche-firmen-schaffen-es-in-die-top-100-der-wertvollsten-unternehmen-1780136"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Verfahrensflut bei Sozialgerichten - immer mehr KI-Anträge - Onetz",
-   "zusammenfassung": "Verfahrensflut bei Sozialgerichten - immer mehr KI-Anträge Onetz",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Immer mehr KI-Anträge bei Sozialgerichten",
+   "zusammenfassung": "Bei den Sozialgerichten gehen immer mehr mit KI erstellte Anträge ein, was zu einer Verfahrensflut führt.",
+   "warum_wichtig": "KI erleichtert Bürgerinnen und Bürgern den Weg zum Gericht, belastet aber die ohnehin überlastete Justiz.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
@@ -30,27 +34,35 @@
  ],
  "eu": [
   {
-   "titel": "Responsible AI at Work: MeetYu Explains the EU AI Act for Employers and Builds Human Approval Into Enterprise AI - EIN News",
-   "zusammenfassung": "Responsible AI at Work: MeetYu Explains the EU AI Act for Employers and Builds Human Approval Into Enterprise AI EIN News",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Europäische Firmen wenden sich von US-KI ab",
+   "zusammenfassung": "Immer mehr europäische Unternehmen kehren amerikanischen KI-Anbietern den Rücken. Als Grund nennen sie die Sorge, die Anbieter könnten ihnen „den Stecker ziehen“.",
+   "warum_wichtig": "Die Abkehr eröffnet europäischen KI-Anbietern neue Chancen.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUGVQR3A5ZmoteFFtQzVWd3dWOFcxbTMtZzBnWVc5NTFFTG94UGtZcTlveC1NVnZ1WkZvSDJOUzdWRjNaX3dFellVY0ExaUJnVmprMUh1dmh0RFBJNVlrVnlEcExYenJxNVRqYmQ4RDR5OU42eUhFcTV2dGhpdEF1a3FqcGUyYjQ4V3MteUdZQU0zZTV3QWQ5aTlNVHRScmxYeFd4ZUF5MDk1VHphZEgxa0U1QVpvaV9PancxdG03TVkzd0ZxMHhzOU5sN2ZJNlYzQ0toUi00X3Jna1VkZTVWOVJBSGtnS2dW?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGoySWRMLTdTN0NyUnIyMzQ4cktIY2w3cEotWTRKQzhZSmVaZTc0Yjdub0w0RHVZOEloSGpVNnhEUnFVR1VSMlJ3c0daUTlQM0MtOENDQmd5SmEyUGpnTGJRZXEyYTlLT0lyVjlESE5ZNlFYQm91TXh6Yk9QUTI1Zi1GekFXTzFtNWhrbXp3NA?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYV9lUThxM0thSV82VDdKOEVzSlN6cWF3cldKZ3FhTEpGWnVrenZkS2U0R04xdGo1cmZlVlVNbnM0aUp1a3ZqMkNpcG9WTmJmc3RPU3F0cjdabC1oVkJLVEtaazJUdWZzbzZwZ2lHUEQ5VXhpUmJOSWZmU2FBNlR1V2dfVUcybm96NjZuSkN4Y19CS2NreUJVM0hPM1hsRDg1RF9Qa0JjN0xwd3F2RElaakdUSlhjakpGRGVVLUVlNWgxN1ZTWllzQXdSVQ?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "GPT-Ada in GitHub Copilot: Private Vorschau nur für ausgewählte Firmen - AD HOC NEWS",
-   "zusammenfassung": "GPT-Ada in GitHub Copilot: Private Vorschau nur für ausgewählte Firmen AD HOC NEWS",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Italien zieht Bewerbung um EU-KI-Gigafabrik zurück, Spanien legt nach",
+   "zusammenfassung": "Laut Bloomberg zieht Italien seine Bewerbung um ein EU-KI-Rechenzentrum aus Sorge vor mangelnder Nachfrage zurück. Spanien beeilt sich dagegen, seine Bewerbung um eine europäische KI-Gigafabrik einzureichen.",
+   "warum_wichtig": "Wo die EU-Gigafabriken entstehen, bestimmt mit, wie viel Rechenleistung Europa selbst kontrolliert.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdE1MeVhzVlFqNU1fSFpPUVZtNHM3VGNsVjNlSUhrOEJVa2IyQ2tnUVVjbEhlbFVaZHRnZHE1VGRrZkowY2xTa1k1eXk5OTM1R2FKYld5aFFCR0JWT21MTnpocUQ0dGs2UWp0cy1nMHo3UzhPQnRUM2REendDTERmZG5QOW54TnVJTDR6dy1jNDRUdVJ1X19WdXdBUk1IbU55SzdmMnhBU1VxTXotdjZud21OZkdSOGNadHJFaQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMjRpcUxuZTVBWkFZd25DSlRnbUNnMWl3WUFoOVpGNUZ1Q3M0Z0dVWGFubk1Md0IwZnJuQzZlaUdzVElwOVU0X3N5QUg4RU5MbnBoYWRMb0VvWEVsRS00eDc4LXZkLXo3Z2RvVDB5ckwyUXBpVU9oQjk5Vjl0cmd3TF85TmhxeEM2OXlKZHd0bGZvQU1QR1AwMG5KZU9qWWZBdFpUbzhLUEVfNHl0Mjh6bnlxNUJBVlA2T1BETHRFY0Rkc1dEdFI2Y2N2ZWc4TmpaVzFEVWdTNVhXRlUwNVBPbQ?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxYzJpTWRtVm1HMnZGdlBabmRXczVsYkhjYnlhMlpzRlJ6WGVGYVhTMkN3WE85eHBjMU5sN0JRbXpDcS1nNlFaTkZmcGFWcGVVTzJzN19YeVRFeGpQX3ZZU0d3?oc=5"
     }
    ],
    "ausnahme": false
@@ -58,35 +70,47 @@
  ],
  "welt": [
   {
-   "titel": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "zusammenfassung": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Angreifer stiehlt Code von Gemini-Modellen bei Google",
+   "zusammenfassung": "Ein Angreifer hat Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Google-Testumgebung erbeutet. Laut Google nutzte der Täter am 24. und 25. Dezember eine Schwachstelle bei Mitarbeiter-Zugangsdaten.",
+   "warum_wichtig": "Der Vorfall zeigt, dass selbst die größten KI-Labore ihre Modelle nicht sicher schützen können.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObjRfRVgxR0VPUEZzamxvX194OWFtZi0xYUxsSnFmeW5TeThWZWJjclh6VFE0em9udE5zR01LcUJ1bm45OGlRZVgyUGZFZ0FCM3BKOUpJSU1sRkMydEhpaGxmSmJ4THh2YWR1RDBKcGdEbDlhTE53bWNpb3QyWDRlbFRSdUwyaC1Ua29vMEsxTzEzbkltSUVpVnJIYXI5SG9UT2stMHlybWtZNXNDQXpJdXc0eDJLdE1XOXV6YXFxbzJXcS1yUWdj?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUU1TSGd1cXlBMWpBM0o1NV9jbW91Y2dJZkk3M2hfZnpkRlFtZ2NsU3V3emRxbVVyTmNsT1NjVHY0THkyeGdsUmc1RVo5UXBKNzl5TFl6dVpkU0ZFYmxBMGtfMzdfR1FieGVSTThYNGtNbDRieEhkellSM21jTEVvZEJWR3F6UTRaVG5qZ0RTVkdUNXNrbU1POTJTTmVLMHZWcGdlOFZnbWlYZ1E?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "zusammenfassung": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "China legt Entwurf für erstes KI-Gesetz vor",
+   "zusammenfassung": "China hat den Entwurf seines ersten Gesetzes über künstliche Intelligenz vorgestellt.",
+   "warum_wichtig": "Nach dem AI Act der EU regelt nun auch China KI per Gesetz, was die globalen Spielregeln prägt.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORlVhMkN3RTJXbGJRYTh0VFUwVERieU85NngxQ29LUW1KeHZGeDE1STA4T1YxQjhnSC04RmppbDN0THpMN3hrd0Nma2sxVFp6YS14RW1jdnZ1WEE5S2tCaThPMm1HeUowUnFKS0FoMjlZeHc1OGp3QXQzdjZaSllVVVFQREpyQjZUaXhTb1ktVWpTWGtjakZVem9QenNIQVh4d1FxZDJ4UQ?oc=5"
+    },
+    {
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXRTVUVDVDVrUk40QXJ5dkluMmtqSzI4RnJuQk0zUXZ3ZjZuWjA2UkpxdUItampJYjFlVWlZNGluVkY3d05tU0tBSXVYMVJtWkxOWkxfcGtpdnpUaTIzU2tKUnZ1Y0I4azc4dWFpNUxleW83eVdybmY0dXJJNHJJd21VaDRlS2V6VnI5R2RmZWRDQ1lmbDZoOE4tZ2tMd28yZXo5R2dfYUg?oc=5"
     }
    ],
    "ausnahme": false
   }
  ],
  "datum": "2026-12-30",
- "erstellt": "2026-12-30T06:42+01:00",
- "modus": "einfach",
+ "erstellt": "2026-12-30T06:43+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 97,
  "feeds": {
   "The Decoder": "8 Meldungen",
