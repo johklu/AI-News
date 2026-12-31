@@ -1,0 +1,34 @@
+{
+  "stand": "2026-12-31T05:42:10+00:00",
+  "lage": "Guten Morgen und einen guten Rutsch ins neue Jahr! Die Hackerbehörde Zitis zieht ins neue deutsche KI-Sicherheitsinstitut ein, und der Bitkom erwartet 40 Milliarden Euro KI-Investitionen. Frankreich erlebt eine Welle von Cyberangriffen, und Metas KI-Chef sorgt mit abfälligen Aussagen über Menschen für Aufsehen.",
+  "deutschland": [
+    {"titel": "Hackerbehörde Zitis dockt beim deutschen KI-Sicherheitsinstitut an",
+     "zusammenfassung": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts AISI Deutschland ein. Das weckt Zweifel an der Unabhängigkeit und Glaubwürdigkeit des Instituts.",
+     "warum_wichtig": "Wie unabhängig Deutschlands KI-Sicherheitsinstitut arbeitet, entscheidet über das Vertrauen in seine Prüfungen.",
+     "kategorie": "Sicherheit", "quellen": [30]},
+    {"titel": "Bitkom erwartet 40 Milliarden Euro KI-Investitionen",
+     "zusammenfassung": "Bitkom-Chef Wintergerst sagt KI-Investitionen von 40 Milliarden Euro voraus.",
+     "warum_wichtig": "Der Branchenverband sieht deutliche Investitionen in KI, die der deutschen Wirtschaft Schub geben könnten.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [47]}
+  ],
+  "eu": [
+    {"titel": "Frankreich erlebt Welle von Cyberangriffen",
+     "zusammenfassung": "Frankreich ist laut Premierminister Lecornu einer Welle von Cyberangriffen in nie dagewesener Intensität ausgesetzt.",
+     "warum_wichtig": "Die Angriffswelle in einem großen EU-Land zeigt, wie verwundbar auch Deutschlands Nachbarn sind.",
+     "kategorie": "Sicherheit", "quellen": [32, 23]},
+    {"titel": "Spanien, Portugal und Italien ringen um EU-KI-Gigafabriken",
+     "zusammenfassung": "Spanien hat offiziell seine Bewerbung um eine europäische KI-Gigafabrik eingereicht, Katalonien wählte Móra la Nova als Standort. Portugal bewirbt sich allein, in Italien führt Domyn die Bewerbung an.",
+     "warum_wichtig": "Die Standortwahl entscheidet, wo in Europa große KI-Rechenleistung entsteht.",
+     "kategorie": "Politik & Regulierung", "quellen": [75, 13, 12, 7]}
+  ],
+  "welt": [
+    {"titel": "Metas KI-Chef nennt Menschen „dumm“ und sagt Jobverlust voraus",
+     "zusammenfassung": "Metas KI-Chef Alexandr Wang erklärte laut New York Times bei einem privaten Treffen, KI werde Arbeitskräfte und Unternehmer ersetzen, Menschen seien im Vergleich dumm. Das widerspricht Zuckerbergs öffentlichem Optimismus, Wang hat sich entschuldigt.",
+     "warum_wichtig": "Die Aussagen nähren das Misstrauen gegenüber großen KI-Konzernen, auch in Europa.",
+     "kategorie": "Gesellschaft", "quellen": [63, 84, 22]},
+    {"titel": "SpaceX trainierte Grok heimlich mit Claude-Antworten",
+     "zusammenfassung": "Laut New York Times hat SpaceX über ein Jahr lang heimlich Anthropic-Modelle genutzt, um seinen Chatbot Grok zu trainieren. Nach Sperren wichen Ingenieure auf Privatkonten und Drittanbieter aus.",
+     "warum_wichtig": "Der Fall zeigt, wie hart der Wettbewerb unter den KI-Laboren geworden ist.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [18]}
+  ]
+}
