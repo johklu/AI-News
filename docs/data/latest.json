@@ -1,28 +1,28 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und einen guten Rutsch ins neue Jahr! Die Hackerbehörde Zitis zieht ins neue deutsche KI-Sicherheitsinstitut ein, und der Bitkom erwartet 40 Milliarden Euro KI-Investitionen. Frankreich erlebt eine Welle von Cyberangriffen, und Metas KI-Chef sorgt mit abfälligen Aussagen über Menschen für Aufsehen.",
  "deutschland": [
   {
-   "titel": "Fast jeder zweite Gründende nutzt KI: Was sich beim Start in die Selbstständigkeit verändert - Deutsche Wirtschaftsnachrichten",
-   "zusammenfassung": "Fast jeder zweite Gründende nutzt KI: Was sich beim Start in die Selbstständigkeit verändert Deutsche Wirtschaftsnachrichten",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Hackerbehörde Zitis dockt beim deutschen KI-Sicherheitsinstitut an",
+   "zusammenfassung": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts AISI Deutschland ein. Das weckt Zweifel an der Unabhängigkeit und Glaubwürdigkeit des Instituts.",
+   "warum_wichtig": "Wie unabhängig Deutschlands KI-Sicherheitsinstitut arbeitet, entscheidet über das Vertrauen in seine Prüfungen.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdUxKV281d3Fpd05DVmRpRENvbFF5S01ESkcyQ3l0cmhnUEt4RmlOYTdISFh1dDNtVEl0TV9BU3FpcXR0VzZSRDJpemVxdUlYOGhZLThHTDg3M0thMzBoa1U2UHNmNU1sQmNWZ0wta2lZUGFWN3NtUGliLXM0SUZqdWdRSVhaMENkcmt4cEt4Y2NjanFSVkJtRnEtZkY1VzNjUEI2WURsbWtyMTdqTWNQSm5lSnN3S29DSVVxTDFQTnVKc0owVHZYVmJpenFJc194M1ROektObzNJUHlZLVE?oc=5"
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Industrielle KI – Deutschlands große Hoffnung? Mit Larissa Kögl - politico.eu",
-   "zusammenfassung": "Industrielle KI – Deutschlands große Hoffnung? Mit Larissa Kögl politico.eu",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Bitkom erwartet 40 Milliarden Euro KI-Investitionen",
+   "zusammenfassung": "Bitkom-Chef Wintergerst sagt KI-Investitionen von 40 Milliarden Euro voraus.",
+   "warum_wichtig": "Der Branchenverband sieht deutliche Investitionen in KI, die der deutschen Wirtschaft Schub geben könnten.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekhaS1ZNbFNFengxaWU3TEl5M21qVGlINnZlYzcwVmZkNklpcFd2NUl5RjBFdVlqNGRnbzNMVWRaLTN2OTdGWTI5ZlVWQWh3bTZIQ29RUS1EYzhDV2RWeWFzQ1VmUEFrMU5NbjhzcjZlSW1ha0oyTGUzVTNNdGVWTzBtMWd1Rm1oczBiS1UzWnh2VWl4Nm1vVXJWR3Nuakw4LWZFTVhLRy1mOEYzR0gzd1pqOFFIajdv?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTmtGNUJJbUdGNlphbFZ1QkZ3Sm1ja3F0cVJycW1sU1AyTXQ3Y2Y5NkpKUDZDMURTYmIxWmFnNHhvYUNiakxPZ0h4MHBVN3h2ZDF1bkhMWEczY2x2d2FNU3h0SzZQZnZGbFp3OThpaVgtbk1GY0RXaEFHWllJa0Iwa0tzamhoTGpnbk5VeGtZX05XMDItbGx6dlpKYjlqZHlselNYVW5UWXprVjB6VGtSTkRtS0hmWlc5SExEM2tnQzlUN0F2UnpobW9jNS1EMDFhQzEtTkRQTHU1Zw?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,27 +30,43 @@
  ],
  "eu": [
   {
-   "titel": "Wie Sie Ihr Legal & Regulatory Monitoring in ein proaktives Frühwarnsystem verwandeln - LTO.de",
-   "zusammenfassung": "Wie Sie Ihr Legal & Regulatory Monitoring in ein proaktives Frühwarnsystem verwandeln LTO.de",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Frankreich erlebt Welle von Cyberangriffen",
+   "zusammenfassung": "Frankreich ist laut Premierminister Lecornu einer Welle von Cyberangriffen in nie dagewesener Intensität ausgesetzt.",
+   "warum_wichtig": "Die Angriffswelle in einem großen EU-Land zeigt, wie verwundbar auch Deutschlands Nachbarn sind.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX2dLcHJOS1J1bEFLbnVlUXdtTGVIOWl4T3NlbkFfOEkyM3loeFpKTTFrREFDTU1ScG85ckJkVW9uaGYtWkJWYTJxWkxtNTVyRVl0QVZHQklNUWxMOVN2OVVOVlR1dVNpNVdrbnp2ODA3X1RQZlRhSE9sNG9UdjJka3V5eWJkZmdVTkJnaTZRYlZTck96dEZVYnlDZVdzeFlMRkY0bUtMZTFqeEZDN3hzR3g5RVBtM1R0TmFKazI4Rk9KZUZlUUdZLUhGdmdLaVlSTUpfag?oc=5"
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRVpLaFlhOERYU1AtMmhLZXpfYWE1aExPWHdxdWMzTVIzdnM0ZGREU1g0cHJRYW1pazBQQ1V4SEpUbjBFNy0xeVBiQXlUcEdHNWZFNGwtcVlESU9nS2xJOV9wQUQzS0I5cV9pTmZodER6YmpiTE96Mi1wX0VUcU81UzE4WTVTdk03enRsMmE3Nk9ZTTBFWllnT3dReXltZldRbHZSWG9KanhRdw?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01ZlRqRjg5MDEwSjl4bEthRjZqRVY4RkxNZVNSdzhYM1pseGJyRHdlSnY3d1M0NFViUU9wbDIxX05aQ3ZKTWk0dER1SEZGbnI2LXNHOTFYaHRURGh0Z0MxSFlOdk44a0FMbnBOeUQxZkZEaDFfc0E?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "OpenAI Academy: Ab 80 Prozent gibt es das digitale Abzeichen zum Agenten-Kurs - AD HOC NEWS",
-   "zusammenfassung": "OpenAI Academy: Ab 80 Prozent gibt es das digitale Abzeichen zum Agenten-Kurs AD HOC NEWS",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Spanien, Portugal und Italien ringen um EU-KI-Gigafabriken",
+   "zusammenfassung": "Spanien hat offiziell seine Bewerbung um eine europäische KI-Gigafabrik eingereicht, Katalonien wählte Móra la Nova als Standort. Portugal bewirbt sich allein, in Italien führt Domyn die Bewerbung an.",
+   "warum_wichtig": "Die Standortwahl entscheidet, wo in Europa große KI-Rechenleistung entsteht.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUdRek1vUGdnQ0k0bzJvVXM1d2o1dXV4Mi0teV9pZTdvUjMxczVKYmN4ZUtYR1dlaTUyc3oxNkRSYUdvaWMxZGwwTzJ6Z0tjR3l3YmFsa0FUTlBXWjlJbmV4UUdqRGdzRmFESFp3aWZ5QnBpVjU0TEpLVTdIc0x6UU1HdHVmSVVwbFBXR040cG5ZTkR1aUQyWHNSbDE4UQ?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LN19YbUdjUl9ZZGdDczg1clZITzVqTjA2eW8xWlhaWGxLZlZ0a1FJYUgyMHNVSHV4cUc0SHNqd2ZuWkJYeXhlRUcwRlNsWURnT19Uc0JjVWFfTGNDUzFpYnBjZ1JrNjFBT3dMX1kxMzZNR0J6cXc?oc=5"
+    },
+    {
+     "name": "Google News (Europe AI)",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU19DMFEwUHNOS0Rxc1YxZkEydGxXRFZ3WGVnRTFFMkpMemhCRlZ5RHA2dFoxLXlYSV9JMXkxcGpUeEY4RTZZbkhwVUtzSXFONzFzaUxfbFVYSHVweE01X2hQd2hXZGUxUGxLQmZsenpLbk1OSUpsVlhoS1NGbEwwN0pkUjc4amFZc2YweFVidDJHRzI2T01WM3BR?oc=5"
+    },
+    {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb2puRGc2bkFjeWNwZ3JYME56N3NNQVh6ZFdHMXEzc3hrN05PQ2lUVmtrWThPRDZ0QXZGWXJ3bGFra2tnelJjZDFnTnJEYWVVRm8yVVFFcWdDa0xjUUVBYjkyWkZTUjBHcjVaLXAyUUlTVGVDZU5EX1FRV3NDMzZxdF81UkQ2QVBrN0MtVTRvY3RaSl9BYVNmT2xldVFuMHlkUkNXOUtkSHlPRTZwTzVDLVB1ZW9tZ1V1eTdZTTFDUnZfdms?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbW5QZk5YQm9Oa3ZHaXhHZzZWTGRYRW5BbFdESmFveTVIU1RFSEtIS0tScy15RXhWbllJaXRoZTJhQVNVeG9Nc2owM2JTN2VBSzAwV1ppX2drV2FYSUVLanF3T2c2VFRZRUx6M0k4LXM4Y1o0MU1EbkFUZU1KM0duOVF1MFJ6c09fbGk4WlNzRDc5RWF2VS1nTHpuYnNraENMYkdXQUNfa1hTdjVFYjlScW5yR0xvdmpjUmEwYQ?oc=5"
     }
    ],
    "ausnahme": false
@@ -58,27 +74,35 @@
  ],
  "welt": [
   {
-   "titel": "Claude’s office suite is a logical step toward workplace slopification",
-   "zusammenfassung": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Metas KI-Chef nennt Menschen „dumm“ und sagt Jobverlust voraus",
+   "zusammenfassung": "Metas KI-Chef Alexandr Wang erklärte laut New York Times bei einem privaten Treffen, KI werde Arbeitskräfte und Unternehmer ersetzen, Menschen seien im Vergleich dumm. Das widerspricht Zuckerbergs öffentlichem Optimismus, Wang hat sich entschuldigt.",
+   "warum_wichtig": "Die Aussagen nähren das Misstrauen gegenüber großen KI-Konzernen, auch in Europa.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/angebliches-gedankenspiel-metas-ki-chef-nennt-menschen-zurueckgebliebene-die-von-ki-ersetzt-werden/"
+    },
+    {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "How to get the AI pop-ups in your Google Docs to go away",
-   "zusammenfassung": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "SpaceX trainierte Grok heimlich mit Claude-Antworten",
+   "zusammenfassung": "Laut New York Times hat SpaceX über ein Jahr lang heimlich Anthropic-Modelle genutzt, um seinen Chatbot Grok zu trainieren. Nach Sperren wichen Ingenieure auf Privatkonten und Drittanbieter aus.",
+   "warum_wichtig": "Der Fall zeigt, wie hart der Wettbewerb unter den KI-Laboren geworden ist.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/"
     }
    ],
    "ausnahme": false
@@ -86,7 +110,7 @@
  ],
  "datum": "2026-12-31",
  "erstellt": "2026-12-31T06:42+01:00",
- "modus": "einfach",
+ "modus": "ki",
  "anzahl_meldungen": 89,
  "feeds": {
   "The Decoder": "9 Meldungen",
