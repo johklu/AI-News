@@ -1,0 +1,34 @@
+{
+  "stand": "2027-01-01T05:41:50+00:00",
+  "lage": "Frohes neues Jahr! Die Deutsche Bahn will das Durchsage-Chaos bei Störungen mit KI eindämmen, und Bayern unterschreibt für die KI-Gigafabrik der Telekom. Mistral verlangt von großen Firmen künftig einen Vertrag fürs Selbst-Hosten, und fünf US-Behörden drängen auf den schnellen Wechsel zu quantensicherer Verschlüsselung.",
+  "deutschland": [
+    {"titel": "Bahn will Durchsage-Chaos mit KI eindämmen",
+     "zusammenfassung": "Bei Gleiswechseln und Störungen prasseln auf Bahnreisende oft zahlreiche Ansagen ein. Bahn-Chefin Evelyn Palla will das mit Hilfe von KI ändern, KI-Mitteilungen sollen Durchsagen teils ersetzen.",
+     "warum_wichtig": "Millionen Pendler in Deutschland könnten bei Störungen klarere Informationen bekommen.",
+     "kategorie": "Gesellschaft", "quellen": [42, 44, 35, 48]},
+    {"titel": "Bayern unterschreibt für KI-Gigafabrik der Telekom",
+     "zusammenfassung": "Bayern hat für die geplante KI-Gigafabrik der Deutschen Telekom unterschrieben. Auch Ionos baut seine KI-Rechenkapazitäten in Deutschland und Europa aus.",
+     "warum_wichtig": "Der Ausbau eigener Rechenzentren macht deutsche Firmen unabhängiger von ausländischen Anbietern.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [27, 28]}
+  ],
+  "eu": [
+    {"titel": "Mistral 5: Große Firmen brauchen Vertrag fürs Selbst-Hosten",
+     "zusammenfassung": "Für die Modelle Mistral 5 brauchen Unternehmen ab einer Milliarde US-Dollar Umsatz einen Vertrag, wenn sie die Modelle selbst betreiben wollen.",
+     "warum_wichtig": "Auch offene europäische Modelle sind für Großkonzerne nicht mehr ohne Weiteres frei nutzbar.",
+     "kategorie": "Produkte & Modelle", "quellen": [17]},
+    {"titel": "EU-Verbot von Nacktbild-Apps: Strafen bis sieben Prozent des Umsatzes",
+     "zusammenfassung": "Die EU verbietet KI-Apps, die Nacktbilder erzeugen. Bei Verstößen drohen Strafen von bis zu sieben Prozent des Umsatzes.",
+     "warum_wichtig": "Die hohen Strafen sollen Menschen in Europa wirksam vor KI-generierten Nacktbildern schützen.",
+     "kategorie": "Politik & Regulierung", "quellen": [62]}
+  ],
+  "welt": [
+    {"titel": "US-Behörden drängen auf schnellen Wechsel zu quantensicherer Verschlüsselung",
+     "zusammenfassung": "Fünf US-Behörden, darunter NSA, CISA und NIST, benennen konkrete Verschlüsselungsverfahren, die schnell durch Post-Quanten-Kryptografie ersetzt werden sollen, etwa DSA und P-256.",
+     "warum_wichtig": "Die Empfehlungen betreffen Verschlüsselung, die auch in Europa weit verbreitet ist.",
+     "kategorie": "Sicherheit", "quellen": [52]},
+    {"titel": "Anthropic wehrt KI-Hackerangriff ab und will Sicherheit zur Priorität machen",
+     "zusammenfassung": "Anders als Google hat Anthropic einen KI-Hackerangriff abgewehrt, CEO Dario Amodei verweist dabei aber auf viel Glück. Das Unternehmen hat einige seiner besten Entwickler in den Sicherheitsbereich versetzt.",
+     "warum_wichtig": "Der Schutz der KI-Labore vor Angriffen wird zu einer zentralen Sicherheitsfrage.",
+     "kategorie": "Sicherheit", "quellen": [47, 19]}
+  ]
+}
