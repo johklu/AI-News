@@ -1,28 +1,44 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Frohes neues Jahr! Die Deutsche Bahn will das Durchsage-Chaos bei Störungen mit KI eindämmen, und Bayern unterschreibt für die KI-Gigafabrik der Telekom. Mistral verlangt von großen Firmen künftig einen Vertrag fürs Selbst-Hosten, und fünf US-Behörden drängen auf den schnellen Wechsel zu quantensicherer Verschlüsselung.",
  "deutschland": [
   {
-   "titel": "logo! extra - tele.at",
-   "zusammenfassung": "logo! extra tele.at",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Bahn will Durchsage-Chaos mit KI eindämmen",
+   "zusammenfassung": "Bei Gleiswechseln und Störungen prasseln auf Bahnreisende oft zahlreiche Ansagen ein. Bahn-Chefin Evelyn Palla will das mit Hilfe von KI ändern, KI-Mitteilungen sollen Durchsagen teils ersetzen.",
+   "warum_wichtig": "Millionen Pendler in Deutschland könnten bei Störungen klarere Informationen bekommen.",
+   "kategorie": "Gesellschaft",
    "quellen": [
     {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUDlVNS1USEtKRkRiMjE1Y1lJYmVveWV4MmlHYXVhLTcxaTV4bkpsU1B6QXZ6aTItQWVDdG5ZRnRHQlFBcDZScDU0ZERYTGJnZkp1cFBJWjFmVGlILUdZTXVHNEpicFE0aGZPaDQ3YWN1eUY4dVlyVENzNks4RndzLVU4OWNBUnZKeXc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ2pmUVU5REFTZ3NNVU5kb3ZfX2VhTDd3RTlFYmJ6S2wySEJvdGp1cE1WOE9TTXJyRVMyTE5GcFhmbVlmWER3OXN6Vl8yTHBJbHhMRFYxRU5rTl9nYmEyUFpiS1dYcHAybEY0T0pxM3FaZG9aVGZxdGtNOU9CUWV5ZlM1VXRJRXVGRlVudHMyaHdnRGc2blhtQ045ZVg0bmZQc3B1d05Hc0dScWMxdFBnalRzUWZRUQ?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTHJHZGVhZDY3UHBKUXdZSEkyeFJoalhGU2wxUE85VmEwUXR5cWdxZnBlN3h1ZzRxM3RMTVpvcnpPMGFRVlN6XzFxb3pRLWd3UUdGQUxBaWdCNFlZU3U4dWdLUHBsRjdEaWlfOVlKQXl6MnRMYVR1S3p0d2VrT2NGeFV1UVpFeWpI0gGOAUFVX3lxTFBBSjNtTTV6Wlc0bUIxaWFYU0JpTENxQlVkT2t2VTNscWV6akdEMkh6QUxybVc4WFQxWHVOV3J1WGJjUXY3VHZ2RTBicmhXV0t4Y0VDXzdqZjZySXhWaXpLdEFadXdwMjlZV0tvUEJiMmlaT0VQc0ZDMGdlSTI2YmZ6UU1yR2c3UC1OTlE3dWc?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaHJBcWI3MHpKVkFHbVlqWFFMODN5YnEwanJockVqeUhuOTRYcm9xVzllMWdSUTBYek40RG9qTHQ1Sk1qZXUtSDNMai04REpaZG5tTkV0ay1VVWw3SW1CVWU0Z2tHOTAyVVlmUEhlWGtoSk8yemNkazNNWU9ja01zYVpJeUtQcXBDNEVSaW54NGROQ0xQeVFVMzh5RnNteE92aXJGZTJldlhxSmpNTENvcDlMTzlaOVp1Tm02cjREWlVBTHNDRVoxMTFmX25lSUdoYXhjV0tFMFJCaFVDZnItaGkwMmJZNkhwNkQ1S1pJRQ?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Bosch Tech Compass 2026: Nur 41 Prozent der Deutschen fühlen sich bereit für das KI-Zeitalter - Vertrauen sinkt weltweit - Mittelstand Nachrichten",
-   "zusammenfassung": "Bosch Tech Compass 2026: Nur 41 Prozent der Deutschen fühlen sich bereit für das KI-Zeitalter - Vertrauen sinkt weltweit Mittelstand Nachrichten",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Bayern unterschreibt für KI-Gigafabrik der Telekom",
+   "zusammenfassung": "Bayern hat für die geplante KI-Gigafabrik der Deutschen Telekom unterschrieben. Auch Ionos baut seine KI-Rechenkapazitäten in Deutschland und Europa aus.",
+   "warum_wichtig": "Der Ausbau eigener Rechenzentren macht deutsche Firmen unabhängiger von ausländischen Anbietern.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQR0dKeWMwajBtWlpLT1U2dnVNY1Z6enNfSjJKU0ZnVW1rRGlzVDY5eEZhM05GQ3UtOE9FQ2s3c29iRkxhYUl1d01DNEt0MDlqVFFuZGZEaWgwbkNxSlVRZ3kwTmxyYVVlUHdlVndNTDZVX2oyOGJhdlFmb3BabnNXRUhTU3JTbi1FU3p3UzB6ZEtEN18zZWlpYUpmM20wcGN6dTJlSy1JeThVRkc2NnRDdDkxYmE5SVFhQnp1LVRfTmVvNkRZSnNCcjRhdWE3V3NBdUhOVFFTd1RaSmlQdXdYeTFBU29NV2hIMHotbDl6NUdUa2pORTlVUjdxYUh3NW5yNVFVMU0xRWJaMUlLZmw0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcEhNN3RuVDZFQW9QeVFSN3g1LTdMNW9jU0NCOVNmaV9DSXR4XzM2Y090bi1hMGQwLU9xY01sX0s0SkZ4X2dqQkFvSGxBNUx5RExJSktuTGh6dmc0VGp2VlNnaDhzNzk1d3BNcmU4UTFjd0N6NmRWQkFEdk1ad3JPdUJvR3RUWmFBa3hla1RmRHBGbTZ5bjNvaWVCYy0?oc=5"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMjRqV0xWNUYxOUNsT2RKV2RjZ0toSTRpeDl6WFRGci0tbDBHU0Q4TUItTFBuaVZrbnhzNVR5UlBYRnc0Z2J6Q3hPdllxc0pxUUxCS3dudG5rMHNSY2ZlWkZGVmJEVHlZc0FScmE5d2U0N2c2T1VEcC1oNnRXX2JYRV8xS3dDUGFDa3pQYkl5Rmc5c3BNenAzUWtIaUhEczJHeFZpQ2liOHR5YmJiWDZjUE1SSzQ1bnNza292ZENXYlY3akg0ZGUtQmVWS01lank0bExr?oc=5"
     }
    ],
    "ausnahme": false
@@ -30,27 +46,27 @@
  ],
  "eu": [
   {
-   "titel": "Nvidia in 2027 Won't Just Sell Chips: Open-Weight Model Nemotron Seen as Direct Challenger to OpenAI, Anthropic - BigGo Finance",
-   "zusammenfassung": "Nvidia in 2027 Won't Just Sell Chips: Open-Weight Model Nemotron Seen as Direct Challenger to OpenAI, Anthropic BigGo Finance",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Mistral 5: Große Firmen brauchen Vertrag fürs Selbst-Hosten",
+   "zusammenfassung": "Für die Modelle Mistral 5 brauchen Unternehmen ab einer Milliarde US-Dollar Umsatz einen Vertrag, wenn sie die Modelle selbst betreiben wollen.",
+   "warum_wichtig": "Auch offene europäische Modelle sind für Großkonzerne nicht mehr ohne Weiteres frei nutzbar.",
+   "kategorie": "Produkte & Modelle",
    "quellen": [
     {
-     "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BY3VOVXZIRVFlSGxQNlc5LXFvdm1DbUdlUWpVMVhhRHBoSWRIYlVDZVpFMVBzVVRVbDdIclE4eHo2WWdvRXRtZkU3dDd4enFCYWdoY01PeG95UTl1b0ZFRFNObk1VS2IzME5DYlJpem5UUUNONnc?oc=5"
+     "name": "Google News (EU KI-Politik)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbk90a1g3aW9sSnAyampOSW1JWE1vQnVoNmMtV295Wno2U1AxRndUYnZ5Q2tQTTVfUmhZUW5VODBGaVVUUjhUSW5mNVFNem90cGlBeG9tZkNlS3V6TVExcHZOT3NFZDFhcVQ4VzlLOVFycTFCd1BleC1FNFZOeDFJV3V4TjNnNFMyR3UzYVpsaHdGVmFYMVc3bXo4S0pWYTk0LWp4eW1faVVjTm5SYWhhdzlDOXB4dndQRzFIU0xR?oc=5"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "Is Bitcoin Too Cheap to Ignore at $49,300? - The Globe and Mail",
-   "zusammenfassung": "Is Bitcoin Too Cheap to Ignore at $49,300? The Globe and Mail",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "EU-Verbot von Nacktbild-Apps: Strafen bis sieben Prozent des Umsatzes",
+   "zusammenfassung": "Die EU verbietet KI-Apps, die Nacktbilder erzeugen. Bei Verstößen drohen Strafen von bis zu sieben Prozent des Umsatzes.",
+   "warum_wichtig": "Die hohen Strafen sollen Menschen in Europa wirksam vor KI-generierten Nacktbildern schützen.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZUlhR1RZa1BBTktUcFVIRGxNNXZrQ19EVnkzX3RsRkg3aDBXNkpSOUdNOGJEYS1YbWFfT01wbF9pdmhqX0p2WHF5aHJvWGhHRWRVbFlyLVhVaWotNU40a3Q0NHlZNzUyTHF5U09seTQwTDl3SVRjRm8yRmM0TjgzWG9CQ2FHaXM3LXJZRFZiRktZeXAtc28tYjlvTWg0U1BQYkg3Nk9CLTBuS2s2VEJhU1RTTDh4UVdwR1d3?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXFoN0xqUW8xa25EemlzUHgwZU9TbXZQM1dNRFVmM0h5ano1VTFWUUJkelppMEpoWmlpajJHSFZrNG11VkszRndtbDRmN3Fkdjk0ZTJraXZqUGN2dlFBeWo2Y2N6cUJ4eC1GU2ZJY2txZWJwdFc2S3JQd1pBZVJoWndPZklZQ2tpRy1zc1BLNjk5MEE?oc=5"
     }
    ],
    "ausnahme": false
@@ -58,35 +74,39 @@
  ],
  "welt": [
   {
-   "titel": "2026’s biggest power play",
-   "zusammenfassung": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "US-Behörden drängen auf schnellen Wechsel zu quantensicherer Verschlüsselung",
+   "zusammenfassung": "Fünf US-Behörden, darunter NSA, CISA und NIST, benennen konkrete Verschlüsselungsverfahren, die schnell durch Post-Quanten-Kryptografie ersetzt werden sollen, etwa DSA und P-256.",
+   "warum_wichtig": "Die Empfehlungen betreffen Verschlüsselung, die auch in Europa weit verbreitet ist.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "The Verge AI",
-     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/us-behoerden-warnen-erneut-vor-risiken-bei-gaengiger-internet-verschluesselung-und-draengen-auf-schnellen-wechsel/"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "AI is coming up with math that even experts find strange",
-   "zusammenfassung": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Anthropic wehrt KI-Hackerangriff ab und will Sicherheit zur Priorität machen",
+   "zusammenfassung": "Anders als Google hat Anthropic einen KI-Hackerangriff abgewehrt, CEO Dario Amodei verweist dabei aber auf viel Glück. Das Unternehmen hat einige seiner besten Entwickler in den Sicherheitsbereich versetzt.",
+   "warum_wichtig": "Der Schutz der KI-Labore vor Angriffen wird zu einer zentralen Sicherheitsfrage.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/"
+    },
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNemVlMmpaaEU2Snphd2Jpa3JnNGYtT09hUmJsYmxMQy1JZjBVdEFULTRXZVNOWDZKRG55NVlyWmcwYUkxUWFCVW8yZWFWQ3RmbnZjbVV4eDdkZUl1Nm5ieVhzTC1tWFQ3S3V3a2NlY0pYSTRIYTRhTGtKMW43Y1Q3dUFzQ1JaMy1WWFBYQ1J1Qm53WWgya3RVTDVFNHZLYk1rM1dHUlFJM0pRUlpFT0o1ZnVVX1NuTi1HZG0wMlVxUGVWNDJmVlRVNW5aYVFNdTZjeVdrWms1M09qSjdKUVdrMC1jb0lHMnlUNFY1d3d5RXJwZw?oc=5"
     }
    ],
    "ausnahme": false
   }
  ],
  "datum": "2027-01-01",
- "erstellt": "2027-01-01T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2027-01-01T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 71,
  "feeds": {
   "The Decoder": "6 Meldungen",
