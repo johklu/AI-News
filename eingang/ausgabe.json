@@ -1,0 +1,30 @@
+{
+  "stand": "2027-01-02T05:41:58+00:00",
+  "lage": "Guten Morgen und einen schönen Samstag! Laut einer KfW-Studie stärkt KI die Beschäftigung im Mittelstand, während der Verfassungsschutz vor KI-Cyberangriffen warnt. Bei Anthropic und OpenAI sind Datenpannen in den Desktop-Apps bekannt geworden.",
+  "deutschland": [
+    {"titel": "KfW-Studie: KI stärkt Beschäftigung im Mittelstand",
+     "zusammenfassung": "Laut einer Studie der KfW stärkt der Einsatz von KI die Beschäftigung im Mittelstand.",
+     "warum_wichtig": "Für kleine und mittlere Firmen in Deutschland ist KI demnach eher Jobmotor als Jobkiller.",
+     "kategorie": "Wirtschaft & Startups", "quellen": [4]},
+    {"titel": "Verfassungsschutz warnt vor KI-Cyberangriffen",
+     "zusammenfassung": "Der Verfassungsschutz warnt vor Cyberangriffen mit Hilfe von KI in Deutschland.",
+     "warum_wichtig": "Behörden und Unternehmen in Deutschland müssen sich auf schnellere und raffiniertere Angriffe einstellen.",
+     "kategorie": "Sicherheit", "quellen": [11]}
+  ],
+  "eu": [
+    {"titel": "AI Act: Strenge Pflichten für Hochrisiko-KI ab Dezember 2027",
+     "zusammenfassung": "Ab Dezember 2027 gelten nach dem AI Act strenge Prüf- und Dokumentationspflichten für Hochrisiko-KI.",
+     "warum_wichtig": "Unternehmen in Deutschland und der EU haben knapp ein Jahr, um sich vorzubereiten.",
+     "kategorie": "Politik & Regulierung", "quellen": [28, 8]}
+  ],
+  "welt": [
+    {"titel": "Anthropic schickte Claude-Chattitel jahrelang an Dienstleister",
+     "zusammenfassung": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten sowie Standortdaten versehentlich an den Betrugsschutzdienst Sift. Die Titel konnten Prompts im Wortlaut enthalten; wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
+     "warum_wichtig": "Nutzer sollten wissen, welche Daten KI-Dienste an Dritte weitergeben.",
+     "kategorie": "Sicherheit", "quellen": [24, 37, 15]},
+    {"titel": "OpenAIs Desktop-App lud lokale Code-Dateien hoch",
+     "zusammenfassung": "OpenAIs Desktop-App für ChatGPT und Codex übertrug lokale Code-Änderungen und Projektdateien im Klartext an einen Analytik-Server, auch wenn Nutzer diese Funktion ausdrücklich deaktiviert hatten.",
+     "warum_wichtig": "Firmen sollten prüfen, welche Daten KI-Apps auf Arbeitsrechnern versenden.",
+     "kategorie": "Sicherheit", "quellen": [36]}
+  ]
+}
