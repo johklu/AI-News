@@ -1,24 +1,11 @@
 {
- "lage": "Guten Morgen! Hier sind schon mal die Schlagzeilen – die Zusammenfassung von Claude folgt in Kürze.",
+ "lage": "Guten Morgen und einen schönen Samstag! Laut einer KfW-Studie stärkt KI die Beschäftigung im Mittelstand, während der Verfassungsschutz vor KI-Cyberangriffen warnt. Bei Anthropic und OpenAI sind Datenpannen in den Desktop-Apps bekannt geworden.",
  "deutschland": [
   {
-   "titel": "heise+ | Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
-   "zusammenfassung": "Digital gedrehte Filme aus den 2000er-Jahren sind nur schwer zu restaurieren. Wie gut schlägt sich die KI SamurAI bei diesem trashigen Manga-Spektakel?",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
-    {
-     "name": "heise online",
-     "url": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus"
-    }
-   ],
-   "ausnahme": false
-  },
-  {
-   "titel": "News, Wirtschaft: KfW-Studie: KI-Einsatz stärkt Beschäftigung im Mittelstand - tixio - Nachrichten",
-   "zusammenfassung": "News, Wirtschaft: KfW-Studie: KI-Einsatz stärkt Beschäftigung im Mittelstand tixio - Nachrichten",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "KfW-Studie: KI stärkt Beschäftigung im Mittelstand",
+   "zusammenfassung": "Laut einer Studie der KfW stärkt der Einsatz von KI die Beschäftigung im Mittelstand.",
+   "warum_wichtig": "Für kleine und mittlere Firmen in Deutschland ist KI demnach eher Jobmotor als Jobkiller.",
+   "kategorie": "Wirtschaft & Startups",
    "quellen": [
     {
      "name": "Google News (KI Deutschland)",
@@ -26,31 +13,35 @@
     }
    ],
    "ausnahme": false
+  },
+  {
+   "titel": "Verfassungsschutz warnt vor KI-Cyberangriffen",
+   "zusammenfassung": "Der Verfassungsschutz warnt vor Cyberangriffen mit Hilfe von KI in Deutschland.",
+   "warum_wichtig": "Behörden und Unternehmen in Deutschland müssen sich auf schnellere und raffiniertere Angriffe einstellen.",
+   "kategorie": "Sicherheit",
+   "quellen": [
+    {
+     "name": "Google News (KI Deutschland)",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40cmsyLWdaMDIwenNmMklVbm1lUGxLUjZQRkVZb3lWckJ4bWZfeFVNVVFubF9IVmhnblpueExWbGZGR3d3MWpCdlZMaEsxejdNX0lsUGhFRGRNMjVfSF8tdm90ZDFUNkw4OTVjUmdpNU9nMWxvXzlJYzk3LVlDdw?oc=5"
+    }
+   ],
+   "ausnahme": false
   }
  ],
  "eu": [
   {
-   "titel": "SkyCUA-27B: Alibabas Computersteuerungsmodell erreicht 65,62 % auf OSWorld-50 - AD HOC NEWS",
-   "zusammenfassung": "SkyCUA-27B: Alibabas Computersteuerungsmodell erreicht 65,62 % auf OSWorld-50 AD HOC NEWS",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "AI Act: Strenge Pflichten für Hochrisiko-KI ab Dezember 2027",
+   "zusammenfassung": "Ab Dezember 2027 gelten nach dem AI Act strenge Prüf- und Dokumentationspflichten für Hochrisiko-KI.",
+   "warum_wichtig": "Unternehmen in Deutschland und der EU haben knapp ein Jahr, um sich vorzubereiten.",
+   "kategorie": "Politik & Regulierung",
    "quellen": [
     {
      "name": "Google News (EU KI-Politik)",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONGt4NFdWNDlCcnJpbk9KenZmdlhvTEQtVEF4TjZKSXI4czdCRi01YV9TZmFrSFlqRWpmajBhNGRvblNBa1pVRmliQUpEQU1BVjcxNnljRkEtd0EtbU1jX0V1NFFsYkVEM200blhwU25OZDloQnVXdFIxSEdPdUdWYUU1TWNMZXZBNkowVG5ZclIxYW8wZDNfSU5GM0JnZDdsOHVMVE5BajlJdGI4NzNwc1pjcldaWlN4ZDl2ejQ5bkhaZUlja094Z0o2SQ?oc=5"
-    }
-   ],
-   "ausnahme": false
-  },
-  {
-   "titel": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm - Nasdaq",
-   "zusammenfassung": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm Nasdaq",
-   "warum_wichtig": "",
-   "kategorie": "",
-   "quellen": [
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkxpTzNGaVdpWlJBR0RId0kxRlNBSmVvc3g5dTQwcnVHY2VjR1EwMjNnVmdXa3J5RzNoUC0yVmxFcGFvaVdCRU5KTjVJSlNZdWFwOUdBaXAtdnVvRnhWQkRnTFBFZkY5TndqdlAxWkxscmdMSUljWDJWb2hIRHd3WEc2TFFhRjJ3VUdDamdqd2NvYThvSk5UdGtiY0pKdjdoTE85U2FGejRoY0pLbWhJNkRmbmdaWlJaa2lj?oc=5"
+    },
     {
      "name": "Google News (Europe AI)",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjlFeS1SMW50UHB6aTI2eXlkNmM2TlZ0cjgxQllFLTRMUTloQzZyVV9ZWGVUZUUyaEFjMjZfV0NXZ3B6MGUtQkZsMEs1YnJyeGtPa1c4Y1AtUGphMFFzVFl1UGZuRzFNTE1oNERsejJnMFlSbTRqUDVMUldsWVU0WEhybnF5Wk0tcGFENEttWDVzdFZpNWxvV19lR2hDWVE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QY0R0U1hUaTNMRkZFZjdrMkgzZlliRnlYaXZqcENPbm1nRjE2c1k0ZjlCYVRmZ3JPYmluUDdfWThsWjU4LTFLTnkxcVpBX1JXczZ6cHFFaExaOENBWE5JWTFkQ3V0VDFqQTR4OUZnallVTGVoeHN4d0RKaEFrUQ?oc=5"
     }
    ],
    "ausnahme": false
@@ -58,35 +49,43 @@
  ],
  "welt": [
   {
-   "titel": "Plaud says a hacker may have accessed your private recordings and conversations",
-   "zusammenfassung": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "Anthropic schickte Claude-Chattitel jahrelang an Dienstleister",
+   "zusammenfassung": "Seit Juni 2024 gingen Titel von Claude-Chats, Projekten und Artefakten sowie Standortdaten versehentlich an den Betrugsschutzdienst Sift. Die Titel konnten Prompts im Wortlaut enthalten; wie viele Nutzer betroffen sind, sagt Anthropic nicht.",
+   "warum_wichtig": "Nutzer sollten wissen, welche Daten KI-Dienste an Dritte weitergeben.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
+     "name": "heise online",
+     "url": "https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/"
+    },
+    {
      "name": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
     }
    ],
    "ausnahme": false
   },
   {
-   "titel": "How to regain control of your feed if you’re sticking with social media",
-   "zusammenfassung": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
-   "warum_wichtig": "",
-   "kategorie": "",
+   "titel": "OpenAIs Desktop-App lud lokale Code-Dateien hoch",
+   "zusammenfassung": "OpenAIs Desktop-App für ChatGPT und Codex übertrug lokale Code-Änderungen und Projektdateien im Klartext an einen Analytik-Server, auch wenn Nutzer diese Funktion ausdrücklich deaktiviert hatten.",
+   "warum_wichtig": "Firmen sollten prüfen, welche Daten KI-Apps auf Arbeitsrechnern versenden.",
+   "kategorie": "Sicherheit",
    "quellen": [
     {
-     "name": "TechCrunch AI",
-     "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+     "name": "The Decoder",
+     "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
     }
    ],
    "ausnahme": false
   }
  ],
  "datum": "2027-01-02",
- "erstellt": "2027-01-02T06:41+01:00",
- "modus": "einfach",
+ "erstellt": "2027-01-02T06:42+01:00",
+ "modus": "ki",
  "anzahl_meldungen": 61,
  "feeds": {
   "The Decoder": "5 Meldungen",
